@@ -148,7 +148,7 @@ export const newsUpdates: NewsUpdate[] = [
   {
     id: 18,
     title: 'DBRX 大模型',
-    description: 'Databricks 发布了 DBRX，这是一款强大的开源大语言模型，在多项基准测试中表现出色。',
+    description: 'Databricks 发布了 DBRX，这是一款拥有 132B 参数的 MoE 架构开源大语言模型，在多项基准测试中表现出色。',
     company: 'Databricks',
     country: '美国',
     category: 'LLM',
@@ -593,5 +593,29 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2014-01-09T10:00:00Z',
     link: 'https://www.ibm.com/products/watson-assistant',
     icon: MessagesSquare,
+  },
+  {
+    id: 54,
+    title: 'Shutterstock ImageAI',
+    description: '与 Shutterstock 合作开发的企业级文本到图像模型，用于安全地生成高质量的定制化视觉内容。',
+    company: 'Databricks',
+    country: '美国',
+    category: 'Image Generation',
+    pricing: '商业',
+    date: '2024-06-12T10:00:00Z',
+    link: 'https://venturebeat.com/ai/databricks-data-and-ai-summit-2024-the-biggest-innovations/',
+    icon: Palette,
+  },
+  {
+    id: 55,
+    title: 'Databricks AI/BI (Dashboards + Genie)',
+    description: '一款智能商业智能（BI）工具，通过自然语言界面（Genie）自动生成和解释数据看板，简化数据分析流程。',
+    company: 'Databricks',
+    country: '美国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-06-12T11:00:00Z',
+    link: 'https://venturebeat.com/ai/databricks-data-and-ai-summit-2024-the-biggest-innovations/',
+    icon: Database,
   }
 ];
