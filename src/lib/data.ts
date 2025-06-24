@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -703,5 +703,18 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2025-02-27T10:00:00Z',
     link: 'https://docs.cohere.com/v2/changelog',
     icon: ImageIcon,
+  },
+  {
+    id: 63,
+    title: 'Grok-3',
+    description: 'xAI 的旗舰聊天机器人，具有“Think”推理模式、增强的性能，并集成了“Big Brain”和 DeepSearch AI 搜索引擎功能。',
+    company: 'xAI',
+    country: '美国',
+    category: 'LLM',
+    pricing: '商业',
+    version: '3',
+    date: '2025-02-17T10:00:00Z',
+    link: 'https://en.wikipedia.org/wiki/Grok_(chatbot)',
+    icon: Bot,
   }
 ];
