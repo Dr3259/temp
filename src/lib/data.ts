@@ -1,10 +1,10 @@
-import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle } from 'lucide-react';
+import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette } from 'lucide-react';
 
 export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -188,5 +188,44 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2025-06-01T19:00:00Z',
     link: 'https://android-developers.googleblog.com/2024/05/whats-new-in-android-studio-and-Firebase-at-google-io-2024.html',
     icon: Code,
+  },
+  {
+    id: 14,
+    title: '智谱 GLM-4',
+    description: '智谱AI推出了其最新的基座模型GLM-4，在中文对齐能力上表现优异。',
+    company: 'Zhipu AI',
+    country: '中国',
+    category: 'LLM',
+    pricing: '开源',
+    version: 'GLM-4',
+    date: '2025-06-08T10:00:00Z',
+    link: 'https://www.zhipuai.cn/',
+    icon: Puzzle,
+  },
+  {
+    id: 15,
+    title: '文心一言 4.0',
+    description: '百度发布了其强大的大型语言模型“文心一言”的最新版本，显著提升了理解、生成、逻辑和记忆能力。',
+    company: 'Baidu',
+    country: '中国',
+    category: 'LLM',
+    pricing: '商业',
+    version: '4.0',
+    date: '2025-06-09T11:00:00Z',
+    link: 'https://yiyan.baidu.com/',
+    icon: Brain,
+  },
+  {
+    id: 16,
+    title: 'Stable Diffusion 3',
+    description: 'Stability AI发布了Stable Diffusion 3，这是一种先进的文本到图像模型，具有更高的图像质量和提示跟随能力。',
+    company: 'Stability AI',
+    country: '英国',
+    category: 'Image Generation',
+    pricing: '开源',
+    version: '3.0',
+    date: '2025-06-10T14:00:00Z',
+    link: 'https://stability.ai/stablediffusion3',
+    icon: Palette,
   },
 ];
