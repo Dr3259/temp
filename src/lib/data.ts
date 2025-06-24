@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -491,5 +491,57 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2024-03-18T12:00:00Z',
     link: 'https://blogs.nvidia.com/blog/groot-humanoid-robot-foundation-model/',
     icon: Bot,
+  },
+  {
+    id: 44,
+    title: 'Amazon Bedrock',
+    description: '一个用于构建生成式 AI 应用的托管服务，提供来自领先AI公司的多种基础模型选择，包括 Anthropic、Cohere 等。',
+    company: 'Amazon Web Services',
+    parentCompany: 'Amazon',
+    country: '美国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2023-09-28T10:00:00Z',
+    link: 'https://aws.amazon.com/bedrock/',
+    icon: Database,
+  },
+  {
+    id: 45,
+    title: 'Amazon Q',
+    description: '一款面向企业和开发者的AI聊天助手，能够回答问题、生成内容并执行任务，深度集成于AWS生态系统中。',
+    company: 'Amazon Web Services',
+    parentCompany: 'Amazon',
+    country: '美国',
+    category: 'LLM',
+    pricing: '商业',
+    date: '2023-11-28T10:00:00Z',
+    link: 'https://aws.amazon.com/q/',
+    icon: Bot,
+  },
+  {
+    id: 46,
+    title: 'Amazon Nova 系列模型',
+    description: 'AWS 自主研发的下一代多模态基础模型系列，包括针对不同规模和任务优化的 Micro、Lite 和 Pro 版本。',
+    company: 'Amazon Web Services',
+    parentCompany: 'Amazon',
+    country: '美国',
+    category: 'LLM',
+    pricing: '商业',
+    date: '2024-12-03T10:00:00Z',
+    link: 'https://www.theverge.com/2024/12/3/24312260/amazon-nova-foundation-ai-models-anthropic',
+    icon: Star,
+  },
+  {
+    id: 47,
+    title: 'AWS Trainium 芯片',
+    description: '专为高性能、低成本地训练深度学习模型而设计的定制AI芯片，为大规模AI训练提供强大的算力支持。',
+    company: 'Amazon Web Services',
+    parentCompany: 'Amazon',
+    country: '美国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-12-03T11:00:00Z',
+    link: 'https://aws.amazon.com/machine-learning/trainium/',
+    icon: Cpu,
   },
 ];
