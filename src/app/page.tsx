@@ -26,29 +26,46 @@ export default function Home() {
   }, [searchTerm]);
 
   const groupedAndSortedUpdates = useMemo(() => {
-    const groupedByCompany = filteredUpdates.reduce((acc, update) => {
-      const company = update.company;
-      if (!acc[company]) {
-        acc[company] = [];
+    const groupedByCountry = filteredUpdates.reduce((acc, update) => {
+      const country = update.country;
+      if (!acc[country]) {
+        acc[country] = [];
       }
-      acc[company].push(update);
+      acc[country].push(update);
       return acc;
     }, {} as Record<string, NewsUpdate[]>);
 
-    const sortedCompanies = Object.keys(groupedByCompany).sort((a, b) => a.localeCompare(b));
+    const sortedCountries = Object.keys(groupedByCountry).sort((a, b) => a.localeCompare(b, 'zh-CN'));
 
-    return sortedCompanies.map(company => {
-      const updates = groupedByCompany[company];
-      updates.sort((a, b) => {
-        switch (sortBy) {
-          case 'category':
-            return a.category.localeCompare(b.category);
-          case 'date':
-          default:
-            return new Date(b.date).getTime() - new Date(a.date).getTime();
+    return sortedCountries.map(country => {
+      const countryUpdates = groupedByCountry[country];
+      
+      const groupedByCompany = countryUpdates.reduce((acc, update) => {
+        const company = update.company;
+        if (!acc[company]) {
+          acc[company] = [];
         }
+        acc[company].push(update);
+        return acc;
+      }, {} as Record<string, NewsUpdate[]>);
+
+      const sortedCompanies = Object.keys(groupedByCompany).sort((a, b) => a.localeCompare(b));
+
+      const companies = sortedCompanies.map(company => {
+        const updates = groupedByCompany[company];
+        updates.sort((a, b) => {
+          switch (sortBy) {
+            case 'category':
+              return a.category.localeCompare(b.category);
+            case 'date':
+            default:
+              return new Date(b.date).getTime() - new Date(a.date).getTime();
+          }
+        });
+        return { company, updates };
       });
-      return { company, updates };
+
+      return { country, companies };
     });
   }, [filteredUpdates, sortBy]);
 
@@ -92,18 +109,27 @@ export default function Home() {
         </div>
         
         {groupedAndSortedUpdates.length > 0 ? (
-          <div className="space-y-12">
-            {groupedAndSortedUpdates.map(({ company, updates }) => (
-              <section key={company}>
-                <h2 className="text-3xl font-bold mb-6 pb-2 border-b-2 border-primary/20">
-                  {company}
+          <div className="space-y-16">
+            {groupedAndSortedUpdates.map(({ country, companies }) => (
+              <div key={country}>
+                <h2 className="text-4xl font-bold mb-8 pb-3 border-b-2 border-primary">
+                  {country}
                 </h2>
-                <div className="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                  {updates.map((update) => (
-                    <NewsCard key={update.id} news={update} />
+                <div className="space-y-12">
+                  {companies.map(({ company, updates }) => (
+                    <section key={company}>
+                      <h3 className="text-2xl font-semibold mb-6 pb-2 border-b border-border">
+                        {company}
+                      </h3>
+                      <div className="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                        {updates.map((update) => (
+                          <NewsCard key={update.id} news={update} />
+                        ))}
+                      </div>
+                    </section>
                   ))}
                 </div>
-              </section>
+              </div>
             ))}
           </div>
         ) : (
