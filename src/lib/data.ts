@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -617,5 +617,41 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2024-06-12T11:00:00Z',
     link: 'https://venturebeat.com/ai/databricks-data-and-ai-summit-2024-the-biggest-innovations/',
     icon: Database,
+  },
+  {
+    id: 56,
+    title: 'Enterprise Generative AI Platform',
+    description: '一个为企业提供支持的平台，用于基础模型的微调、安全保护和部署，确保AI应用的可靠性和可扩展性。',
+    company: 'Scale AI',
+    country: '美国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2023-05-10T10:00:00Z',
+    link: 'https://www.businesswire.com/news/home/20230510005615/en/Scale-AI-Launches-EGP-to-Unlock-Customized-Models-with-Enterprise-Grade-Safety-Security',
+    icon: Puzzle,
+  },
+  {
+    id: 57,
+    title: 'Scale Evaluation Platform',
+    description: '一个用于评估和比较大型语言模型性能的平台，帮助开发者识别模型的优势、弱点和潜在风险。',
+    company: 'Scale AI',
+    country: '美国',
+    category: 'Developer Tools',
+    pricing: '商业',
+    date: '2025-04-01T10:00:00Z',
+    link: 'https://arxiv.org/abs/2501.03410',
+    icon: Cpu,
+  },
+  {
+    id: 58,
+    title: 'Defense Llama',
+    description: '一款基于 LLaMA 3 优化的专用语言模型，面向美国国防部门，用于军事规划和情报分析等高级应用。',
+    company: 'Scale AI',
+    country: '美国',
+    category: 'LLM',
+    pricing: '商业',
+    date: '2025-01-15T10:00:00Z',
+    link: 'https://scale.com/blog/scale-public-sector-building-on-our-progress-in-2025',
+    icon: Bot,
   }
 ];
