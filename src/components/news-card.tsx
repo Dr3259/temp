@@ -1,5 +1,6 @@
 "use client";
 
+import { useState, useEffect } from 'react';
 import type { NewsUpdate } from '@/lib/data';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -44,6 +45,12 @@ const pricingColors: Record<NewsUpdate['pricing'], string> = {
 export function NewsCard({ news }: NewsCardProps) {
   const Icon = news.icon;
   const cardDate = new Date(news.date);
+  const [formattedTitle, setFormattedTitle] = useState(news.date); // Fallback to ISO string
+
+  useEffect(() => {
+    // This runs only on the client, after hydration, to prevent mismatch
+    setFormattedTitle(format(new Date(news.date), "PPPPp", { locale: zhCN }));
+  }, [news.date]);
 
   return (
     <Card className="flex flex-col h-full bg-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ease-in-out group">
@@ -71,7 +78,7 @@ export function NewsCard({ news }: NewsCardProps) {
         <CardDescription className="leading-relaxed">{news.description}</CardDescription>
       </CardContent>
       <CardFooter className="flex justify-between items-center text-sm text-muted-foreground border-t pt-4">
-        <time dateTime={news.date} title={format(cardDate, "PPPPp", { locale: zhCN })}>
+        <time dateTime={news.date} title={formattedTitle}>
             {format(cardDate, 'yyyy年M月d日', { locale: zhCN })}
         </time>
         <Button asChild size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground">
