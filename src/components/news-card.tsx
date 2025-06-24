@@ -45,7 +45,7 @@ export function NewsCard({ news }: NewsCardProps) {
         <div className="flex-1">
           <CardTitle className="text-lg font-semibold leading-tight mb-2">{news.title}</CardTitle>
           <div className="flex items-center gap-2 flex-wrap">
-            <Badge variant="outline" className={companyColors[news.company]}>{news.company}</Badge>
+            <Badge variant="outline" className={companyColors[news.company]}>{news.parentCompany ? `${news.company} (${news.parentCompany})` : news.company}</Badge>
             <Badge variant="secondary">{news.category}</Badge>
             <Badge variant="outline" className={pricingColors[news.pricing]}>{news.pricing}</Badge>
             {news.version && <Badge variant="outline">{news.version}</Badge>}
