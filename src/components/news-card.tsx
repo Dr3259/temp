@@ -1,0 +1,57 @@
+"use client";
+
+import type { NewsUpdate } from '@/lib/data';
+import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
+import { ArrowUpRight } from 'lucide-react';
+import { format, formatDistanceToNow } from 'date-fns';
+
+type NewsCardProps = {
+  news: NewsUpdate;
+};
+
+const companyColors: Record<NewsUpdate['company'], string> = {
+    'OpenAI': 'bg-green-100 text-green-800 border-green-200',
+    'Google AI': 'bg-blue-100 text-blue-800 border-blue-200',
+    'Microsoft AI': 'bg-sky-100 text-sky-800 border-sky-200',
+    'Meta AI': 'bg-indigo-100 text-indigo-800 border-indigo-200',
+    'Anthropic': 'bg-amber-100 text-amber-800 border-amber-200',
+};
+
+
+export function NewsCard({ news }: NewsCardProps) {
+  const Icon = news.icon;
+  const cardDate = new Date(news.date);
+
+  return (
+    <Card className="flex flex-col h-full bg-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ease-in-out">
+      <CardHeader className="flex flex-row items-start gap-4 space-y-0 pb-4">
+        <div className="bg-primary/10 p-3 rounded-lg">
+          <Icon className="w-6 h-6 text-primary" />
+        </div>
+        <div className="flex-1">
+          <CardTitle className="text-lg leading-tight mb-1">{news.title}</CardTitle>
+          <div className="flex items-center gap-2">
+            <Badge variant="outline" className={companyColors[news.company]}>{news.company}</Badge>
+            <Badge variant="secondary">{news.category}</Badge>
+          </div>
+        </div>
+      </CardHeader>
+      <CardContent className="flex-grow">
+        <CardDescription>{news.description}</CardDescription>
+      </CardContent>
+      <CardFooter className="flex justify-between items-center text-sm text-muted-foreground pt-4">
+        <time dateTime={news.date} title={format(cardDate, "MMMM d, yyyy 'at' h:mm a")}>
+            {formatDistanceToNow(cardDate, { addSuffix: true })}
+        </time>
+        <Button asChild size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground">
+          <a href={news.link} target="_blank" rel="noopener noreferrer">
+            Try Now
+            <ArrowUpRight className="ml-2 h-4 w-4" />
+          </a>
+        </Button>
+      </CardFooter>
+    </Card>
+  );
+}
