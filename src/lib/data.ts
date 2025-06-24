@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -227,5 +227,18 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2025-06-10T14:00:00Z',
     link: 'https://stability.ai/stablediffusion3',
     icon: Palette,
+  },
+  {
+    id: 17,
+    title: 'YandexGPT 2',
+    description: 'Yandex发布了其大型语言模型YandexGPT的第二代，在俄语任务上表现出更好的性能和事实准确性。',
+    company: 'Yandex',
+    country: '俄罗斯',
+    category: 'LLM',
+    pricing: '免费增值',
+    version: '2',
+    date: '2025-06-11T09:00:00Z',
+    link: 'https://yandex.com/company/blog/yandexgpt-2-a-new-generation-of-yandexs-neural-network',
+    icon: Bot,
   },
 ];
