@@ -1,10 +1,10 @@
-import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette } from 'lucide-react';
+import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare } from 'lucide-react';
 
 export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -266,5 +266,31 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2025-06-13T11:00:00Z',
     link: 'https://blogs.nvidia.com/blog/nemotron-4-340b-synthetic-data-generation-llm-training/',
     icon: BrainCircuit,
+  },
+  {
+    id: 20,
+    title: '通义千问 2.5',
+    description: '阿里云发布其旗舰大模型通义千问的最新版本，在多个基准测试中性能超越 GPT-4。',
+    company: 'Alibaba Cloud',
+    parentCompany: 'Alibaba',
+    country: '中国',
+    category: 'LLM',
+    pricing: '商业',
+    version: '2.5',
+    date: '2025-06-14T10:00:00Z',
+    link: 'https://tongyi.aliyun.com/',
+    icon: Cpu,
+  },
+  {
+    id: 21,
+    title: '腾讯混元大模型',
+    description: '腾讯发布混元大模型，这是一款万亿参数的大模型，在中文处理方面具有强大的性能和多模态能力。',
+    company: 'Tencent',
+    country: '中国',
+    category: 'LLM',
+    pricing: '商业',
+    date: '2025-06-15T11:00:00Z',
+    link: 'https://hunyuan.tencent.com/',
+    icon: MessagesSquare,
   },
 ];
