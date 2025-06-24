@@ -30,6 +30,7 @@ const companyColors: Record<NewsUpdate['company'], string> = {
     'NVIDIA': 'bg-stone-100 text-stone-800 border-stone-200 dark:bg-stone-900/50 dark:text-stone-300 dark:border-stone-800',
     'Alibaba Cloud': 'bg-zinc-100 text-zinc-800 border-zinc-200 dark:bg-zinc-900/50 dark:text-zinc-300 dark:border-zinc-800',
     'Tencent': 'bg-slate-100 text-slate-800 border-slate-200 dark:bg-slate-900/50 dark:text-slate-300 dark:border-slate-800',
+    'Moonshot AI': 'bg-gray-100 text-gray-800 border-gray-200 dark:bg-gray-900/50 dark:text-gray-300 dark:border-gray-800',
 };
 
 const pricingColors: Record<NewsUpdate['pricing'], string> = {

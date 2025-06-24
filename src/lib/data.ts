@@ -1,10 +1,10 @@
-import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare } from 'lucide-react';
+import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare, Moon } from 'lucide-react';
 
 export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -293,4 +293,17 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://hunyuan.tencent.com/',
     icon: MessagesSquare,
   },
+  {
+    id: 22,
+    title: 'Kimi 智能助手',
+    description: '月之暗面推出了 Kimi，这是一款具有超长无损上下文窗口的智能助手，能够高效处理百万字文本。',
+    company: 'Moonshot AI',
+    country: '中国',
+    category: 'LLM',
+    pricing: '免费增值',
+    date: '2025-06-16T10:00:00Z',
+    link: 'https://kimi.moonshot.cn/',
+    icon: Moon,
+  },
 ];
+
