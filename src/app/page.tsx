@@ -25,21 +25,31 @@ export default function Home() {
     );
   }, [searchTerm]);
 
-  const sortedUpdates = useMemo(() => {
-    let sorted = [...filteredUpdates];
-    switch (sortBy) {
-      case 'company':
-        sorted.sort((a, b) => a.company.localeCompare(b.company));
-        break;
-      case 'category':
-        sorted.sort((a, b) => a.category.localeCompare(b.category));
-        break;
-      case 'date':
-      default:
-        sorted.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
-        break;
-    }
-    return sorted;
+  const groupedAndSortedUpdates = useMemo(() => {
+    const groupedByCompany = filteredUpdates.reduce((acc, update) => {
+      const company = update.company;
+      if (!acc[company]) {
+        acc[company] = [];
+      }
+      acc[company].push(update);
+      return acc;
+    }, {} as Record<string, NewsUpdate[]>);
+
+    const sortedCompanies = Object.keys(groupedByCompany).sort((a, b) => a.localeCompare(b));
+
+    return sortedCompanies.map(company => {
+      const updates = groupedByCompany[company];
+      updates.sort((a, b) => {
+        switch (sortBy) {
+          case 'category':
+            return a.category.localeCompare(b.category);
+          case 'date':
+          default:
+            return new Date(b.date).getTime() - new Date(a.date).getTime();
+        }
+      });
+      return { company, updates };
+    });
   }, [filteredUpdates, sortBy]);
 
   return (
@@ -75,17 +85,25 @@ export default function Home() {
               </SelectTrigger>
               <SelectContent>
                 <SelectItem value="date">按发布日期排序</SelectItem>
-                <SelectItem value="company">按公司排序</SelectItem>
                 <SelectItem value="category">按类别排序</SelectItem>
               </SelectContent>
             </Select>
           </div>
         </div>
         
-        {sortedUpdates.length > 0 ? (
-          <div className="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {sortedUpdates.map((update) => (
-              <NewsCard key={update.id} news={update} />
+        {groupedAndSortedUpdates.length > 0 ? (
+          <div className="space-y-12">
+            {groupedAndSortedUpdates.map(({ company, updates }) => (
+              <section key={company}>
+                <h2 className="text-3xl font-bold mb-6 pb-2 border-b-2 border-primary/20">
+                  {company}
+                </h2>
+                <div className="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                  {updates.map((update) => (
+                    <NewsCard key={update.id} news={update} />
+                  ))}
+                </div>
+              </section>
             ))}
           </div>
         ) : (
