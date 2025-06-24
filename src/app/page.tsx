@@ -32,10 +32,10 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="flex justify-center items-center gap-4 mb-2">
             <Newspaper className="w-10 h-10 text-primary" />
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground tracking-tight">AI Industry Daily Digest</h1>
+            <h1 className="text-4xl md:text-5xl font-bold text-foreground tracking-tight">AI产业每日文摘</h1>
           </div>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Your daily source for news and updates from leading AI companies.
+            来自领先 AI 公司的每日新闻和更新来源。
           </p>
         </div>
       </header>
@@ -45,25 +45,25 @@ export default function Home() {
           <CardHeader>
             <CardTitle className="flex items-center gap-3 text-2xl text-primary">
               <Bot className="w-8 h-8" />
-              <span>Daily Summary</span>
+              <span>每日摘要</span>
             </CardTitle>
           </CardHeader>
           <CardContent>
             <p className="text-muted-foreground mb-4">
-              Key highlights from the AI world, curated for you. Here's what's trending today:
+              为您精选的人工智能世界主要亮点。这是今天的趋势：
             </p>
             <ul className="space-y-2">
               <li className="flex items-start gap-3">
                 <Zap className="w-5 h-5 text-accent mt-1 shrink-0" />
-                <span>Major advancements in large language models from OpenAI and Google AI.</span>
+                <span>OpenAI 和 Google AI 在大型语言模型方面的重大进步。</span>
               </li>
               <li className="flex items-start gap-3">
                 <Zap className="w-5 h-5 text-accent mt-1 shrink-0" />
-                <span>New open-source models released by Meta AI, empowering developers worldwide.</span>
+                <span>Meta AI 发布了新的开源模型，为全球开发者赋能。</span>
               </li>
               <li className="flex items-start gap-3">
                 <Zap className="w-5 h-5 text-accent mt-1 shrink-0" />
-                <span>Microsoft AI integrates next-gen AI capabilities into its developer toolchain.</span>
+                <span>微软人工智能将其下一代人工智能功能集成到其开发者工具链中。</span>
               </li>
             </ul>
           </CardContent>
@@ -73,7 +73,7 @@ export default function Home() {
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
           <Input
             type="search"
-            placeholder="Search updates by keyword, company, or category..."
+            placeholder="按关键字、公司或类别搜索更新..."
             className="w-full pl-10 py-6 text-base rounded-lg shadow-sm"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
@@ -88,14 +88,14 @@ export default function Home() {
           </div>
         ) : (
           <div className="text-center py-16">
-            <p className="text-xl font-medium text-foreground">No updates found</p>
-            <p className="text-muted-foreground">Try adjusting your search term.</p>
+            <p className="text-xl font-medium text-foreground">未找到更新</p>
+            <p className="text-muted-foreground">请尝试调整您的搜索词。</p>
           </div>
         )}
       </main>
       
       <footer className="text-center py-6 text-sm text-muted-foreground border-t bg-card">
-          <p>&copy; {new Date().getFullYear()} AI Industry Daily Digest. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} AI产业每日文摘. 版权所有.</p>
       </footer>
     </div>
   );

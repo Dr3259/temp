@@ -14,8 +14,8 @@ export type NewsUpdate = {
 export const newsUpdates: NewsUpdate[] = [
   {
     id: 1,
-    title: 'GPT-4o Launch',
-    description: 'OpenAI introduces GPT-4o, a new flagship model that can reason across audio, vision, and text in real time.',
+    title: 'GPT-4o 发布',
+    description: 'OpenAI 推出 GPT-4o，这是一款全新的旗舰模型，可以实时对音频、视觉和文本进行推理。',
     company: 'OpenAI',
     category: 'LLM',
     date: '2024-05-13T10:00:00Z',
@@ -24,8 +24,8 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 2,
-    title: 'Project Astra',
-    description: 'Google AI unveils Project Astra, a real-time, multimodal AI assistant designed to be helpful in everyday life.',
+    title: 'Astra 项目',
+    description: '谷歌人工智能发布了Astra项目，这是一个实时的多模式人工智能助手，旨在为日常生活提供帮助。',
     company: 'Google AI',
     category: 'Research',
     date: '2024-05-14T14:00:00Z',
@@ -35,7 +35,7 @@ export const newsUpdates: NewsUpdate[] = [
   {
     id: 3,
     title: 'Phi-3 Vision',
-    description: 'Microsoft AI releases Phi-3-vision, a lightweight, multimodal model that brings language and vision capabilities to smaller devices.',
+    description: '微软人工智能发布了 Phi-3-vision，这是一款轻量级的多模式模型，可为小型设备带来语言和视觉功能。',
     company: 'Microsoft AI',
     category: 'LLM',
     date: '2024-05-15T09:00:00Z',
@@ -44,8 +44,8 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 4,
-    title: 'Llama 3 Release',
-    description: 'Meta AI launches Llama 3, their next-generation open-source large language model, available in 8B and 70B parameter versions.',
+    title: 'Llama 3 发布',
+    description: 'Meta AI 推出了下一代开源大型语言模型 Llama 3，提供 8B 和 70B 参数版本。',
     company: 'Meta AI',
     category: 'LLM',
     date: '2024-04-18T11:00:00Z',
@@ -54,8 +54,8 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 5,
-    title: 'Claude 3 Family',
-    description: 'Anthropic announces the Claude 3 model family (Haiku, Sonnet, and Opus), setting new industry benchmarks across a wide range of cognitive tasks.',
+    title: 'Claude 3 系列',
+    description: 'Anthropic 宣布推出 Claude 3 模型系列（Haiku、Sonnet 和 Opus），在一系列认知任务中树立了新的行业基准。',
     company: 'Anthropic',
     category: 'LLM',
     date: '2024-03-04T08:00:00Z',
@@ -64,8 +64,8 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 6,
-    title: 'GitHub Copilot Workspace',
-    description: 'Microsoft AI presents a new Copilot-native developer environment for brainstorming, planning, building, and testing code.',
+    title: 'GitHub Copilot 工作区',
+    description: '微软人工智能推出了一个全新的 Copilot 原生开发环境，用于集思广益、规划、构建和测试代码。',
     company: 'Microsoft AI',
     category: 'Developer Tools',
     date: '2024-04-29T13:00:00Z',
@@ -74,8 +74,8 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 7,
-    title: 'Google I/O AI Updates',
-    description: 'A comprehensive overview of all AI-powered features and products announced at Google I/O, including Gemini 1.5 Pro updates.',
+    title: 'Google I/O AI 更新',
+    description: '全面概述了 Google I/O 上发布的所有人工智能功能和产品，包括 Gemini 1.5 Pro 更新。',
     company: 'Google AI',
     category: 'Platform',
     date: '2024-05-14T18:00:00Z',
@@ -84,8 +84,8 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 8,
-    title: 'Sora Video Generation',
-    description: 'OpenAI reveals Sora, a text-to-video model capable of creating realistic and imaginative scenes from text instructions.',
+    title: 'Sora 视频生成',
+    description: 'OpenAI 发布了 Sora，这是一种文本到视频模型，能够根据文本指令创建逼真和富有想象力的场景。',
     company: 'OpenAI',
     category: 'Image Generation',
     date: '2024-02-15T15:00:00Z',

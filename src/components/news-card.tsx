@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { ArrowUpRight } from 'lucide-react';
 import { format, formatDistanceToNow } from 'date-fns';
+import { zhCN } from 'date-fns/locale';
 
 type NewsCardProps = {
   news: NewsUpdate;
@@ -42,12 +43,12 @@ export function NewsCard({ news }: NewsCardProps) {
         <CardDescription>{news.description}</CardDescription>
       </CardContent>
       <CardFooter className="flex justify-between items-center text-sm text-muted-foreground pt-4">
-        <time dateTime={news.date} title={format(cardDate, "MMMM d, yyyy 'at' h:mm a")}>
-            {formatDistanceToNow(cardDate, { addSuffix: true })}
+        <time dateTime={news.date} title={format(cardDate, "MMMM d, yyyy 'at' h:mm a", { locale: zhCN })}>
+            {formatDistanceToNow(cardDate, { addSuffix: true, locale: zhCN })}
         </time>
         <Button asChild size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground">
           <a href={news.link} target="_blank" rel="noopener noreferrer">
-            Try Now
+            立即尝试
             <ArrowUpRight className="ml-2 h-4 w-4" />
           </a>
         </Button>
