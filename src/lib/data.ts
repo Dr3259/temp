@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -19,7 +19,7 @@ export const newsUpdates: NewsUpdate[] = [
   {
     id: 1,
     title: 'GPT-4 系列 (GPT-4o, Turbo)',
-    description: 'OpenAI 的旗舰多模态模型系列，包括 GPT-4o，可以实时对音频、视觉和文本进行推理，并提供针对性能和延迟优化的 Turbo 版本。',
+    description: 'OpenAI 的旗舰多模态模型系列，可以实时对音频、视觉和文本进行推理，并提供针对性能和延迟优化的 Turbo 版本。',
     company: 'OpenAI',
     country: '美国',
     category: 'LLM',
@@ -28,20 +28,6 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2024-05-13T10:00:00Z',
     link: 'https://openai.com/index/hello-gpt-4o/',
     icon: Bot,
-  },
-  {
-    id: 4,
-    title: 'LLaMA 4 系列模型',
-    description: 'Meta最新一代开源大语言模型，包括Scout和Maverick等版本，在性能上实现飞跃，并由LlamaCon开发者大会推动生态发展。',
-    company: 'Meta AI',
-    parentCompany: 'Meta',
-    country: '美国',
-    category: 'LLM',
-    pricing: '开源',
-    version: 'Llama 4',
-    date: '2025-04-05T10:00:00Z',
-    link: 'https://en.wikipedia.org/wiki/Llama_(language_model)',
-    icon: Speaker,
   },
   {
     id: 8,
@@ -171,19 +157,6 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2024-03-27T10:00:00Z',
     link: 'https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm',
     icon: Database,
-  },
-  {
-    id: 19,
-    title: 'Nemotron-4 340B',
-    description: 'NVIDIA 发布了 Nemotron-4 340B 模型系列，这是一套开源模型，可用于生成高质量的合成数据以进行模型训练。',
-    company: 'NVIDIA',
-    country: '美国',
-    category: 'Developer Tools',
-    pricing: '开源',
-    version: 'Nemotron-4 340B',
-    date: '2024-06-10T11:00:00Z',
-    link: 'https://blogs.nvidia.com/blog/nemotron-4-340b-synthetic-data-generation-llm-training/',
-    icon: BrainCircuit,
   },
   {
     id: 20,
@@ -570,4 +543,55 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://en.wikipedia.org/wiki/Ray-Ban_Meta',
     icon: Bot,
   },
+  {
+    id: 50,
+    title: 'LLaMA 4 系列模型',
+    description: 'Meta最新一代开源大语言模型，包括Scout和Maverick等版本，在性能上实现飞跃，并由LlamaCon开发者大会推动生态发展。',
+    company: 'Meta AI',
+    parentCompany: 'Meta',
+    country: '美国',
+    category: 'LLM',
+    pricing: '开源',
+    version: 'Llama 4',
+    date: '2025-04-05T10:00:00Z',
+    link: 'https://en.wikipedia.org/wiki/Llama_(language_model)',
+    icon: Speaker,
+  },
+  {
+    id: 51,
+    title: 'watsonx 平台',
+    description: '一个为企业提供支持的企业级AI和数据平台，用于训练、验证、调整和部署AI模型，包括watsonx.ai、watsonx.data和watsonx.governance。',
+    company: 'IBM',
+    country: '美国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2023-05-09T10:00:00Z',
+    link: 'https://www.ibm.com/watsonx',
+    icon: Cpu,
+  },
+  {
+    id: 52,
+    title: 'IBM Granite 系列模型',
+    description: 'IBM 开发的一系列企业级基础模型，经过大量企业数据训练，旨在提高透明度和准确性，并已开源部分代码模型。',
+    company: 'IBM',
+    country: '美国',
+    category: 'LLM',
+    pricing: '开源',
+    version: 'Granite',
+    date: '2023-09-07T10:00:00Z',
+    link: 'https://www.ibm.com/blogs/research/granite-code-models-open-source/',
+    icon: BrainCircuit,
+  },
+  {
+    id: 53,
+    title: 'Watson Assistant',
+    description: '一款领先的对话式AI平台，用于构建和部署能够跨任何渠道提供快速、一致和准确答案的智能虚拟助手。',
+    company: 'IBM',
+    country: '美国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2014-01-09T10:00:00Z',
+    link: 'https://www.ibm.com/products/watson-assistant',
+    icon: MessagesSquare,
+  }
 ];
