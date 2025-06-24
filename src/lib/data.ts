@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Databricks' | 'NVIDIA';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -240,5 +240,31 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2025-06-11T09:00:00Z',
     link: 'https://yandex.com/company/blog/yandexgpt-2-a-new-generation-of-yandexs-neural-network',
     icon: Bot,
+  },
+  {
+    id: 18,
+    title: 'DBRX 大模型',
+    description: 'Databricks 发布了 DBRX，这是一款强大的开源大语言模型，在多项基准测试中表现出色。',
+    company: 'Databricks',
+    country: '美国',
+    category: 'LLM',
+    pricing: '开源',
+    version: 'DBRX',
+    date: '2025-06-12T10:00:00Z',
+    link: 'https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm',
+    icon: Database,
+  },
+  {
+    id: 19,
+    title: 'Nemotron-4 340B',
+    description: 'NVIDIA 发布了 Nemotron-4 340B 模型系列，这是一套开源模型，可用于生成高质量的合成数据以进行模型训练。',
+    company: 'NVIDIA',
+    country: '美国',
+    category: 'Developer Tools',
+    pricing: '开源',
+    version: 'Nemotron-4 340B',
+    date: '2025-06-13T11:00:00Z',
+    link: 'https://blogs.nvidia.com/blog/nemotron-4-340b-synthetic-data-generation-llm-training/',
+    icon: BrainCircuit,
   },
 ];
