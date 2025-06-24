@@ -1,12 +1,12 @@
-import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code } from 'lucide-react';
+import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle } from 'lucide-react';
 
 export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic';
-  category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools';
-  pricing: '商业' | '开源' | '研究';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity';
+  category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
+  pricing: '商业' | '开源' | '研究' | '免费增值';
   version?: string;
   date: string;
   link: string;
@@ -20,7 +20,7 @@ export const newsUpdates: NewsUpdate[] = [
     description: 'OpenAI 推出 GPT-4o，这是一款全新的旗舰模型，可以实时对音频、视觉和文本进行推理。',
     company: 'OpenAI',
     category: 'LLM',
-    pricing: '商业',
+    pricing: '免费增值',
     version: 'GPT-4o',
     date: '2024-05-13T10:00:00Z',
     link: 'https://openai.com/index/hello-gpt-4o/',
@@ -88,13 +88,13 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 7,
-    title: 'Google I/O AI 更新',
-    description: '全面概述了 Google I/O 上发布的所有人工智能功能和产品，包括 Gemini 1.5 Pro 更新。',
+    title: 'Gemini 1.5 Flash',
+    description: 'Google AI 发布了 Gemini 1.5 Flash，这是一款针对速度和效率进行了优化的轻量级模型。',
     company: 'Google AI',
-    category: 'Platform',
+    category: 'LLM',
     pricing: '商业',
-    version: 'Gemini 1.5 Pro',
-    date: '2024-05-14T18:00:00Z',
+    version: 'Gemini 1.5 Flash',
+    date: '2024-05-14T17:00:00Z',
     link: 'https://blog.google/technology/ai/google-io-2024-gemini-era/',
     icon: Database,
   },
@@ -109,5 +109,63 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2024-02-15T15:00:00Z',
     link: 'https://openai.com/index/sora/',
     icon: ImageIcon,
+  },
+  {
+    id: 9,
+    title: 'Mistral Large',
+    description: 'Mistral AI 发布了其旗舰模型 Mistral Large，具有顶级的推理能力和多语言支持。',
+    company: 'Mistral AI',
+    category: 'LLM',
+    pricing: '商业',
+    version: 'Mistral Large',
+    date: '2024-02-26T09:00:00Z',
+    link: 'https://mistral.ai/news/mistral-large/',
+    icon: Wind,
+  },
+  {
+    id: 10,
+    title: 'Command R+',
+    description: 'Cohere 发布了 Command R+，这是一款专为企业级工作负载设计的高性能、可扩展的语言模型。',
+    company: 'Cohere',
+    category: 'LLM',
+    pricing: '商业',
+    version: 'Command R+',
+    date: '2024-04-04T10:00:00Z',
+    link: 'https://txt.cohere.com/command-r-plus-production-ready-ai/',
+    icon: MessageCircle,
+  },
+  {
+    id: 11,
+    title: 'Hugging Face Transformers',
+    description: '一个为开发者提供数千个预训练模型以构建强大的AI应用的领先开源平台。',
+    company: 'Hugging Face',
+    category: 'Platform',
+    pricing: '开源',
+    version: 'v4.41.0',
+    date: '2024-05-16T12:00:00Z',
+    link: 'https://github.com/huggingface/transformers',
+    icon: Puzzle,
+  },
+  {
+    id: 12,
+    title: 'Perplexity AI 搜索',
+    description: 'Perplexity AI 提供了一个由大型语言模型驱动的对话式搜索引擎，提供准确和上下文相关的答案。',
+    company: 'Perplexity',
+    category: 'Search',
+    pricing: '免费增值',
+    date: '2024-05-01T00:00:00Z',
+    link: 'https://www.perplexity.ai/',
+    icon: Star,
+  },
+  {
+    id: 13,
+    title: 'Gemini in Android Studio',
+    description: 'Google 将 Gemini AI 模型直接集成到 Android Studio 中，以帮助开发人员更快地编写高质量的代码。',
+    company: 'Google AI',
+    category: 'Developer Tools',
+    pricing: '免费增值',
+    date: '2024-05-14T19:00:00Z',
+    link: 'https://android-developers.googleblog.com/2024/05/whats-new-in-android-studio-and-Firebase-at-google-io-2024.html',
+    icon: Code,
   },
 ];
