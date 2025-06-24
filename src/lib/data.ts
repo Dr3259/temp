@@ -305,5 +305,17 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://kimi.moonshot.cn/',
     icon: Moon,
   },
+  {
+    id: 23,
+    title: 'DALL·E 3 模型集成',
+    description: 'OpenAI 将其先进的图像生成模型 DALL·E 3 深度集成到其产品线中，可通过 API 和 ChatGPT Plus 使用。',
+    company: 'OpenAI',
+    country: '美国',
+    category: 'Image Generation',
+    pricing: '商业',
+    version: '3',
+    date: '2025-05-15T10:00:00Z',
+    link: 'https://openai.com/dall-e-3',
+    icon: Palette,
+  },
 ];
-
