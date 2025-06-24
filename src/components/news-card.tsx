@@ -5,7 +5,7 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { ArrowUpRight, MapPin } from 'lucide-react';
-import { format, formatDistanceToNow } from 'date-fns';
+import { format } from 'date-fns';
 import { zhCN } from 'date-fns/locale';
 
 type NewsCardProps = {
@@ -62,8 +62,8 @@ export function NewsCard({ news }: NewsCardProps) {
         <CardDescription className="leading-relaxed">{news.description}</CardDescription>
       </CardContent>
       <CardFooter className="flex justify-between items-center text-sm text-muted-foreground border-t pt-4">
-        <time dateTime={news.date} title={format(cardDate, "MMMM d, yyyy 'at' h:mm a", { locale: zhCN })}>
-            {formatDistanceToNow(cardDate, { addSuffix: true, locale: zhCN })}
+        <time dateTime={news.date} title={format(cardDate, "PPPPp", { locale: zhCN })}>
+            {format(cardDate, 'yyyy年M月d日', { locale: zhCN })}
         </time>
         <Button asChild size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground">
           <a href={news.link} target="_blank" rel="noopener noreferrer">
