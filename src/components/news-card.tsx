@@ -4,7 +4,7 @@ import type { NewsUpdate } from '@/lib/data';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, MapPin } from 'lucide-react';
 import { format, formatDistanceToNow } from 'date-fns';
 import { zhCN } from 'date-fns/locale';
 
@@ -49,6 +49,12 @@ export function NewsCard({ news }: NewsCardProps) {
             <Badge variant="secondary">{news.category}</Badge>
             <Badge variant="outline" className={pricingColors[news.pricing]}>{news.pricing}</Badge>
             {news.version && <Badge variant="outline">{news.version}</Badge>}
+            {news.country && (
+              <Badge variant="outline" className="flex items-center gap-1">
+                <MapPin className="w-3 h-3" />
+                {news.country}
+              </Badge>
+            )}
           </div>
         </div>
       </CardHeader>
