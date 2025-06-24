@@ -20,6 +20,12 @@ const companyColors: Record<NewsUpdate['company'], string> = {
     'Anthropic': 'bg-amber-100 text-amber-800 border-amber-200',
 };
 
+const pricingColors: Record<NewsUpdate['pricing'], string> = {
+    '商业': 'bg-purple-100 text-purple-800 border-purple-200',
+    '开源': 'bg-orange-100 text-orange-800 border-orange-200',
+    '研究': 'bg-gray-100 text-gray-800 border-gray-200',
+};
+
 
 export function NewsCard({ news }: NewsCardProps) {
   const Icon = news.icon;
@@ -33,9 +39,11 @@ export function NewsCard({ news }: NewsCardProps) {
         </div>
         <div className="flex-1">
           <CardTitle className="text-lg leading-tight mb-1">{news.title}</CardTitle>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 flex-wrap mt-2">
             <Badge variant="outline" className={companyColors[news.company]}>{news.company}</Badge>
             <Badge variant="secondary">{news.category}</Badge>
+            <Badge variant="outline" className={pricingColors[news.pricing]}>{news.pricing}</Badge>
+            {news.version && <Badge variant="outline">{news.version}</Badge>}
           </div>
         </div>
       </CardHeader>

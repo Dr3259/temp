@@ -18,13 +18,30 @@ export default function Home() {
       update.title.toLowerCase().includes(lowercasedFilter) ||
       update.description.toLowerCase().includes(lowercasedFilter) ||
       update.company.toLowerCase().includes(lowercasedFilter) ||
-      update.category.toLowerCase().includes(lowercasedFilter)
+      update.category.toLowerCase().includes(lowercasedFilter) ||
+      update.pricing.toLowerCase().includes(lowercasedFilter) ||
+      (update.version && update.version.toLowerCase().includes(lowercasedFilter))
     );
   }, [searchTerm]);
 
   const sortedUpdates = useMemo(() => {
     return filteredUpdates.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
   }, [filteredUpdates]);
+
+  const groupedUpdates = useMemo(() => {
+    return sortedUpdates.reduce((acc, update) => {
+      const key = update.pricing;
+      if (!acc[key]) {
+        acc[key] = [];
+      }
+      acc[key].push(update);
+      return acc;
+    }, {} as Record<NewsUpdate['pricing'], NewsUpdate[]>);
+  }, [sortedUpdates]);
+
+  const pricingOrder: NewsUpdate['pricing'][] = ['商业', '开源', '研究'];
+  const sortedGroups = pricingOrder.filter(p => groupedUpdates[p] && groupedUpdates[p].length > 0);
+
 
   return (
     <div className="min-h-screen bg-background text-foreground font-body">
@@ -73,7 +90,7 @@ export default function Home() {
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
           <Input
             type="search"
-            placeholder="按关键字、公司或类别搜索更新..."
+            placeholder="按关键字、公司、类别或定价搜索更新..."
             className="w-full pl-10 py-6 text-base rounded-lg shadow-sm"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
@@ -81,9 +98,16 @@ export default function Home() {
         </div>
 
         {sortedUpdates.length > 0 ? (
-          <div className="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {sortedUpdates.map((update) => (
-              <NewsCard key={update.id} news={update} />
+          <div className="space-y-12">
+            {sortedGroups.map(pricing => (
+              <section key={pricing}>
+                <h2 className="text-3xl font-bold mb-6 border-b pb-3 text-foreground">{pricing}</h2>
+                <div className="grid gap-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+                  {groupedUpdates[pricing].map((update) => (
+                    <NewsCard key={update.id} news={update} />
+                  ))}
+                </div>
+              </section>
             ))}
           </div>
         ) : (
