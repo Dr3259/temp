@@ -57,15 +57,15 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 10,
-    title: 'Command R+',
-    description: 'Cohere 发布了 Command R+，这是一款专为企业级工作负载设计的高性能、可扩展的语言模型。',
+    title: 'Command A',
+    description: 'Cohere 的高性能模型，拥有 111B 参数和 256K 上下文窗口，专为企业级应用设计，在多语言和 RAG 能力上表现卓越。',
     company: 'Cohere',
     country: '加拿大',
     category: 'LLM',
     pricing: '商业',
-    version: 'Command R+',
-    date: '2024-04-04T10:00:00Z',
-    link: 'https://txt.cohere.com/command-r-plus-production-ready-ai/',
+    version: '111B',
+    date: '2025-03-04T10:00:00Z',
+    link: 'https://docs.cohere.com/v2/changelog',
     icon: MessageCircle,
   },
   {
@@ -147,7 +147,7 @@ export const newsUpdates: NewsUpdate[] = [
   {
     id: 18,
     title: 'DBRX 大模型',
-    description: 'Databricks 发布了 DBRX，这是一款拥有 132B 参数的 MoE 架构开源大语言模型，在多项基准测试中表现出色。',
+    description: '一款拥有 132B 参数的 MoE 架构开源大语言模型，在多项基准测试中表现出色。',
     company: 'Databricks',
     country: '美国',
     category: 'LLM',
@@ -691,5 +691,17 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2023-04-27T10:00:00Z',
     link: 'https://www.palantir.com/platforms/aip/',
     icon: Network,
+  },
+  {
+    id: 62,
+    title: 'Aya Vision',
+    description: '一款支持图像问答、图像翻译和图文生成的多模态大语言模型，扩展了 Cohere 在视觉理解领域的能力。',
+    company: 'Cohere',
+    country: '加拿大',
+    category: 'Image Generation',
+    pricing: '商业',
+    date: '2025-02-27T10:00:00Z',
+    link: 'https://docs.cohere.com/v2/changelog',
+    icon: ImageIcon,
   }
 ];
