@@ -116,11 +116,11 @@ export default function Home() {
             alt="Blue mountains background"
             fill
             style={{ objectFit: 'cover' }}
-            className="opacity-40 dark:opacity-50"
+            className="opacity-50 dark:opacity-60"
             data-ai-hint="mountains landscape"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-card via-card/60 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
         </div>
 
         <div className="container mx-auto px-4 relative z-10">
