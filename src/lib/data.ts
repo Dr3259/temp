@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -168,6 +168,42 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2024-02-22T14:00:00Z',
     link: 'https://stability.ai/stablediffusion3',
     icon: Palette,
+  },
+  {
+    id: 91,
+    title: 'Darktrace ActiveAI Security Platform',
+    description: '一个基于自学习AI（Enterprise Immune System）的网络安全平台，能够实时检测和自主响应整个数字环境中的网络威胁。',
+    company: 'Darktrace',
+    country: '英国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2015-01-01T10:00:00Z',
+    link: 'https://www.darktrace.com/en/cyber-ai-platform/',
+    icon: Shield,
+  },
+  {
+    id: 92,
+    title: 'Synthesia Video Platform',
+    description: '一个领先的AI视频生成平台，允许用户通过文本输入快速创建带有逼真AI虚拟形象的专业视频，支持多种语言。',
+    company: 'Synthesia',
+    country: '英国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2017-01-01T10:00:00Z',
+    link: 'https://www.synthesia.io/',
+    icon: Video,
+  },
+  {
+    id: 93,
+    title: 'BenevolentAI Platform',
+    description: '一个用于加速药物发现和开发的端到端AI平台，整合了从早期研究到临床开发的多个环节，旨在发现新的治疗方法。',
+    company: 'BenevolentAI',
+    country: '英国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://www.benevolent.com/benevolent-platform',
+    icon: BrainCircuit,
   },
   {
     id: 17,
