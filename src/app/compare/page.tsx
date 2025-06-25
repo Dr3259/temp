@@ -142,7 +142,7 @@ export default function ComparePage() {
                 </Accordion>
             </main>
              <footer className="text-center py-6 text-sm text-muted-foreground border-t bg-card">
-                <p>&copy; {new Date().getFullYear()} AI产业每日文摘. 版权所有.</p>
+                <p>&copy; {new Date().getFullYear()} AI产业观察. 版权所有.</p>
             </footer>
         </div>
     );
