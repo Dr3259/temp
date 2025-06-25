@@ -420,7 +420,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
-    link: 'https://en.wikipedia.org/wiki/Haptik',
+    link: 'https://www.haptik.ai/',
     logo: 'https://logo.clearbit.com/haptik.ai',
     logo_hint: 'haptik logo',
   },
@@ -537,7 +537,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     pricing: '商业',
     date: '2017-01-01T10:00:00Z',
-    link: 'https://en.wikipedia.org/wiki/Samsung_SDS',
+    link: 'https://www.samsungsds.com/',
     logo: 'https://logo.clearbit.com/samsungsds.com',
     logo_hint: 'samsung brightics',
   },
@@ -550,7 +550,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
-    link: 'https://en.wikipedia.org/wiki/Doosan_Robotics',
+    link: 'https://www.doosanrobotics.com/',
     logo: 'https://logo.clearbit.com/doosanrobotics.com',
     logo_hint: 'doosan robotics',
   },
@@ -1018,7 +1018,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
-    link: 'https://riiid.com/',
+    link: 'https://riiid.co/',
     logo: 'https://logo.clearbit.com/riiid.co',
     logo_hint: 'riiid logo',
   },
@@ -1356,5 +1356,6 @@ export const newsUpdates: NewsUpdate[] = [
     
 
     
+
 
 
