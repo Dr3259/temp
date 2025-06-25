@@ -4,6 +4,7 @@ import { Card, CardHeader } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { format } from 'date-fns';
 import { zhCN } from 'date-fns/locale';
@@ -31,7 +32,6 @@ const getGroupedAndSortedData = () => {
 };
 
 function ModelListItem({ news }: { news: NewsUpdate }) {
-    const Icon = news.icon;
     const cardDate = new Date(news.date);
 
     const pricingColors: Record<NewsUpdate['pricing'], string> = {
@@ -42,15 +42,20 @@ function ModelListItem({ news }: { news: NewsUpdate }) {
     };
 
     return (
-        <div className="p-4 border bg-background rounded-lg flex flex-col sm:flex-row gap-4 justify-between items-start hover:bg-muted/50 transition-colors">
-            <div className="flex gap-4 items-start flex-1">
-                <div className="bg-primary/10 p-2 rounded-lg flex-shrink-0 mt-1">
-                  <Icon className="w-5 h-5 text-primary" />
-                </div>
-                <div>
+        <div className="p-4 border bg-card rounded-lg flex flex-col sm:flex-row gap-4 justify-between items-start hover:shadow-md transition-shadow">
+            <div className="flex gap-4 items-center flex-1">
+                <Image
+                  src={news.logo}
+                  alt={`${news.company} logo`}
+                  width={40}
+                  height={40}
+                  className="rounded-md border flex-shrink-0"
+                  data-ai-hint={news.logo_hint}
+                />
+                <div className="flex-1">
                     <h4 className="font-semibold text-base">{news.title}</h4>
-                    <p className="text-sm text-muted-foreground mb-2">{news.company}</p>
-                    <div className="flex items-center gap-2 flex-wrap">
+                    <p className="text-sm text-muted-foreground">{news.company}</p>
+                    <div className="flex items-center gap-2 flex-wrap mt-2">
                         <Badge variant="secondary">{news.country}</Badge>
                         <Badge variant="outline" className={pricingColors[news.pricing]}>{news.pricing}</Badge>
                         {news.version && <Badge variant="outline">{news.version}</Badge>}

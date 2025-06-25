@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from 'react';
+import Image from 'next/image';
 import type { NewsUpdate } from '@/lib/data';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -22,7 +23,6 @@ const pricingColors: Record<NewsUpdate['pricing'], string> = {
 
 
 export function NewsCard({ news }: NewsCardProps) {
-  const Icon = news.icon;
   const cardDate = new Date(news.date);
   const [formattedTitle, setFormattedTitle] = useState(news.date); // Fallback to ISO string
 
@@ -32,33 +32,41 @@ export function NewsCard({ news }: NewsCardProps) {
   }, [news.date]);
 
   return (
-    <Card className="flex flex-col h-full bg-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 ease-in-out group">
-      <CardHeader className="flex flex-row items-start gap-4 space-y-0 pb-4">
-        <div className="bg-primary/10 p-3 rounded-lg flex-shrink-0">
-          <Icon className="w-6 h-6 text-primary" />
-        </div>
+    <Card className="flex flex-col h-full bg-card hover:shadow-lg hover:-translate-y-1 transition-all duration-300 ease-in-out group border-transparent hover:border-primary/20">
+      <CardHeader className="flex flex-row items-center gap-4">
+        <Image
+          src={news.logo}
+          alt={`${news.company} logo`}
+          width={40}
+          height={40}
+          className="rounded-md border"
+          data-ai-hint={news.logo_hint}
+        />
         <div className="flex-1">
-          <CardTitle className="text-lg font-semibold leading-tight mb-2">{news.title}</CardTitle>
-          <div className="flex items-center gap-2 flex-wrap">
+          <CardTitle className="text-base font-semibold leading-tight">{news.title}</CardTitle>
+          <p className="text-sm text-muted-foreground">{news.company}</p>
+        </div>
+      </CardHeader>
+      <CardContent className="flex-grow text-sm">
+        <CardDescription className="leading-relaxed">{news.description}</CardDescription>
+      </CardContent>
+      <CardFooter className="flex-col items-start gap-4 pt-4 border-t">
+         <div className="flex items-center gap-2 flex-wrap">
             <Badge variant="secondary">{news.category}</Badge>
             <Badge variant="outline" className={pricingColors[news.pricing]}>{news.pricing}</Badge>
             {news.version && <Badge variant="outline">{news.version}</Badge>}
-          </div>
         </div>
-      </CardHeader>
-      <CardContent className="flex-grow">
-        <CardDescription className="leading-relaxed">{news.description}</CardDescription>
-      </CardContent>
-      <CardFooter className="flex justify-between items-center text-sm text-muted-foreground border-t pt-4">
-        <time dateTime={news.date} title={formattedTitle}>
-            {format(cardDate, 'yyyy年M月d日', { locale: zhCN })}
-        </time>
-        <Button asChild size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground">
-          <a href={news.link} target="_blank" rel="noopener noreferrer">
-            了解更多
-            <ArrowUpRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </a>
-        </Button>
+        <div className="w-full flex justify-between items-center">
+            <time dateTime={news.date} title={formattedTitle} className="text-xs text-muted-foreground">
+                {format(cardDate, 'yyyy年M月d日', { locale: zhCN })}
+            </time>
+            <Button asChild size="sm" className="bg-accent hover:bg-accent/90 text-accent-foreground text-xs h-8">
+              <a href={news.link} target="_blank" rel="noopener noreferrer">
+                了解更多
+                <ArrowUpRight className="ml-1.5 h-3 w-3 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </a>
+            </Button>
+        </div>
       </CardFooter>
     </Card>
   );
