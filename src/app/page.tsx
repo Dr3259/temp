@@ -92,7 +92,7 @@ export default function Home() {
             <h1 className="text-4xl md:text-5xl font-bold text-foreground tracking-tight">全球AI观察</h1>
           </div>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            探索全球AI模型、产品与公司。
+            探索全球AI模型、产品与公司，抹平全球AI信息差。
           </p>
         </div>
       </header>

@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
   title: '全球AI观察',
-  description: '探索全球AI模型、产品与公司。',
+  description: '探索全球AI模型、产品与公司，抹平全球AI信息差。',
 };
 
 export default function RootLayout({
