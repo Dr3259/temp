@@ -1542,8 +1542,37 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://elevenlabs.io/',
     logo: 'https://logo.clearbit.com/elevenlabs.io',
     logo_hint: 'elevenlabs logo',
+  },
+  {
+    id: 210,
+    title: 'Claude 3 Opus',
+    description: 'Anthropic的旗舰模型，在高度复杂的任务上提供顶尖性能，为策略、研发和复杂工作流设定了新标准。',
+    company: 'Anthropic',
+    country: '美国',
+    category: 'LLM',
+    pricing: '商业',
+    version: 'Claude 3 Opus',
+    date: '2024-03-04T10:00:00Z',
+    link: 'https://www.anthropic.com/news/claude-3-family',
+    logo: 'https://logo.clearbit.com/anthropic.com',
+    logo_hint: 'anthropic logo',
+  },
+  {
+    id: 211,
+    title: 'Claude 3 Haiku',
+    description: 'Anthropic最快、最紧凑的模型，为需要实时响应的简单查询和任务提供接近即时的响应速度，例如实时聊天和内容审核。',
+    company: 'Anthropic',
+    country: '美国',
+    category: 'LLM',
+    pricing: '商业',
+    version: 'Claude 3 Haiku',
+    date: '2024-03-04T10:00:00Z',
+    link: 'https://www.anthropic.com/news/claude-3-family',
+    logo: 'https://logo.clearbit.com/anthropic.com',
+    logo_hint: 'anthropic logo',
   }
 ];
+
 
 
 
