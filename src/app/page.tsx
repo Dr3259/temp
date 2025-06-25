@@ -2,6 +2,7 @@
 "use client";
 
 import { useState, useMemo } from 'react';
+import Image from 'next/image';
 import { Search, Globe, Filter } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { NewsCard } from '@/components/news-card';
@@ -108,13 +109,30 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background text-foreground font-body">
-      <header className="py-12 text-center bg-card border-b">
-        <div className="container mx-auto px-4">
-          <div className="flex justify-center items-center gap-4 mb-2">
-            <Globe className="w-10 h-10 text-primary" />
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground tracking-tight">全球AI观察</h1>
+      <header className="relative bg-card border-b py-20 sm:py-28 text-center overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="https://placehold.co/1600x900.png"
+            alt="Abstract AI background"
+            fill
+            style={{ objectFit: 'cover' }}
+            className="opacity-5 dark:opacity-10"
+            data-ai-hint="abstract network"
+            priority
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-card via-card/80 to-transparent" />
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="flex justify-center items-center gap-4 mb-4">
+            <div className="p-3 bg-primary/10 rounded-full border border-primary/20">
+              <Globe className="w-10 h-10 text-primary" />
+            </div>
           </div>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <h1 className="text-4xl md:text-6xl font-bold text-foreground tracking-tight">
+            全球AI观察
+          </h1>
+          <p className="text-lg text-muted-foreground max-w-3xl mx-auto mt-6">
             探索全球AI模型、产品与公司，抹平全球AI信息差。
           </p>
         </div>

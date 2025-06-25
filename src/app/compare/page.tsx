@@ -103,17 +103,17 @@ export default function ComparePage() {
 
     return (
         <div className="min-h-screen bg-background text-foreground font-body">
-             <header className="py-8 text-center bg-card border-b sticky top-0 z-10">
+             <header className="py-6 bg-background/80 backdrop-blur-sm border-b sticky top-0 z-10">
                 <div className="container mx-auto px-4 relative flex justify-center items-center">
                     <Link href="/" className="absolute left-4 top-1/2 -translate-y-1/2">
-                        <Button variant="outline" size="icon" className="h-10 w-10">
+                        <Button variant="ghost" size="icon" className="h-10 w-10">
                             <ArrowLeft className="h-5 w-5" />
                             <span className="sr-only">返回首页</span>
                         </Button>
                     </Link>
                     <div className="text-center">
-                      <h1 className="text-3xl md:text-4xl font-bold text-foreground tracking-tight">AI 模型维度对比</h1>
-                      <p className="text-md text-muted-foreground max-w-2xl mx-auto mt-2">
+                      <h1 className="text-2xl font-bold text-foreground tracking-tight">AI 模型维度对比</h1>
+                      <p className="text-sm text-muted-foreground max-w-2xl mx-auto mt-1">
                           按不同维度浏览最新的 AI 模型和产品。
                       </p>
                     </div>
