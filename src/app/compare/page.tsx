@@ -8,6 +8,7 @@ import Image from 'next/image';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { format } from 'date-fns';
 import { zhCN } from 'date-fns/locale';
+import { cn } from '@/lib/utils';
 
 const getGroupedAndSortedData = () => {
     const groupedByCategory = newsUpdates.reduce((acc, update) => {
@@ -31,8 +32,24 @@ const getGroupedAndSortedData = () => {
     }));
 };
 
+const itemTypeStyles: Record<NewsUpdate['itemType'], { badge: string; bg: string }> = {
+    'Product': {
+        badge: 'bg-blue-100 text-blue-800 border-blue-200 dark:bg-blue-900/50 dark:text-blue-300 dark:border-blue-800',
+        bg: 'bg-card'
+    },
+    'Service': {
+        badge: 'bg-green-100 text-green-800 border-green-200 dark:bg-green-900/50 dark:text-green-300 dark:border-green-800',
+        bg: 'bg-green-50/[0.5] dark:bg-green-500/5'
+    },
+    'Research': {
+        badge: 'bg-indigo-100 text-indigo-800 border-indigo-200 dark:bg-indigo-900/50 dark:text-indigo-300 dark:border-indigo-800',
+        bg: 'bg-indigo-50/[0.5] dark:bg-indigo-500/5'
+    }
+};
+
 function ModelListItem({ news }: { news: NewsUpdate }) {
     const cardDate = new Date(news.date);
+    const itemStyle = itemTypeStyles[news.itemType];
 
     const pricingColors: Record<NewsUpdate['pricing'], string> = {
         '商业': 'bg-purple-100 text-purple-800 border-purple-200 dark:bg-purple-900/50 dark:text-purple-300 dark:border-purple-800',
@@ -42,7 +59,7 @@ function ModelListItem({ news }: { news: NewsUpdate }) {
     };
 
     return (
-        <div className="p-4 border bg-card rounded-lg flex flex-col sm:flex-row gap-4 justify-between items-start hover:shadow-md transition-shadow">
+        <div className={cn("p-4 border rounded-lg flex flex-col sm:flex-row gap-4 justify-between items-start hover:shadow-md transition-shadow", itemStyle.bg)}>
             <div className="flex gap-4 items-center flex-1">
                 <Image
                   src={news.logo}
@@ -59,6 +76,7 @@ function ModelListItem({ news }: { news: NewsUpdate }) {
                         {news.parentCompany && ` (${news.parentCompany})`}
                     </p>
                     <div className="flex items-center gap-2 flex-wrap mt-2">
+                        <Badge variant="outline" className={itemStyle.badge}>{news.itemType}</Badge>
                         <Badge variant="secondary">{news.country}</Badge>
                         <Badge variant="outline" className={pricingColors[news.pricing]}>{news.pricing}</Badge>
                         {news.version && <Badge variant="outline">{news.version}</Badge>}

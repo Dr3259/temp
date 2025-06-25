@@ -9,9 +9,25 @@ import { Badge } from '@/components/ui/badge';
 import { ArrowUpRight } from 'lucide-react';
 import { format } from 'date-fns';
 import { zhCN } from 'date-fns/locale';
+import { cn } from '@/lib/utils';
 
 type NewsCardProps = {
   news: NewsUpdate;
+};
+
+const itemTypeStyles: Record<NewsUpdate['itemType'], { badge: string; bg: string }> = {
+    'Product': {
+        badge: 'bg-blue-100 text-blue-800 border-blue-200 dark:bg-blue-900/50 dark:text-blue-300 dark:border-blue-800',
+        bg: 'bg-card'
+    },
+    'Service': {
+        badge: 'bg-green-100 text-green-800 border-green-200 dark:bg-green-900/50 dark:text-green-300 dark:border-green-800',
+        bg: 'bg-green-50/[0.5] dark:bg-green-500/5'
+    },
+    'Research': {
+        badge: 'bg-indigo-100 text-indigo-800 border-indigo-200 dark:bg-indigo-900/50 dark:text-indigo-300 dark:border-indigo-800',
+        bg: 'bg-indigo-50/[0.5] dark:bg-indigo-500/5'
+    }
 };
 
 const pricingColors: Record<NewsUpdate['pricing'], string> = {
@@ -25,6 +41,7 @@ const pricingColors: Record<NewsUpdate['pricing'], string> = {
 export function NewsCard({ news }: NewsCardProps) {
   const cardDate = new Date(news.date);
   const [formattedTitle, setFormattedTitle] = useState(news.date); // Fallback to ISO string
+  const itemStyle = itemTypeStyles[news.itemType];
 
   useEffect(() => {
     // This runs only on the client, after hydration, to prevent mismatch
@@ -32,7 +49,7 @@ export function NewsCard({ news }: NewsCardProps) {
   }, [news.date]);
 
   return (
-    <Card className="flex flex-col h-full bg-card hover:shadow-lg hover:-translate-y-1 transition-all duration-300 ease-in-out group border-transparent hover:border-primary/20">
+    <Card className={cn("flex flex-col h-full hover:shadow-lg hover:-translate-y-1 transition-all duration-300 ease-in-out group border-transparent hover:border-primary/20", itemStyle.bg)}>
       <CardHeader className="flex flex-row items-center gap-4">
         <Image
           src={news.logo}
@@ -55,6 +72,7 @@ export function NewsCard({ news }: NewsCardProps) {
       </CardContent>
       <CardFooter className="flex-col items-start gap-4 pt-4 border-t">
          <div className="flex items-center gap-2 flex-wrap">
+            <Badge variant="outline" className={itemStyle.badge}>{news.itemType}</Badge>
             <Badge variant="secondary">{news.category}</Badge>
             <Badge variant="outline" className={pricingColors[news.pricing]}>{news.pricing}</Badge>
             {news.version && <Badge variant="outline">{news.version}</Badge>}
