@@ -54,7 +54,10 @@ function ModelListItem({ news }: { news: NewsUpdate }) {
                 />
                 <div className="flex-1">
                     <h4 className="font-semibold text-base">{news.title}</h4>
-                    <p className="text-sm text-muted-foreground">{news.company}</p>
+                    <p className="text-sm text-muted-foreground">
+                        {news.company}
+                        {news.parentCompany && ` (${news.parentCompany})`}
+                    </p>
                     <div className="flex items-center gap-2 flex-wrap mt-2">
                         <Badge variant="secondary">{news.country}</Badge>
                         <Badge variant="outline" className={pricingColors[news.pricing]}>{news.pricing}</Badge>

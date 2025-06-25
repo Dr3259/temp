@@ -865,6 +865,7 @@ export const newsUpdates: NewsUpdate[] = [
     title: 'iiQworks 数字化平台',
     description: '整合了仿真规划与远程服务模块的数字化平台，旨在简化工业机器人的编程和部署，降低自动化门槛。',
     company: 'KUKA',
+    parentCompany: 'Midea Group',
     country: '德国',
     category: 'Platform',
     pricing: '商业',
