@@ -1,10 +1,11 @@
+
 import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare, Moon, Network, Shield, Video, Search } from 'lucide-react';
 
 export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'DeepBio' | 'Riiid' | 'Supertone' | 'SELVAS AI';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'DeepBio' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -57,15 +58,15 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 10,
-    title: 'Command R+ 企业模型',
-    description: 'Cohere的旗舰企业级模型，为实际工作流程优化，在多语言支持、RAG和工具使用方面表现卓越。',
+    title: 'Embed v3 语义引擎',
+    description: 'Cohere的最新语义引擎，支持千亿级数据实时检索，显著提升了金融文档等领域的解析效率。',
     company: 'Cohere',
     country: '加拿大',
-    category: 'LLM',
+    category: 'Developer Tools',
     pricing: '商业',
-    version: 'Command R+',
-    date: '2024-04-04T10:00:00Z',
-    link: 'https://cohere.com/blog/command-r-plus-for-business',
+    version: 'Embed v3',
+    date: '2025-01-01T10:00:00Z',
+    link: 'https://cohere.com/models/embed',
     icon: MessageCircle,
   },
   {
@@ -1423,5 +1424,56 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.selvasai.com/en/service/aivoice-recognition',
     icon: Speaker,
+  },
+  {
+    id: 142,
+    title: '全渠道客服自动化平台',
+    description: '一个全渠道的企业级客服自动化平台，其最新的Agent+智能体支持多语言工单生成和情感分析，大幅提升客户交互效率。',
+    company: 'Ada',
+    country: '加拿大',
+    category: 'Platform',
+    pricing: '商业',
+    version: 'Agent+',
+    date: '2025-01-01T10:00:00Z',
+    link: 'https://www.ada.cx/',
+    icon: Bot,
+  },
+  {
+    id: 143,
+    title: 'AI药物发现平台',
+    description: '一个AI驱动的基因组学平台，用于精准预测基因突变的影响并发现新的药物靶点，与辉瑞等制药巨头合作加速罕见病研究。',
+    company: 'Deep Genomics',
+    country: '加拿大',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2025-01-01T10:00:00Z',
+    link: 'https://www.deepgenomics.com/',
+    icon: BrainCircuit,
+  },
+  {
+    id: 144,
+    title: '人形机器人Phoenix',
+    description: '一款通用型人形机器人，具备灵巧的机械手操作能力，设计用于在仓储、物流等多种场景中执行复杂任务。',
+    company: 'Sanctuary AI',
+    country: '加拿大',
+    category: 'Platform',
+    pricing: '商业',
+    version: 'Phoenix',
+    date: '2025-01-01T10:00:00Z',
+    link: 'https://www.sanctuary.ai/',
+    icon: Bot,
+  },
+  {
+    id: 145,
+    title: 'AI芯片Grayskull',
+    description: '由传奇芯片架构师Jim Keller领导，其Grayskull AI芯片以卓越的能效和算力表现，为下一代数据中心和边缘计算提供动力。',
+    company: 'Tenstorrent',
+    country: '加拿大',
+    category: 'Platform',
+    pricing: '商业',
+    version: 'Grayskull',
+    date: '2025-01-01T10:00:00Z',
+    link: 'https://tenstorrent.com/',
+    icon: Cpu,
   }
 ];
