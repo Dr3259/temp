@@ -2,13 +2,14 @@
 "use client";
 
 import { useState, useMemo } from 'react';
-import { Search, Globe } from 'lucide-react';
+import { Search, Globe, Filter } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { NewsCard } from '@/components/news-card';
 import { newsUpdates, type NewsUpdate } from '@/lib/data';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -17,7 +18,7 @@ export default function Home() {
   const [selectedCategory, setSelectedCategory] = useState('所有类别');
   const [selectedPricing, setSelectedPricing] = useState('所有价格');
 
-  const countries = useMemo(() => {
+  const { countries, countryCounts } = useMemo(() => {
     const countryCounts = newsUpdates.reduce((acc, update) => {
       acc[update.country] = (acc[update.country] || 0) + 1;
       return acc;
@@ -26,7 +27,7 @@ export default function Home() {
     const sortedCountries = Array.from(new Set(newsUpdates.map(u => u.country)))
       .sort((a, b) => countryCounts[b] - countryCounts[a]);
     
-    return ['所有国家', ...sortedCountries];
+    return { countries: ['所有国家', ...sortedCountries], countryCounts };
   }, []);
   const categories = useMemo(() => ['所有类别', ...Array.from(new Set(newsUpdates.map(u => u.category))).sort()], []);
   const pricings = useMemo(() => ['所有价格', ...Array.from(new Set(newsUpdates.map(u => u.pricing)))], []);
@@ -68,7 +69,14 @@ export default function Home() {
       return acc;
     }, {} as Record<string, NewsUpdate[]>);
 
-    const sortedCountries = Object.keys(groupedByCountry).sort((a, b) => groupedByCountry[b].length - groupedByCountry[a].length);
+    const countryUpdateCounts = Object.keys(groupedByCountry).reduce((acc, country) => {
+        acc[country] = groupedByCountry[country].length;
+        return acc;
+    }, {} as Record<string, number>);
+
+    const sortedCountries = Object.keys(groupedByCountry).sort((a, b) => {
+        return countryUpdateCounts[b] - countryUpdateCounts[a];
+    });
 
     return sortedCountries.map(country => {
       const countryUpdates = groupedByCountry[country];
@@ -82,7 +90,11 @@ export default function Home() {
         return acc;
       }, {} as Record<string, NewsUpdate[]>);
 
-      const sortedCompanies = Object.keys(groupedByCompany).sort((a, b) => groupedByCompany[b].length - groupedByCompany[a].length);
+      const sortedCompanies = Object.keys(groupedByCompany).sort((a, b) => {
+          const countA = groupedByCompany[a].length;
+          const countB = groupedByCompany[b].length;
+          return countB - countA;
+      });
 
       const companies = sortedCompanies.map(company => {
         const updates = groupedByCompany[company];
@@ -108,68 +120,81 @@ export default function Home() {
       </header>
 
       <main className="container mx-auto px-4 py-8 md:py-12">
-        <div className="space-y-4 mb-8 md:mb-12 p-6 bg-card rounded-xl border shadow-sm">
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
-              <div className="relative sm:col-span-2 md:col-span-4">
-                <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                <Input
-                  type="search"
-                  placeholder="按关键字、公司、描述搜索..."
-                  className="w-full pl-10 h-11 text-base rounded-lg"
-                  value={searchTerm}
-                  onChange={(e) => setSearchTerm(e.target.value)}
-                />
-              </div>
-              <Select value={selectedCountry} onValueChange={setSelectedCountry}>
-                <SelectTrigger className="h-11 text-base rounded-lg">
-                  <SelectValue placeholder="所有国家" />
-                </SelectTrigger>
-                <SelectContent>
-                  {countries.map(country => (
-                    <SelectItem key={country} value={country}>{country}</SelectItem>
-                  ))}
-                </SelectContent>
-              </Select>
-              <Select value={selectedCategory} onValueChange={setSelectedCategory}>
-                <SelectTrigger className="h-11 text-base rounded-lg">
-                  <SelectValue placeholder="所有类别" />
-                </SelectTrigger>
-                <SelectContent>
-                  {categories.map(category => (
-                    <SelectItem key={category} value={category}>{category}</SelectItem>
-                  ))}
-                </SelectContent>
-              </Select>
-               <Select value={selectedPricing} onValueChange={setSelectedPricing}>
-                <SelectTrigger className="h-11 text-base rounded-lg">
-                  <SelectValue placeholder="所有价格" />
-                </SelectTrigger>
-                <SelectContent>
-                  {pricings.map(pricing => (
-                    <SelectItem key={pricing} value={pricing}>{pricing}</SelectItem>
-                  ))}
-                </SelectContent>
-              </Select>
-              <div className="flex flex-col sm:flex-row gap-4 sm:col-span-2 md:col-span-1 md:col-start-4 justify-end">
-                <Select value={sortBy} onValueChange={setSortBy}>
-                  <SelectTrigger className="w-full h-11 text-base rounded-lg">
-                    <SelectValue placeholder="排序方式" />
-                  </SelectTrigger>
-                  <SelectContent>
-                    <SelectItem value="date">按发布日期排序</SelectItem>
-                    <SelectItem value="category">按类别排序</SelectItem>
-                  </SelectContent>
-                </Select>
-              </div>
-          </div>
-        </div>
-
-        <div className="mb-8 flex justify-end">
-          <Link href="/compare" passHref>
-            <Button variant="outline" className="h-11 text-base rounded-lg shadow-sm whitespace-nowrap">
-              切换到维度对比视图
-            </Button>
-          </Link>
+        <div className="mb-8 md:mb-12">
+          <Accordion type="single" collapsible className="w-full bg-card rounded-xl border shadow-sm">
+            <AccordionItem value="item-1" className="border-b-0">
+              <AccordionTrigger className="p-6 text-lg font-medium hover:no-underline data-[state=open]:border-b">
+                <div className="flex items-center gap-3">
+                  <Filter className="h-5 w-5 text-muted-foreground" />
+                  <span>搜索、筛选与视图切换</span>
+                </div>
+              </AccordionTrigger>
+              <AccordionContent>
+                <div className="space-y-6 p-6 pt-2">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+                    <div className="relative sm:col-span-2 md:col-span-4">
+                      <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+                      <Input
+                        type="search"
+                        placeholder="按关键字、公司、描述搜索..."
+                        className="w-full pl-10 h-11 text-base rounded-lg"
+                        value={searchTerm}
+                        onChange={(e) => setSearchTerm(e.target.value)}
+                      />
+                    </div>
+                    <Select value={selectedCountry} onValueChange={setSelectedCountry}>
+                      <SelectTrigger className="h-11 text-base rounded-lg">
+                        <SelectValue placeholder="所有国家" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {countries.map(country => (
+                          <SelectItem key={country} value={country}>{country} ({countryCounts[country] || 0})</SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                    <Select value={selectedCategory} onValueChange={setSelectedCategory}>
+                      <SelectTrigger className="h-11 text-base rounded-lg">
+                        <SelectValue placeholder="所有类别" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {categories.map(category => (
+                          <SelectItem key={category} value={category}>{category}</SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                    <Select value={selectedPricing} onValueChange={setSelectedPricing}>
+                      <SelectTrigger className="h-11 text-base rounded-lg">
+                        <SelectValue placeholder="所有价格" />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {pricings.map(pricing => (
+                          <SelectItem key={pricing} value={pricing}>{pricing}</SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                    <div className="flex flex-col sm:flex-row gap-4 sm:col-span-2 md:col-span-1 md:col-start-4 justify-end">
+                      <Select value={sortBy} onValueChange={setSortBy}>
+                        <SelectTrigger className="w-full h-11 text-base rounded-lg">
+                          <SelectValue placeholder="排序方式" />
+                        </SelectTrigger>
+                        <SelectContent>
+                          <SelectItem value="date">按发布日期排序</SelectItem>
+                          <SelectItem value="category">按类别排序</SelectItem>
+                        </SelectContent>
+                      </Select>
+                    </div>
+                  </div>
+                  <div className="flex justify-end">
+                    <Link href="/compare" passHref>
+                      <Button variant="outline" className="h-11 text-base rounded-lg shadow-sm whitespace-nowrap">
+                        切换到维度对比视图
+                      </Button>
+                    </Link>
+                  </div>
+                </div>
+              </AccordionContent>
+            </AccordionItem>
+          </Accordion>
         </div>
         
         {groupedAndSortedUpdates.length > 0 ? (
