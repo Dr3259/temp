@@ -5,7 +5,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'DeepBio' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'Tata Consultancy Services' | 'Mad Street Den' | 'SigTuple' | 'Fractal Analytics' | 'Flutura' | 'AIndra Systems' | 'CureMetrix' | 'Gnani.ai' | 'Ziroh Labs' | 'Rezo.ai' | 'Tagbin' | 'Arya.ai' | 'Niramai' | 'Locus.sh' | 'Wysa' | 'Wayve' | 'Tractable';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'DeepBio' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'Tata Consultancy Services' | 'Mad Street Den' | 'SigTuple' | 'Fractal Analytics' | 'Flutura' | 'AIndra Systems' | 'CureMetrix' | 'Gnani.ai' | 'Ziroh Labs' | 'Rezo.ai' | 'Tagbin' | 'Arya.ai' | 'Niramai' | 'Locus.sh' | 'Wysa' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota AI Research';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -1538,5 +1538,66 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2024-01-01T10:00:00Z',
     link: 'https://tractable.ai/',
     icon: Shield,
+  },
+  {
+    id: 152,
+    title: '工业机器人AI平台',
+    description: '与丰田、发那科等公司合作，通过AI实现生产线上物体的精确识别和异常检测，显著降低了70%的故障率。',
+    company: 'Preferred Networks',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2023-01-01T10:00:00Z',
+    link: 'https://www.preferred.jp/',
+    icon: Bot,
+  },
+  {
+    id: 153,
+    title: '连续思维机（CTM）',
+    description: '基于生物神经时序同步原理，支持复杂决策任务，成立一年估值破10亿美元。',
+    company: 'Sakana AI',
+    country: '日本',
+    category: 'Research',
+    pricing: '研究',
+    date: '2024-01-01T10:00:00Z',
+    link: 'https://sakana.ai/',
+    icon: BrainCircuit,
+  },
+  {
+    id: 154,
+    title: '零售洞察平台',
+    description: '动态优化库存周转率，为优衣库等零售巨头提供服务。',
+    company: 'ABEJA',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-01-01T10:00:00Z',
+    link: 'https://abejainc.com/',
+    icon: Database,
+  },
+  {
+    id: 155,
+    title: '日语聊天机器人Rinna',
+    description: '由前微软日本团队独立运营，拥有830万登录用户，支持情感对话和作词创作，并发布了首个本土化的13亿参数语言模型。',
+    company: 'Rinna',
+    country: '日本',
+    category: 'LLM',
+    pricing: '免费增值',
+    date: '2021-01-01T10:00:00Z',
+    link: 'https://rinna.co.jp/',
+    icon: MessagesSquare,
+  },
+  {
+    id: 156,
+    title: '生活支援机器人HSR',
+    description: '由深度学习驱动，可实现全自动整理房间，专注于养老护理场景的应用。',
+    company: 'Toyota AI Research',
+    parentCompany: 'Toyota',
+    country: '日本',
+    category: 'Platform',
+    pricing: '研究',
+    date: '2023-01-01T10:00:00Z',
+    link: 'https://www.tri.global/our-work/robotics',
+    icon: Bot,
   }
 ];
