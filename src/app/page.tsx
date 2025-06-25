@@ -10,6 +10,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
+import { Separator } from '@/components/ui/separator';
 
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -130,18 +131,18 @@ export default function Home() {
                 </div>
               </AccordionTrigger>
               <AccordionContent>
-                <div className="space-y-6 p-6 pt-2">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
-                    <div className="relative sm:col-span-2 md:col-span-4">
-                      <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-                      <Input
-                        type="search"
-                        placeholder="按关键字、公司、描述搜索..."
-                        className="w-full pl-10 h-11 text-base rounded-lg"
-                        value={searchTerm}
-                        onChange={(e) => setSearchTerm(e.target.value)}
-                      />
-                    </div>
+                <div className="space-y-6 p-6 pt-4">
+                  <div className="relative">
+                    <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+                    <Input
+                      type="search"
+                      placeholder="按关键字、公司、描述搜索..."
+                      className="w-full pl-10 h-11 text-base rounded-lg"
+                      value={searchTerm}
+                      onChange={(e) => setSearchTerm(e.target.value)}
+                    />
+                  </div>
+                  <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                     <Select value={selectedCountry} onValueChange={setSelectedCountry}>
                       <SelectTrigger className="h-11 text-base rounded-lg">
                         <SelectValue placeholder="所有国家" />
@@ -172,9 +173,11 @@ export default function Home() {
                         ))}
                       </SelectContent>
                     </Select>
-                    <div className="flex flex-col sm:flex-row gap-4 sm:col-span-2 md:col-span-1 md:col-start-4 justify-end">
+                  </div>
+                  <Separator />
+                  <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
                       <Select value={sortBy} onValueChange={setSortBy}>
-                        <SelectTrigger className="w-full h-11 text-base rounded-lg">
+                        <SelectTrigger className="w-full sm:w-[180px] h-11 text-base rounded-lg">
                           <SelectValue placeholder="排序方式" />
                         </SelectTrigger>
                         <SelectContent>
@@ -182,14 +185,11 @@ export default function Home() {
                           <SelectItem value="category">按类别排序</SelectItem>
                         </SelectContent>
                       </Select>
-                    </div>
-                  </div>
-                  <div className="flex justify-end">
-                    <Link href="/compare" passHref>
-                      <Button variant="outline" className="h-11 text-base rounded-lg shadow-sm whitespace-nowrap">
-                        切换到维度对比视图
-                      </Button>
-                    </Link>
+                      <Link href="/compare" passHref>
+                        <Button variant="outline" className="w-full sm:w-auto h-11 text-base rounded-lg shadow-sm whitespace-nowrap">
+                          切换到维度对比视图
+                        </Button>
+                      </Link>
                   </div>
                 </div>
               </AccordionContent>
