@@ -805,6 +805,47 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'xai logo',
   },
   {
+    id: 230,
+    title: 'Grok-1.5V 多模态模型',
+    description: 'Grok-1.5的升级版，增加了处理视觉信息的能力，能够理解图像、文档和图表，在真实世界空间理解基准测试中表现出色。',
+    company: 'xAI',
+    country: '美国',
+    category: 'LLM',
+    pricing: '商业',
+    version: '1.5V',
+    date: '2024-04-26T10:00:00Z',
+    link: 'https://x.ai/blog/grok-1.5v',
+    logo: 'https://logo.clearbit.com/x.ai',
+    logo_hint: 'xai logo',
+  },
+  {
+    id: 231,
+    title: 'Grok-2 图像生成模型',
+    description: 'Grok模型的最新版本，首次引入了由自研的Aurora模型驱动的图像生成能力，可供X Premium订阅用户使用。',
+    company: 'xAI',
+    country: '美国',
+    category: 'Image Generation',
+    pricing: '商业',
+    version: '2',
+    date: '2024-08-08T10:00:00Z',
+    link: 'https://x.ai/blog/grok-2',
+    logo: 'https://logo.clearbit.com/x.ai',
+    logo_hint: 'xai logo',
+  },
+  {
+    id: 232,
+    title: 'PromptIDE 开发环境',
+    description: '一个用于提示工程和可解释性研究的集成开发环境，提供SDK和工具来加速复杂提示技术的开发和分析。',
+    company: 'xAI',
+    country: '美国',
+    category: 'Developer Tools',
+    pricing: '研究',
+    date: '2023-11-08T10:00:00Z',
+    link: 'https://x.ai/blog/prompt-ide',
+    logo: 'https://logo.clearbit.com/x.ai',
+    logo_hint: 'xai logo',
+  },
+  {
     id: 78,
     title: 'PhariaAI 企业级AI操作系统',
     description: '一个企业级的生成式AI操作系统，支持混合执行、可解释性和合规性，专为政府和企业级应用设计。',
@@ -1787,6 +1828,7 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'baidu yiyan'
   }
 ];
+
 
 
 
