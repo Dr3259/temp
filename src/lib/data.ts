@@ -111,7 +111,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '4.5 Turbo',
     date: '2025-01-17T11:00:00Z',
     link: 'https://yiyan.baidu.com/',
-    logo: `${placeholderLogo}?text=B`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'wenxin yiyan',
   },
   {
@@ -139,7 +139,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'MAX',
     date: '2024-11-01T10:00:00Z',
     link: 'https://developers.sber.ru/docs/ru/gigachat/overview',
-    logo: `${placeholderLogo}?text=S`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'sberbank gigachat',
   },
   {
@@ -181,7 +181,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Wan2.1-VACE',
     date: '2025-01-15T10:00:00Z',
     link: 'https://tongyi.aliyun.com/wanxiang',
-    logo: `${placeholderLogo}?text=A`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'tongyi wanxiang',
   },
   {
@@ -195,7 +195,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'T1',
     date: '2024-06-01T10:00:00Z',
     link: 'https://hunyuan.tencent.com/',
-    logo: `${placeholderLogo}?text=T`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'tencent hunyuan',
   },
   {
@@ -236,7 +236,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '2.5',
     date: '2025-05-18T10:00:00Z',
     link: 'https://deepmind.google/technologies/gemini/flash/',
-    logo: `${placeholderLogo}?text=G`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'gemini logo',
   },
   {
@@ -249,7 +249,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     date: '2025-05-18T12:00:00Z',
     link: 'https://deepmind.google/discover/blog/new-models-and-developer-tools-to-build-with-gemini-and-google-ai/',
-    logo: `${placeholderLogo}?text=G`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'google jules',
   },
   {
@@ -262,7 +262,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-09-26T10:00:00Z',
     link: 'https://www.microsoft.com/en-us/microsoft-365/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/',
-    logo: `${placeholderLogo}?text=M`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'microsoft copilot',
   },
   {
@@ -645,7 +645,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'V3.5',
     date: '2024-01-30T10:00:00Z',
     link: 'https://xinghuo.xfyun.cn/',
-    logo: `${placeholderLogo}?text=I`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'iflytek sparkdesk',
   },
   {
@@ -686,7 +686,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '1.6',
     date: '2025-06-01T10:00:00Z',
     link: 'https://www.doubao.com/',
-    logo: `${placeholderLogo}?text=B`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'bytedance doubao',
   },
   {
@@ -700,7 +700,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3',
     date: '2025-05-08T10:00:00Z',
     link: 'https://deepmind.google/discover/blog/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules/',
-    logo: `${placeholderLogo}?text=A`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'alphafold logo',
   },
   {
@@ -818,7 +818,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '研究',
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.spatial-intelligence.org/',
-    logo: `${placeholderLogo}?text=W`,
+    logo: `https://placehold.co/40x40.png`,
     logo_hint: 'world labs',
   },
   {
@@ -965,7 +965,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Image Generation',
     pricing: '商业',
     date: '2023-01-01T10:00:00Z',
-    link: 'https://kakaobrain.com/eng/products/karlo',
+    link: 'https://www.kakaobrain.com/en/products/karlo',
     logo: 'https://logo.clearbit.com/kakaobrain.com',
     logo_hint: 'kakao karlo',
   },
@@ -1377,3 +1377,4 @@ export const newsUpdates: NewsUpdate[] = [
 
 
     
+
