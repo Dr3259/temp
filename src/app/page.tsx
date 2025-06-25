@@ -116,11 +116,11 @@ export default function Home() {
             alt="Blue mountains background"
             fill
             style={{ objectFit: 'cover' }}
-            className="opacity-50 dark:opacity-60"
             data-ai-hint="mountains landscape"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
+          <div className="absolute inset-0 bg-background/60 dark:bg-background/80" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
         </div>
 
         <div className="container mx-auto px-4 relative z-10">
@@ -167,7 +167,7 @@ export default function Home() {
                       </SelectTrigger>
                       <SelectContent>
                         {countries.map(country => (
-                          <SelectItem key={country} value={country}>{country} ({countryCounts[country] || 0})</SelectItem>
+                          <SelectItem key={country} value={country}>{country} ({country === '所有国家' ? newsUpdates.length : countryCounts[country] || 0})</SelectItem>
                         ))}
                       </SelectContent>
                     </Select>
