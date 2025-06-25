@@ -3,7 +3,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description:string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs' | 'Anysphere' | 'Hume AI' | 'Soundful' | 'Groq' | 'Cerebras Systems' | 'SambaNova Systems' | 'H2O.ai' | 'Instabase' | 'Tempus' | 'Frame AI' | 'Overjet' | 'Forethought' | 'Nextera Robotics' | 'Freenome' | 'Midjourney' | 'Uizard' | 'Vectra AI' | 'MOSTLY AI' | 'DeepNight' | 'Atla' | 'Insitro' | 'Huawei' | 'Megvii' | 'Yitu Technology' | 'Parloa' | 'N8n' | 'Arago' | 'Acrolinx' | 'omni:us' | 'Volocopter' | 'CoachHub' | 'Quantum-Systems' | 'cartagon.ai' | 'tado°' | 'KONUX' | 'Langdock' | 'Nect' | 'Ada Health' | 'PIYA AI' | 'Capsula' | 'Stardawn AI' | 'Cognitive Pilot' | 'Abbyy' | 'Prisma Labs' | 'AIPort' | 'Data Monsters' | 'Neurodata Lab' | 'Botkin.AI' | 'Intento' | 'Neurotrend' | 'Smart Engines' | 'RoboCV' | 'Geosplit' | 'Eywa Kitchen' | 'KVINT' | 'OhMyBet!' | 'Vocord' | 'H Company' | 'Poolside' | 'Adaptive ML' | 'Kakao' | 'Samsung Electronics' | 'LG Electronics' | 'KT Corporation' | 'Hancom' | 'Saltlux' | 'Waabi' | 'Attabotics' | 'Solink' | 'BrainBox AI';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs' | 'Anysphere' | 'Hume AI' | 'Soundful' | 'Groq' | 'Cerebras Systems' | 'SambaNova Systems' | 'H2O.ai' | 'Instabase' | 'Tempus' | 'Frame AI' | 'Overjet' | 'Forethought' | 'Nextera Robotics' | 'Freenome' | 'Midjourney' | 'Uizard' | 'Vectra AI' | 'MOSTLY AI' | 'DeepNight' | 'Atla' | 'Insitro' | 'Huawei' | 'Megvii' | 'Yitu Technology' | 'Parloa' | 'N8n' | 'Arago' | 'Acrolinx' | 'omni:us' | 'Volocopter' | 'CoachHub' | 'Quantum-Systems' | 'cartagon.ai' | 'tado°' | 'KONUX' | 'Langdock' | 'Nect' | 'Ada Health' | 'PIYA AI' | 'Capsula' | 'Stardawn AI' | 'Cognitive Pilot' | 'Abbyy' | 'Prisma Labs' | 'AIPort' | 'Data Monsters' | 'Neurodata Lab' | 'Botkin.AI' | 'Intento' | 'Neurotrend' | 'Smart Engines' | 'RoboCV' | 'Geosplit' | 'Eywa Kitchen' | 'KVINT' | 'OhMyBet!' | 'Vocord' | 'H Company' | 'Poolside' | 'Adaptive ML' | 'Kakao' | 'Samsung Electronics' | 'LG Electronics' | 'KT Corporation' | 'Hancom' | 'Saltlux' | 'Waabi' | 'Attabotics' | 'Solink' | 'BrainBox AI' | 'Groovenauts' | 'SmartScan' | 'Turing Co., Ltd.' | 'Xpression' | 'EDGEMATRIX' | 'fastctl.ai' | 'RevComm' | 'StockMark';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -17,7 +17,7 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
-const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAJTSURBVHic7dv/S1RRFMfxN5EErSgihKBYiJgWhSKIWtSCIBoNBERFo0aLBi1Ci4b+Aa2FVoJgoVFilCB422y0UAxSQUqg1pC7s+6k3Xm/e9+58zl/cOBwz/3dmed+5px7d44DAwODgUGci0+Albi8AWxgBvAasBJ4D/hG2/cLcAZ4CphM+XkTeBp4HXgY+B2YTPn5b2AP8BTYDhwEboD/TeA5cBL4Cngf+K8CnwP3gXuBH4GfgX+B/wL/Av+Nfs8F/g38N7jf/Ab4b/Df4D+g34fB/4P/C/4F+r0U/Bv8D/gH6Pd74P/Af4H/gH5/A/4X/A/4P+j3u+B/wX+D/4B+/wj+Bf4X/Af0+z3wP+A/wP8C/f4b/A/4P+D/oN9fgr8D/wn+Bfr9Gfgf8D/gn6Df/wP/A/4H/Bv0+xfgH+A/wH9Av/+B/wL/A/4D+v0H+A/w3+A/oN8/ge+Bvwd/Af3+KfgE/G/wr9DvT8CtwHbgRuAVcA/wP/ANcCbwW3wzXgKmA1cDPwE3As+A+XwH2AgsAQ4AtwDvgEHAN+AWsAR4L/D/5v4A3A7cABwADgNvAYeBv4Ffge3AH+AFcBS4APgB2AusAw4C34GzwEpgG/An8BtQ4CfwO7AVeACs/gT4DtgL/JkG7gM3gIvAx+BW4A7gX+BT4DHgK+BqYApwNnAPeAj8BLwEnAduBu4F7gIvAg8DjwEPgf+S9AMDA4OB4T/4BRK5M65aC1GDAAAAAElFTkSuQmCC`;
+const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAJTSURBVHic7dv/S1RRFMfxN5EErSgihKBYiJgWhSKIWtSCIBoNBERFo0aLBi1Ci4b+Aa2FVoJgoVFilCB422y0UAxSQUqg1pC7s+6k3Xm/e9+58zl/cOBwz/3dmed+5px7d44DAwODgUGci0+Albi8AWxgBvAasBJ4D/hG2/cLcAZ4CphM+XkTeBp4HXgY+B2YTPn5b2AP8BTYDhwEboD/TeA5cBL4Cngf+K8CnwP3gXuBH4GfgX+B/wL/Av+Nfs8F/g38N7jf/Ab4b/Df4D+g34fB/4P/C/4F+r0U/Bv8D/gH6Pd74P/Af4H/gH5/A/wX/A/4P+j3u+B/wX+D/4B+/wj+Bf4X/Af0+z3wP+A/wP8C/f4b/A/4P+D/oN9fgr8D/wn+Bfr9Gfgf8D/gn6Df/wP/A/4H/Bv0+xfgH+A/wH9Av/+B/wL/A/4D+v0H+A/w3+A/oN8/ge+Bvwd/Af3+KfgE/G/wr9DvT8CtwHbgRuAVcA/wP/ANcCbwW3wzXgKmA1cDPwE3As+A+XwH2AgsAQ4AtwDvgEHAN+AWsAR4L/D/5v4A3A7cABwADgNvAYeBv4Ffge3AH+AFcBS4APgB2AusAw4C34GzwEpgG/An8BtQ4CfwO7AVeACs/gT4DtgL/JkG7gM3gIvAx+BW4A7gX+BT4DHgK+BqYApwNnAPeAj8BLwEnAduBu4F7gIvAg8DjwEPgf+S9AMDA4OB4T/4BRK5M65aC1GDAAAAAElFTkSuQmCC`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -1976,7 +1976,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Developer Tools',
     itemType: 'Service',
     pricing: '商业',
-    date: '2022-01-01T10:00:00Z',
+    date: '2019-01-01T10:00:00Z',
     link: 'https://autify.com/',
     logo: 'https://logo.clearbit.com/autify.com',
     logo_hint: 'autify logo',
@@ -3431,5 +3431,145 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://www.brainboxai.com/',
     logo: 'https://logo.clearbit.com/brainboxai.com',
     logo_hint: 'brainboxai logo',
-}
+},
+{
+    id: 400,
+    title: 'PaintsChainer 漫画自动着色工具',
+    description: '一个利用深度学习自动为黑白漫画线稿上色的工具，极大地提高了漫画家的创作效率。',
+    company: 'Preferred Networks',
+    country: '日本',
+    category: 'Image Generation',
+    itemType: 'Product',
+    pricing: '免费增值',
+    date: '2017-01-01T10:00:00Z',
+    link: 'https://paintschainer.preferred.tech/',
+    logo: 'https://logo.clearbit.com/preferred.jp',
+    logo_hint: 'preferred networks'
+  },
+  {
+    id: 401,
+    title: 'Chainer 开源深度学习框架',
+    description: '一个强大而灵活的开源深度学习框架，以其“Define-by-Run”方案而闻名，简化了复杂神经网络的构建。',
+    company: 'Preferred Networks',
+    country: '日本',
+    category: 'Developer Tools',
+    itemType: 'Product',
+    pricing: '开源',
+    date: '2015-01-01T10:00:00Z',
+    link: 'https://chainer.org/',
+    logo: 'https://logo.clearbit.com/preferred.jp',
+    logo_hint: 'preferred networks'
+  },
+  {
+    id: 402,
+    title: 'MAGELLAN BLOCKS 机器学习平台',
+    description: '一个云端机器学习平台，通过拖放式界面简化了从数据分析到模型部署的全过程，无需编码。',
+    company: 'Groovenauts',
+    country: '日本',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2016-01-01T10:00:00Z',
+    link: 'https://www.groovenauts.jp/magellan-blocks/',
+    logo: 'https://logo.clearbit.com/groovenauts.jp',
+    logo_hint: 'groovenauts logo'
+  },
+  {
+    id: 403,
+    title: 'Smart Brain Doc AI医疗诊断',
+    description: '提供基于AI的MRI影像分析服务，专注于脑部疾病的早期筛查和预防，帮助用户管理健康风险。',
+    company: 'SmartScan',
+    country: '日本',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://smartscan.co.jp/',
+    logo: 'https://logo.clearbit.com/smartscan.co.jp',
+    logo_hint: 'smartscan logo'
+  },
+  {
+    id: 404,
+    title: '完全自动驾驶电动汽车',
+    description: '一家致力于开发和生产完全自动驾驶电动汽车（EV）的初创公司，旨在实现L4级以上的自动驾驶能力。',
+    company: 'Turing Co., Ltd.',
+    country: '日本',
+    category: 'Platform',
+    itemType: 'Product',
+    pricing: '研究',
+    date: '2020-01-01T10:00:00Z',
+    link: 'https://www.turing-motors.com/',
+    logo: 'https://logo.clearbit.com/turing-motors.com',
+    logo_hint: 'turing logo'
+  },
+  {
+    id: 405,
+    title: 'Xpression 图形生成平台',
+    description: '一个AI驱动的计算机图形生成平台，专注于创造逼真的虚拟形象和动态图形内容。',
+    company: 'Xpression',
+    country: '日本',
+    category: 'Image Generation',
+    itemType: 'Product',
+    pricing: '商业',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://xpression.jp/',
+    logo: 'https://logo.clearbit.com/xpression.jp',
+    logo_hint: 'xpression logo'
+  },
+  {
+    id: 406,
+    title: 'EDGEMATRIX 边缘AI平台',
+    description: '一个集成了硬件、软件和云服务的边缘AI平台，用于管理和部署大规模的边缘AI设备和应用。',
+    company: 'EDGEMATRIX',
+    country: '日本',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2020-01-01T10:00:00Z',
+    link: 'https://www.edgematrix.com/',
+    logo: 'https://logo.clearbit.com/edgematrix.com',
+    logo_hint: 'edgematrix logo'
+  },
+  {
+    id: 407,
+    title: 'fastctl.ai 电商搜索API',
+    description: '为电子商务网站提供增强的AI搜索功能，包括语义搜索和聊天机器人，以提升用户购物体验。',
+    company: 'fastctl.ai',
+    country: '日本',
+    category: 'Search',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2021-01-01T10:00:00Z',
+    link: 'https://fastctl.ai/',
+    logo: 'https://logo.clearbit.com/fastctl.ai',
+    logo_hint: 'fastctl.ai logo'
+  },
+  {
+    id: 408,
+    title: 'MiiTel 语音AI云服务',
+    description: '一个基于AI的语音分析云电话服务，能够实时转录和分析销售及客服通话，提供可视化数据以优化沟通。',
+    company: 'RevComm',
+    country: '日本',
+    category: 'Audio',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://www.revcomm.co.jp/',
+    logo: 'https://logo.clearbit.com/revcomm.co.jp',
+    logo_hint: 'revcomm logo'
+  },
+  {
+    id: 409,
+    title: 'Anews 商业决策平台',
+    description: '一个利用AI进行文本挖掘的商业决策支持平台，帮助企业从海量新闻和报告中自动发现关键业务信息。',
+    company: 'StockMark',
+    country: '日本',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2017-01-01T10:00:00Z',
+    link: 'https://stockmark.co.jp/',
+    logo: 'https://logo.clearbit.com/stockmark.co.jp',
+    logo_hint: 'stockmark logo'
+  }
 ];
