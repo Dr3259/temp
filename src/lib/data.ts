@@ -3,7 +3,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description:string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota AI Research' | 'SoftBank Robotics' | 'Toyota' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota AI Research' | 'SoftBank Robotics' | 'Toyota' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -15,7 +15,7 @@ export type NewsUpdate = {
   logo_hint: string;
 };
 
-const placeholderLogo = `https://placehold.co/40x40/E6E6E6/7A7A7A.png`;
+const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -139,7 +139,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'MAX',
     date: '2024-11-01T10:00:00Z',
     link: 'https://developers.sber.ru/docs/ru/gigachat/overview',
-    logo: `https://placehold.co/40x40.png`,
+    logo: placeholderLogo,
     logo_hint: 'sberbank gigachat',
   },
   {
@@ -155,6 +155,46 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://cloud.yandex.com/en/services/yandexgpt',
     logo: 'https://logo.clearbit.com/yandex.com',
     logo_hint: 'yandex logo',
+  },
+  {
+    id: 167,
+    title: 'VK AI 大模型',
+    description: '俄罗斯科技巨头VK正在为其庞大的社交和内容生态系统开发自研的大型AI模型。',
+    company: 'VK',
+    country: '俄罗斯',
+    category: 'LLM',
+    pricing: '商业',
+    date: '2024-09-01T10:00:00Z',
+    link: 'https://vk.company/en/',
+    logo: 'https://logo.clearbit.com/vk.com',
+    logo_hint: 'vk logo'
+  },
+  {
+    id: 168,
+    title: 'FindFace Multi 平台',
+    description: '一个高精度的多目标面部识别平台，广泛应用于公共安全和商业领域，能够实时识别和分析视频流中的人脸。',
+    company: 'NtechLab',
+    country: '俄罗斯',
+    category: 'Platform',
+    pricing: '商业',
+    version: 'Multi',
+    date: '2023-11-01T10:00:00Z',
+    link: 'https://ntechlab.com/',
+    logo: 'https://logo.clearbit.com/ntechlab.com',
+    logo_hint: 'ntechlab logo'
+  },
+  {
+    id: 169,
+    title: 'Luna Platform',
+    description: '一个全面的计算机视觉和视频分析平台，提供面部识别、物体识别和行为分析等功能，服务于金融、零售和智慧城市等多个行业。',
+    company: 'VisionLabs',
+    country: '俄罗斯',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2023-10-01T10:00:00Z',
+    link: 'https://visionlabs.ai/',
+    logo: 'https://logo.clearbit.com/visionlabs.ai',
+    logo_hint: 'visionlabs logo'
   },
   {
     id: 18,
@@ -195,7 +235,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'T1',
     date: '2024-06-01T10:00:00Z',
     link: 'https://hunyuan.tencent.com/',
-    logo: `https://placehold.co/40x40.png`,
+    logo: placeholderLogo,
     logo_hint: 'tencent hunyuan',
   },
   {
@@ -645,7 +685,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'V3.5',
     date: '2024-01-30T10:00:00Z',
     link: 'https://xinghuo.xfyun.cn/',
-    logo: `https://placehold.co/40x40.png`,
+    logo: placeholderLogo,
     logo_hint: 'iflytek sparkdesk',
   },
   {
@@ -686,7 +726,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '1.6',
     date: '2025-06-01T10:00:00Z',
     link: 'https://www.doubao.com/',
-    logo: `https://placehold.co/40x40.png`,
+    logo: placeholderLogo,
     logo_hint: 'bytedance doubao',
   },
   {
@@ -1377,4 +1417,5 @@ export const newsUpdates: NewsUpdate[] = [
 
 
     
+
 
