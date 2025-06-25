@@ -1,11 +1,11 @@
 
-import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare, Moon, Network, Shield, Video, Search } from 'lucide-react';
+import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare, Moon, Network, Shield, Video, Search, ScanText, Factory } from 'lucide-react';
 
 export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'DeepBio' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'Tata Consultancy Services' | 'Mad Street Den' | 'SigTuple' | 'Fractal Analytics' | 'Flutura' | 'AIndra Systems' | 'CureMetrix' | 'Gnani.ai' | 'Ziroh Labs' | 'Rezo.ai' | 'Tagbin' | 'Arya.ai' | 'Niramai' | 'Locus.sh' | 'Wysa' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota AI Research';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'DeepBio' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'Tata Consultancy Services' | 'Mad Street Den' | 'SigTuple' | 'Fractal Analytics' | 'Flutura' | 'AIndra Systems' | 'CureMetrix' | 'Gnani.ai' | 'Ziroh Labs' | 'Rezo.ai' | 'Tagbin' | 'Arya.ai' | 'Niramai' | 'Locus.sh' | 'Wysa' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota AI Research' | 'SoftBank Robotics' | 'Toyota' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -1504,19 +1504,6 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 149,
-    title: '多语言语音克隆工具',
-    description: '一个先进的文本到语音和语音克隆平台，只需30秒即可克隆人声，并支持对情绪和语调进行精细模拟。',
-    company: 'ElevenLabs',
-    country: '英国',
-    category: 'Audio',
-    pricing: '免费增值',
-    version: 'v3',
-    date: '2024-01-01T10:00:00Z',
-    link: 'https://elevenlabs.io/',
-    icon: Speaker,
-  },
-  {
-    id: 150,
     title: 'LINGO-1 自动驾驶模型',
     description: '一款创新的自动驾驶模型，能够结合自然语言指令来理解复杂的驾驶场景，显著降低事故率。',
     company: 'Wayve',
@@ -1541,63 +1528,158 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 152,
-    title: '工业机器人AI平台',
-    description: '与丰田、发那科等公司合作，通过AI实现生产线上物体的精确识别和异常检测，显著降低了70%的故障率。',
+    title: 'Matlantis 材料模拟平台',
+    description: '一个由AI驱动的原子级材料模拟平台，旨在加速新材料和药物的发现，显著缩短研发周期。',
     company: 'Preferred Networks',
     country: '日本',
     category: 'Platform',
     pricing: '商业',
-    date: '2023-01-01T10:00:00Z',
-    link: 'https://www.preferred.jp/',
-    icon: Bot,
+    date: '2023-05-01T10:00:00Z',
+    link: 'https://matlantis.com/',
+    icon: BrainCircuit
   },
   {
     id: 153,
-    title: '连续思维机（CTM）',
-    description: '基于生物神经时序同步原理，支持复杂决策任务，成立一年估值破10亿美元。',
+    title: '连续思维机 (CTM)',
+    description: '基于生物神经时序同步原理的新型AI架构，通过进化算法融合多个小型模型，以应对复杂的决策任务。',
     company: 'Sakana AI',
     country: '日本',
     category: 'Research',
     pricing: '研究',
     date: '2024-01-01T10:00:00Z',
     link: 'https://sakana.ai/',
-    icon: BrainCircuit,
+    icon: BrainCircuit
   },
   {
     id: 154,
-    title: '零售洞察平台',
-    description: '动态优化库存周转率，为优衣库等零售巨头提供服务。',
+    title: 'MujinController 机器人自动化平台',
+    description: '提供一个集成的“无教编程”机器人自动化平台，能够控制工业机器人、AGV和WCS，实现仓库和工厂的全流程自动化。',
+    company: 'Mujin',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-02-01T10:00:00Z',
+    link: 'https://www.mujin-corp.com/',
+    icon: Cpu
+  },
+  {
+    id: 155,
+    title: 'ABEJA Platform零售洞察平台',
+    description: '一个面向零售和制造业的AI SaaS平台，提供需求预测、库存优化和客户行为分析等功能，帮助企业实现数字化转型。',
     company: 'ABEJA',
     country: '日本',
     category: 'Platform',
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://abejainc.com/',
-    icon: Database,
+    icon: Database
   },
   {
-    id: 155,
-    title: '日语聊天机器人Rinna',
-    description: '由前微软日本团队独立运营，拥有830万登录用户，支持情感对话和作词创作，并发布了首个本土化的13亿参数语言模型。',
+    id: 156,
+    title: '日语聊天机器人 Rinna',
+    description: '源于微软日本团队，是日本最著名的情感对话AI之一，拥有庞大用户基础，并发布了首个本土化的开源语言模型。',
     company: 'Rinna',
     country: '日本',
     category: 'LLM',
     pricing: '免费增值',
-    date: '2021-01-01T10:00:00Z',
+    date: '2023-01-01T10:00:00Z',
     link: 'https://rinna.co.jp/',
-    icon: MessagesSquare,
+    icon: MessagesSquare
   },
   {
-    id: 156,
-    title: '生活支援机器人HSR',
-    description: '由深度学习驱动，可实现全自动整理房间，专注于养老护理场景的应用。',
-    company: 'Toyota AI Research',
-    parentCompany: 'Toyota',
+    id: 157,
+    title: 'O-beya AI Agent 系统',
+    description: '一个多智能体协作系统，通过模拟不同部门（如设计、工程、营销）的AI代理进行协同工作，旨在加速汽车的研发流程。',
+    company: 'Toyota',
     country: '日本',
     category: 'Platform',
     pricing: '研究',
-    date: '2023-01-01T10:00:00Z',
-    link: 'https://www.tri.global/our-work/robotics',
-    icon: Bot,
+    date: '2024-01-01T10:00:00Z',
+    link: 'https://global.toyota/',
+    icon: Bot
+  },
+  {
+    id: 158,
+    title: 'Pepper & Whiz 机器人',
+    description: '旗下拥有著名的人形交互机器人Pepper和自主清洁机器人Whiz，广泛应用于零售、服务和商业清洁领域。',
+    company: 'SoftBank Robotics',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://www.softbankrobotics.com/',
+    icon: Bot
+  },
+  {
+    id: 159,
+    title: 'Flax Scanner AI-OCR平台',
+    description: '一款AI驱动的文档自动化处理平台，利用先进的OCR技术从非结构化文档（如发票、合同）中提取和整理信息。',
+    company: 'Cinnamon AI',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-04-23T10:00:00Z',
+    link: 'https://cinnamon.ai/',
+    icon: ScanText
+  },
+  {
+    id: 160,
+    title: 'Autify for Web 测试自动化工具',
+    description: '一款面向Web应用测试的AI自动化工具，支持无代码生成和维护测试用例，显著提高软件发布效率。',
+    company: 'Autify',
+    country: '日本',
+    category: 'Developer Tools',
+    pricing: '商业',
+    date: '2023-10-01T10:00:00Z',
+    link: 'https://autify.com/',
+    icon: Code
+  },
+  {
+    id: 161,
+    title: 'Efficiera AI推理芯片IP',
+    description: '一种超低功耗的AI推理加速器IP，专为边缘设备设计，能够以极低的功耗运行复杂的深度学习模型。',
+    company: 'LeapMind',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2021-10-01T10:00:00Z',
+    link: 'https://leapmind.io/',
+    icon: Cpu
+  },
+  {
+    id: 162,
+    title: 'BluStellar 企业AI服务平台',
+    description: '一个为企业提供定制化AI解决方案的综合服务平台，旨在加速AI技术在不同行业的导入和应用。',
+    company: 'NEC',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-05-01T10:00:00Z',
+    link: 'https://www.nec.com/',
+    icon: Puzzle
+  },
+  {
+    id: 163,
+    title: 'Serendie 制造与可持续AI平台',
+    description: '一个专注于制造业和可持续发展场景的AI支撑平台，旨在通过数据分析和智能控制优化生产流程和资源利用。',
+    company: 'Mitsubishi Electric',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-05-01T10:00:00Z',
+    link: 'https://www.mitsubishielectric.com/',
+    icon: Factory
+  },
+  {
+    id: 164,
+    title: 'Lumada 工业物联网与AI平台',
+    description: '日立的核心业务之一，是一个集工业物联网（IoT）、数据分析和AI于一体的综合平台，为各行业提供数字化解决方案。',
+    company: 'Hitachi',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-01-01T10:00:00Z',
+    link: 'https://www.hitachi.com/',
+    icon: Database
   }
 ];
