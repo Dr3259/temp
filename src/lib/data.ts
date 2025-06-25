@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -234,11 +234,12 @@ export const newsUpdates: NewsUpdate[] = [
   {
     id: 65,
     title: 'FindFace Multi 2.1',
-    description: '支持人脸、人体轮廓和车辆检测的多模态视频分析平台，具备路径越界、热图分析等高级功能，广泛应用于公共安全和商业领域。',
+    description: 'NtechLab 推出的一款支持人脸、人体轮廓和车辆检测的多模态视频分析平台，具备路径越界、热图分析等高级功能，广泛应用于公共安全和商业领域。',
     company: 'NtechLab',
     country: '俄罗斯',
     category: 'Platform',
     pricing: '商业',
+    version: '2.1',
     date: '2023-10-12T10:00:00Z',
     link: 'https://ntechlab.ru/press/novyj-reliz-platformy-multiobektnoj-videoanalitiki-findface-multi-2-1/',
     icon: Video,
@@ -334,7 +335,7 @@ export const newsUpdates: NewsUpdate[] = [
   {
     id: 21,
     title: '腾讯混元大模型',
-    description: '腾讯发布混元大模型，这是一款万亿参数的大模型，在中文处理方面具有强大的性能和多模态能力。',
+    description: '腾讯发布的万亿参数大语言模型，已迭代至T1版本，在中文处理、多模态能力和应用生态方面表现强大。',
     company: 'Tencent',
     country: '中国',
     category: 'LLM',
@@ -345,13 +346,13 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 22,
-    title: 'Kimi 智能助手',
-    description: '月之暗面推出了 Kimi，这是一款具有超长无损上下文窗口的智能助手，能够高效处理百万字文本。',
+    title: 'Kimi 智能助手 (200万字上下文)',
+    description: '月之暗面推出的Kimi智能助手，以其突破性的200万字超长无损上下文窗口而闻名，能够高效处理和理解大规模文档。',
     company: 'Moonshot AI',
     country: '中国',
     category: 'LLM',
     pricing: '免费增值',
-    date: '2023-10-10T10:00:00Z',
+    date: '2024-03-18T10:00:00Z',
     link: 'https://kimi.moonshot.cn/',
     icon: Moon,
   },
@@ -1222,5 +1223,57 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2023-01-01T10:00:00Z',
     link: 'https://www.coveo.com/',
     icon: Search,
+  },
+  {
+    id: 106,
+    title: '日日新 5.5 (SenseNova)',
+    description: '商汤科技发布的最新大模型，支持从文本到3D内容的生成，在多模态理解和创作方面表现卓越。',
+    company: 'SenseTime',
+    country: '中国',
+    category: 'LLM',
+    pricing: '商业',
+    version: '5.5',
+    date: '2025-05-20T10:00:00Z',
+    link: 'https://www.sensetime.com/cn/innovation-sense-nova',
+    icon: BrainCircuit,
+  },
+  {
+    id: 107,
+    title: '星火认知大模型 (SparkDesk)',
+    description: '科大讯飞推出的认知大模型，具备强大的跨领域知识和语言理解能力，特别在医疗和教育领域进行了深度优化。',
+    company: 'iFlytek',
+    country: '中国',
+    category: 'LLM',
+    pricing: '商业',
+    version: 'V3.5',
+    date: '2024-01-30T10:00:00Z',
+    link: 'https://xinghuo.xfyun.cn/',
+    icon: Bot,
+  },
+  {
+    id: 108,
+    title: '百川大模型 (Baichuan)',
+    description: '百川智能推出的一系列开源大语言模型，覆盖从7B到530B的多个参数级别，推动了国内大模型开源生态的发展。',
+    company: 'Baichuan Intelligent Technology',
+    country: '中国',
+    category: 'LLM',
+    pricing: '开源',
+    version: 'Baichuan-530B',
+    date: '2023-06-15T10:00:00Z',
+    link: 'https://www.baichuan-ai.com/',
+    icon: Bot,
+  },
+  {
+    id: 109,
+    title: 'DeepSeek Coder',
+    description: '深度求索推出的一款专为代码生成优化的开源模型，能够理解和生成高质量的代码，支持多种编程语言。',
+    company: 'DeepSeek',
+    country: '中国',
+    category: 'Developer Tools',
+    pricing: '开源',
+    date: '2024-01-18T10:00:00Z',
+    link: 'https://www.deepseek.com/',
+    icon: Code,
   }
 ];
+
