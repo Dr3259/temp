@@ -119,8 +119,8 @@ export default function Home() {
             data-ai-hint="mountains landscape"
             priority
           />
-          <div className="absolute inset-0 bg-background/60 dark:bg-background/80" />
-          <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-slate-900/60" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background to-transparent" />
         </div>
 
         <div className="container mx-auto px-4 relative z-10">
