@@ -72,7 +72,7 @@ export default function Home() {
         return acc;
       }, {} as Record<string, NewsUpdate[]>);
 
-      const sortedCompanies = Object.keys(groupedByCompany).sort((a, b) => a.localeCompare(b));
+      const sortedCompanies = Object.keys(groupedByCompany).sort((a, b) => groupedByCompany[b].length - groupedByCompany[a].length);
 
       const companies = sortedCompanies.map(company => {
         const updates = groupedByCompany[company];
