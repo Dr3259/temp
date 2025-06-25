@@ -3,7 +3,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description:string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota AI Research' | 'SoftBank Robotics' | 'Toyota' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -71,6 +71,19 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Whisper',
     date: '2022-09-21T10:00:00Z',
     link: 'https://openai.com/research/whisper',
+    logo: 'https://logo.clearbit.com/openai.com',
+    logo_hint: 'openai logo',
+  },
+  {
+    id: 126,
+    title: 'DeepResearch Agent',
+    description: '一个AI智能体，旨在自动化复杂的研究任务，能够自主进行多步骤的推理和信息综合。',
+    company: 'OpenAI',
+    country: '美国',
+    category: 'Platform',
+    pricing: '研究',
+    date: '2025-02-01T10:00:00Z',
+    link: 'https://openai.com/',
     logo: 'https://logo.clearbit.com/openai.com',
     logo_hint: 'openai logo',
   },
@@ -334,6 +347,20 @@ export const newsUpdates: NewsUpdate[] = [
     logo: `https://placehold.co/40x40.png`,
     logo_hint: 'google jules',
   },
+    {
+    id: 111,
+    title: 'AlphaFold 3',
+    description: '与 Isomorphic Labs 联合发布，能够精准预测蛋白质与包括配体、离子在内的多种分子间的相互作用，加速药物发现。',
+    company: 'Google AI',
+    country: '美国',
+    category: 'Research',
+    pricing: '研究',
+    version: '3',
+    date: '2025-05-08T10:00:00Z',
+    link: 'https://deepmind.google/discover/blog/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules/',
+    logo: `https://placehold.co/40x40.png`,
+    logo_hint: 'alphafold logo',
+  },
   {
     id: 38,
     title: 'Microsoft 365 Copilot',
@@ -455,6 +482,19 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'xai logo',
   },
   {
+    id: 114,
+    title: 'Operator 智能体',
+    description: '一款能够实现从认知到执行闭环任务处理的AI智能体，旨在自动化复杂的工作流程。',
+    company: 'xAI',
+    country: '美国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2025-03-01T10:00:00Z',
+    link: 'https://x.ai/',
+    logo: 'https://logo.clearbit.com/x.ai',
+    logo_hint: 'xai logo',
+  },
+  {
     id: 78,
     title: 'PhariaAI 企业级AI操作系统',
     description: '一个企业级的生成式AI操作系统，支持混合执行、可解释性和合规性，专为政府和企业级应用设计。',
@@ -543,7 +583,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
-    link: 'https://www.darktrace.com/platform',
+    link: 'https://www.darktrace.com/platform/prevent',
     logo: 'https://logo.clearbit.com/darktrace.com',
     logo_hint: 'darktrace logo',
   },
@@ -726,7 +766,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     version: '5.5',
     date: '2025-05-20T10:00:00Z',
-    link: 'https://www.sensetime.com/cn/product-detail/llm',
+    link: 'https://www.sensetime.com/cn/innovation-business-sensecore',
     logo: 'https://logo.clearbit.com/sensetime.com',
     logo_hint: 'sensenova logo',
   },
@@ -784,33 +824,6 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://www.doubao.com/',
     logo: placeholderLogo,
     logo_hint: 'bytedance doubao',
-  },
-  {
-    id: 111,
-    title: 'AlphaFold 3',
-    description: '与 Isomorphic Labs 联合发布，能够精准预测蛋白质与包括配体、离子在内的多种分子间的相互作用，加速药物发现。',
-    company: 'Google AI',
-    country: '美国',
-    category: 'Research',
-    pricing: '研究',
-    version: '3',
-    date: '2025-05-08T10:00:00Z',
-    link: 'https://deepmind.google/discover/blog/alphafold-3-predicts-the-structure-and-interactions-of-all-of-lifes-molecules/',
-    logo: `https://placehold.co/40x40.png`,
-    logo_hint: 'alphafold logo',
-  },
-  {
-    id: 114,
-    title: 'Operator 智能体',
-    description: '一款能够实现从认知到执行闭环任务处理的AI智能体，旨在自动化复杂的工作流程。',
-    company: 'xAI',
-    country: '美国',
-    category: 'Platform',
-    pricing: '商业',
-    date: '2025-03-01T10:00:00Z',
-    link: 'https://x.ai/',
-    logo: 'https://logo.clearbit.com/x.ai',
-    logo_hint: 'xai logo',
   },
   {
     id: 115,
@@ -942,19 +955,6 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://writer.com/',
     logo: 'https://logo.clearbit.com/writer.com',
     logo_hint: 'writer logo',
-  },
-  {
-    id: 126,
-    title: 'DeepResearch Agent',
-    description: '一个AI智能体，旨在自动化复杂的研究任务，能够自主进行多步骤的推理和信息综合。',
-    company: 'OpenAI',
-    country: '美国',
-    category: 'Platform',
-    pricing: '研究',
-    date: '2025-02-01T10:00:00Z',
-    link: 'https://openai.com/',
-    logo: 'https://logo.clearbit.com/openai.com',
-    logo_hint: 'openai logo',
   },
   {
     id: 127,
@@ -1463,16 +1463,3 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'elevenlabs logo',
   }
 ];
-
-    
-
-    
-
-
-
-
-
-    
-
-
-
