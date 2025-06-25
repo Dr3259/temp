@@ -6,6 +6,8 @@ import { Input } from '@/components/ui/input';
 import { NewsCard } from '@/components/news-card';
 import { newsUpdates, type NewsUpdate } from '@/lib/data';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import Link from 'next/link';
+import { Button } from '@/components/ui/button';
 
 export default function Home() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -95,7 +97,7 @@ export default function Home() {
               onChange={(e) => setSearchTerm(e.target.value)}
             />
           </div>
-          <div className="w-full md:w-auto">
+          <div className="flex w-full md:w-auto items-center gap-4">
             <Select value={sortBy} onValueChange={setSortBy}>
               <SelectTrigger className="w-full md:w-[200px] py-6 text-base rounded-lg shadow-sm">
                 <SelectValue placeholder="排序方式" />
@@ -105,6 +107,11 @@ export default function Home() {
                 <SelectItem value="category">按类别排序</SelectItem>
               </SelectContent>
             </Select>
+            <Link href="/compare" passHref>
+              <Button variant="outline" className="py-6 text-base rounded-lg shadow-sm whitespace-nowrap">
+                按维度对比
+              </Button>
+            </Link>
           </div>
         </div>
         
