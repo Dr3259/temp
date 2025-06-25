@@ -17,7 +17,17 @@ export default function Home() {
   const [selectedCategory, setSelectedCategory] = useState('所有类别');
   const [selectedPricing, setSelectedPricing] = useState('所有价格');
 
-  const countries = useMemo(() => ['所有国家', ...Array.from(new Set(newsUpdates.map(u => u.country))).sort((a, b) => a.localeCompare(b, 'zh-CN'))], []);
+  const countries = useMemo(() => {
+    const countryCounts = newsUpdates.reduce((acc, update) => {
+      acc[update.country] = (acc[update.country] || 0) + 1;
+      return acc;
+    }, {} as Record<string, number>);
+
+    const sortedCountries = Array.from(new Set(newsUpdates.map(u => u.country)))
+      .sort((a, b) => countryCounts[b] - countryCounts[a]);
+    
+    return ['所有国家', ...sortedCountries];
+  }, []);
   const categories = useMemo(() => ['所有类别', ...Array.from(new Set(newsUpdates.map(u => u.category))).sort()], []);
   const pricings = useMemo(() => ['所有价格', ...Array.from(new Set(newsUpdates.map(u => u.pricing)))], []);
 
