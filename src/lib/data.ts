@@ -89,15 +89,15 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 9,
-    title: 'Magistral推理模型',
-    description: '包括开源版Magistral Small与企业版Magistral Medium，专注法律、金融等领域的逻辑推理任务。',
+    title: 'Mixtral 8x7B 大模型',
+    description: '一款高性能的开源稀疏混合专家（SMoE）模型，通过更少的计算资源实现了卓越的性能，在开源社区中广受欢迎。',
     company: 'Mistral AI',
     country: '法国',
     category: 'LLM',
     pricing: '开源',
-    version: 'Magistral',
-    date: '2025-06-01T10:00:00Z',
-    link: 'https://mistral.ai/news/magistral/',
+    version: 'Mixtral 8x7B',
+    date: '2023-12-09T10:00:00Z',
+    link: 'https://mistral.ai/news/mixtral-of-experts/',
     logo: 'https://logo.clearbit.com/mistral.ai',
     logo_hint: 'mistralai logo',
   },
@@ -1586,6 +1586,7 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'elevenlabs logo',
   }
 ];
+
 
 
 
