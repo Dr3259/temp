@@ -109,14 +109,14 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background text-foreground font-body">
-      <header className="relative bg-card border-b py-20 sm:py-28 text-center overflow-hidden">
+      <header className="relative border-b py-20 sm:py-28 text-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="https://placehold.co/1600x900.png"
             alt="Abstract AI background"
             fill
             style={{ objectFit: 'cover' }}
-            className="opacity-10 dark:opacity-15"
+            className="opacity-25 dark:opacity-30"
             data-ai-hint="abstract network"
             priority
           />
