@@ -112,12 +112,12 @@ export default function Home() {
       <header className="relative border-b py-20 sm:py-28 text-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
-            src="https://placehold.co/1600x900.png"
-            alt="Abstract AI background"
+            src="https://storage.googleapis.com/aif-st-images-dev/v1/9a41922c-a2cb-4560-b6e9-27b2e3e1d1f0"
+            alt="Blue mountains background"
             fill
             style={{ objectFit: 'cover' }}
-            className="opacity-25 dark:opacity-30"
-            data-ai-hint="abstract network"
+            className="opacity-40 dark:opacity-50"
+            data-ai-hint="mountains landscape"
             priority
           />
           <div className="absolute inset-0 bg-gradient-to-t from-card via-card/60 to-transparent" />
