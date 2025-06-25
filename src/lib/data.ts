@@ -1757,5 +1757,19 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://elevenlabs.io/',
     logo: 'https://logo.clearbit.com/elevenlabs.io',
     logo_hint: 'elevenlabs logo',
+  },
+  {
+    id: 228,
+    title: '文心一言 (ERNIE Bot)',
+    description: '基于文心大模型系列构建的对话式AI应用，能够与人进行自然语言交互，完成问答、创作、摘要等多种任务，是中国市场领先的生成式AI产品。',
+    company: 'Baidu',
+    country: '中国',
+    category: 'LLM',
+    pricing: '免费增值',
+    version: 'ERNIE 4.0 powered',
+    date: '2023-03-16T10:00:00Z',
+    link: 'https://yiyan.baidu.com/',
+    logo: `https://placehold.co/40x40.png`,
+    logo_hint: 'baidu yiyan'
   }
 ];
