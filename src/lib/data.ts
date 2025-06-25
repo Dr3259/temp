@@ -1,10 +1,10 @@
-import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare, Moon, Network, Shield } from 'lucide-react';
+import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare, Moon, Network, Shield, Video } from 'lucide-react';
 
 export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -194,6 +194,18 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2025-03-13T10:00:00Z',
     link: 'https://aijourn.com/sber-presents-gigachat-2-0-the-strongest-neural-network-model-in-russian/',
     icon: Bot,
+  },
+  {
+    id: 65,
+    title: 'FindFace Multi 视频分析平台',
+    description: '支持人脸、人体轮廓和车辆检测的多模态视频分析平台，广泛应用于公共安全和商业领域。',
+    company: 'NtechLab',
+    country: '俄罗斯',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2021-08-17T10:00:00Z',
+    link: 'https://www.ciobulletin.com/magazine/ntechlab-ai-video-analytics-based-on-face-silhouette-and-vehicle-recognition',
+    icon: Video,
   },
   {
     id: 54,
