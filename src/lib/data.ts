@@ -3,7 +3,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description:string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs' | 'Anysphere' | 'Hume AI' | 'Soundful' | 'Groq' | 'Cerebras Systems' | 'SambaNova Systems' | 'H2O.ai' | 'Instabase' | 'Tempus' | 'Frame AI' | 'Overjet' | 'Forethought' | 'Nextera Robotics' | 'Freenome' | 'Midjourney' | 'Uizard' | 'Vectra AI' | 'MOSTLY AI' | 'DeepNight' | 'Atla' | 'Insitro';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs' | 'Anysphere' | 'Hume AI' | 'Soundful' | 'Groq' | 'Cerebras Systems' | 'SambaNova Systems' | 'H2O.ai' | 'Instabase' | 'Tempus' | 'Frame AI' | 'Overjet' | 'Forethought' | 'Nextera Robotics' | 'Freenome' | 'Midjourney' | 'Uizard' | 'Vectra AI' | 'MOSTLY AI' | 'DeepNight' | 'Atla' | 'Insitro' | 'Huawei' | 'Megvii' | 'Yitu Technology';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -17,7 +17,7 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
-const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAy5JREFUeJzt3bFrFFEUxvFvcYJgE0kQxELwZ2y0sVIQLMQisBAbwVYsLRRBEGxFFoJlYaGFIChYWNnpHyKksbGxLJyKCCKkSlDoPZyDOWfuu/M3d3/QvHfvfeeb+aeO3c2c5iRzJgeYARwE3ADeBfQr+8CFr2BfH6yDyYAK/g7gRPAy0BP/X4DbAOOAzfBfL4D/AIeA3YAVgL/AvcAU4EwTwL/AgcB8yC/LwO7gG+Bv/7AnwD/A1fBfL8DPADsBqYDXwL/Bf4I9Ps+cD9wTzS/Bf4P/B74b3DItwP/CvwY+C/wJtA/gX+FPwL/C/wN9Psm8D/gN+Bf4L9Ar9+CX4B/B/4F/hX6/Sj4XfB/4J/Av0CvX4D/Bf4J/Af0+zPwt+A/gX+C/gK9fgX8L/gX8C/Qqzdgv8D/gn8A/QK9eh38L/gv8C/Q6zfgN+D/wN+AvkBevwP+B/wN/AP06q3wX+D/wL+AfkGvXgr/Bf4P/AP0C/T6TfC/4D/Av0CvXof/Bf4P/AP0C/T6Tfgf8D/gn6BfYNb/DbYCX6eCz3bBF2wAegJ/gZl/A5aCL9gNfAY2AteAX4H5fA2cARbBN2wDzgJrgf/2Gvgr8BnYBP/ZJPAycBy4DxjA/zZ5HdgNnAm28SswAxgE/6zDb4CzwGfgE7AV+CJPgO/ADDAI/lkDfwcuAreA7/t56n49B9wHroLfv4KPAX8CX4D/p34K3AR+BPYDZ0B+vwd+B2aC//b12P+yNdgCfAcsBXaC+XwKnAfeAHuBXcDHQCmwBPi3DvwFrAMOA/vBfB4F7gCHgXvAcuD/GfAecCKYzxPAUeAIcAP4Z/j5LHgE+P8W8BhwAbgf+Ad4HvgSmA98D3gOeA9YDnwD/BHYBgwDjwKngYfA94DnwGvgV+Az4CHwf9eBt4CzwEOgD/wYeBA4DzwGngZ+BT4C/hP4HPAecCp4Cvga+D/wTeBzYDDwCvgY+BHYDPwX+CrwGTAZ+D/wI+A/wM+Bz4D/gv8D/wv+C/wX/F/gH8L/CfwP/g38GfwP+A/w/wT+B/wX+C/wv+D/gH8Ffwv+l8//AfhXn7Q62C78AAAAAElFTkSuQmCC`;
+const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAA9RJREFUeJzt2b1rFFEUxvFvcYJgE0kQxELwZ2y0sVIQLMQisBAbwVYsLRRBEGxFFoJlYaGFIChYWNnpHyKksbGxLJyKCCKkSlDoPZyDOWfuu/M3d3/QvHfvfeeb+aeO3c2c5iRzJgeYARwE3ADeBfQr+8CFr2BfH6yDyYAK/g7gRPAy0BP/X4DbAOOAzfBfL4D/AIeA3YAVgL/AvcAU4EwTwL/AgcB8yC/LwO7gG+Bv/AnwD/A1cAn+swM4AHwPzAW+B/4D/BH4P/A/4H/Av0+C/wD/Bv4b3DItwP/CvwY+C/wJtA/gX+FPwL/C/wN9Psm8D/gN+Bf4L9Ar9+CX4B/B/4F/hX6/Sj4XfB/4J/Av0CvX4D/Bf4J/Af0+zPwt+A/gX+C/gK9fgX8L/gX8C/Qqzdgv8D/gn8A/QK9eh38L/gv8C/Q6zfgN+D/wN+AvkBevwP+B/wN/AP06q3wX+D/wL+AfkGvXgr/Bf4P/AP0C/T6TfC/4D/Av0CvXof/Bf4P/AP0C/T6Tfgf8D/gn6BfYNb/DbYCX6eCz3bBF2wAegJ/gZl/A5aCL9gNfAY2AteAX4H5fA2cARbBN2wDzgJrgf/2Gvgr8BnYBP/ZJPAycBy4DxjA/zZ5HdgNnAm28SswAxgE/6zDb4CzwGfgE7AV+CJPgO/ADDAI/lkDfwcuAreA7/t56n49B9wHroLfv4KPAX8CX4D/p34K3AR+BfYDZ0B+vwd+B2aC//b12P+yNdgCfAcsBXaC+XwKnAfeAHuBXcDHQCmwBPi3DvwFrAMOA/vBfB4F7gCHgXvAcuD/GfAecCKYzxPAUeAIcAP4Z/j5LHgE+P8W8BhwAbgf+Ad4HvgSmA98D3gOeA9YDnwD/BHYBgwDjwKngYfA94DnwGvgV+Az4CHwf9eBt4CzwEOgD/wYeBA4DzwGngZ+BT4C/hP4HPAecCp4Cvga+D/wTeBzYDDwCvgY+BHYDPwX+CrwGTAZ+D/wI+A/wM+Bz4D/gv8D/wv+C/wX/F/gH8L/CfwP/g38GfwP+A/w/wT+B/wX+C/wv+D/wH8Ffwv+l8//AfhXn7Q62C78AAAAAElFTkSuQmCC`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -2359,11 +2359,136 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://insitro.com/',
     logo: 'https://logo.clearbit.com/insitro.com',
     logo_hint: 'insitro logo'
+  },
+  {
+    id: 261,
+    title: '文心大模型 4.5',
+    description: '百度文心大模型的升级版本，在2025年春季发布会推出，进一步提升了模型的综合能力和推理性能。',
+    company: 'Baidu',
+    country: '中国',
+    category: 'LLM',
+    itemType: 'Product',
+    pricing: '商业',
+    version: '4.5',
+    date: '2025-03-16T10:00:00Z',
+    link: 'https://baike.baidu.com/item/%E6%96%87%E5%BF%83%E4%B8%80%E8%A8%80/62642976',
+    logo: placeholderLogo,
+    logo_hint: 'baidu ernie'
+  },
+  {
+    id: 262,
+    title: '通义千问 2.5',
+    description: '阿里巴巴通义大模型的迭代版本，在性能和多模态理解方面有显著提升，持续为企业和开发者提供强大的AI能力。',
+    company: 'Alibaba Cloud',
+    country: '中国',
+    category: 'LLM',
+    itemType: 'Product',
+    pricing: '商业',
+    version: '2.5',
+    date: '2024-05-24T10:00:00Z',
+    link: 'https://tongyi.aliyun.com/blog/191573937',
+    logo: placeholderLogo,
+    logo_hint: 'tongyi qianwen'
+  },
+  {
+    id: 263,
+    title: '书生 (INTERN) 2.5',
+    description: '商汤科技推出的多模态大模型，专注于理解和生成复杂的视觉和语言内容，是其AI基础设施的核心组成部分。',
+    company: 'SenseTime',
+    country: '中国',
+    category: 'LLM',
+    itemType: 'Product',
+    pricing: '研究',
+    version: '2.5',
+    date: '2023-03-01T10:00:00Z',
+    link: 'https://www.sensetime.com/cn/product-business#llm',
+    logo: 'https://logo.clearbit.com/sensetime.com',
+    logo_hint: 'sensetime logo'
+  },
+  {
+    id: 264,
+    title: 'DeepSeek-R1 大模型',
+    description: '深度求索推出的大语言模型，因其卓越的性能和开源特性在2025年受到广泛关注，迅速在开发者社区中流行。',
+    company: 'DeepSeek',
+    country: '中国',
+    category: 'LLM',
+    itemType: 'Product',
+    pricing: '开源',
+    version: 'R1',
+    date: '2025-01-10T10:00:00Z',
+    link: 'https://www.deepseek.com/',
+    logo: 'https://logo.clearbit.com/deepseek.com',
+    logo_hint: 'deepseek logo'
+  },
+  {
+    id: 265,
+    title: '猫箱 (Cat Box)',
+    description: '字节跳动旗下的一款AI聊天和内容创作工具，以其独特的互动体验在年轻用户中广受欢迎。',
+    company: 'ByteDance',
+    country: '中国',
+    category: 'LLM',
+    itemType: 'Product',
+    pricing: '免费增值',
+    date: '2025-01-01T10:00:00Z',
+    link: 'https://www.doubao.com/',
+    logo: placeholderLogo,
+    logo_hint: 'bytedance catbox'
+  },
+  {
+    id: 266,
+    title: '即梦AI (JiMeng AI)',
+    description: '字节跳动推出的AI图像和视频生成应用，凭借其强大的创作能力和易用性，在2025年实现了惊人的下载量。',
+    company: 'ByteDance',
+    country: '中国',
+    category: 'Image Generation',
+    itemType: 'Product',
+    pricing: '免费增值',
+    date: '2025-01-01T10:00:00Z',
+    link: 'https://www.doubao.com/',
+    logo: placeholderLogo,
+    logo_hint: 'bytedance jimeng'
+  },
+  {
+    id: 267,
+    title: '华为昇腾 (Ascend) AI芯片',
+    description: '华为自2016年起全面布局AI，提供包括昇腾（Ascend）系列AI芯片在内的全栈AI解决方案，为各行业提供强大算力支持。',
+    company: 'Huawei',
+    country: '中国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2018-10-10T10:00:00Z',
+    link: 'https://www.huawei.com/cn/tech-for-all/intelligent-world/ai',
+    logo: 'https://logo.clearbit.com/huawei.com',
+    logo_hint: 'huawei logo'
+  },
+  {
+    id: 268,
+    title: '旷视Brain++ 平台',
+    description: '旷视科技是一家全球领先的人工智能公司，其Brain++ AI生产力平台和FaceID人脸识别技术广泛应用于金融、安防和零售等领域。',
+    company: 'Megvii',
+    country: '中国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2014-01-01T10:00:00Z',
+    link: 'https://www.megvii.com/',
+    logo: 'https://logo.clearbit.com/megvii.com',
+    logo_hint: 'megvii logo'
+  },
+  {
+    id: 269,
+    title: '依图“求索”系列AI芯片',
+    description: '依图科技专注于计算机视觉和AI芯片技术，其自研的“求索”系列芯片为城市安防、智慧金融和智能医疗等领域提供高性能算力。',
+    company: 'Yitu Technology',
+    country: '中国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    version: '求索QuestCore',
+    date: '2019-05-09T10:00:00Z',
+    link: 'https://www.yitutech.com/',
+    logo: 'https://logo.clearbit.com/yitutech.com',
+    logo_hint: 'yitu logo'
   }
 ];
-
-
-
-
-
-    
