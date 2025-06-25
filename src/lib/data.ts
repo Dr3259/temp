@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -753,5 +753,17 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2020-06-20T10:00:00Z',
     link: 'https://russoft.org/en/news/english-russia-s-first-ai-powered-harvesting-successes-open-the-way-to-a-wave-of-agritech-innovation/',
     icon: Bot,
+  },
+  {
+    id: 67,
+    title: 'NeuroLingo 学习平台',
+    description: '一个AI驱动的外语学习平台，通过EEG头带监测用户的注意力状态，动态调整学习内容以实现个性化体验。',
+    company: 'Neiry',
+    country: '俄罗斯',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2025-03-04T10:00:00Z',
+    link: 'https://neiry.com/',
+    icon: BrainCircuit,
   }
 ];
