@@ -433,7 +433,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
-    link: 'https://www.darktrace.com/en/cyber-ai-platform/',
+    link: 'https://www.darktrace.com/platform',
     logo: 'https://logo.clearbit.com/darktrace.com',
     logo_hint: 'darktrace logo',
   },
