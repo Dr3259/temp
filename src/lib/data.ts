@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -801,5 +801,89 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2020-03-31T10:00:00Z',
     link: 'https://connectome.ai/',
     icon: Video,
+  },
+  {
+    id: 71,
+    title: 'Matlantis 材料发现平台',
+    description: '一个由AI驱动的材料发现平台，使用PFN的MN-Core深度学习处理器加速原子级模拟，显著缩短新材料的研发周期。',
+    company: 'Preferred Networks',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2023-10-01T10:00:00Z',
+    link: 'https://www.preferred.jp/en/news/pr20181011/',
+    icon: BrainCircuit,
+  },
+  {
+    id: 72,
+    title: 'ABEJA Platform',
+    description: '一个支持AI解决方案开发、实施和运营的一体化平台，赋能制造业、零售业等多个行业的数字化转型。',
+    company: 'ABEJA',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2016-06-01T10:00:00Z',
+    link: 'https://www.incj.co.jp/english/newsroom/upload/docs/E_PressRelease_INCJ_ABEJA_20210423.pdf',
+    icon: Cpu,
+  },
+  {
+    id: 73,
+    title: 'Evolutionary Model Merge',
+    description: '采用受自然进化启发的算法，自动合并和优化多个现有开源大语言模型，创造出性能更优越的新模型。',
+    company: 'Sakana AI',
+    country: '日本',
+    category: 'LLM',
+    pricing: '研究',
+    date: '2024-03-01T10:00:00Z',
+    link: 'https://sakana.ai/evolutionary-model-merge/',
+    icon: Brain,
+  },
+  {
+    id: 74,
+    title: 'MujinController Platform',
+    description: '一个集成的“免编程”自动化平台，统一控制智能机器人、自主移动机器人（AGV）和仓库控制系统（WCS），实现端到端的物流自动化。',
+    company: 'Mujin',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-02-01T10:00:00Z',
+    link: 'https://mujinspire.mujin.co.jp/en/2024/02/mujin-japan/',
+    icon: Bot,
+  },
+  {
+    id: 75,
+    title: 'Efficiera AI推理加速器',
+    description: '一款专为边缘设备设计的超低功耗AI推理加速器IP，可在FPGA或ASIC上高效运行卷积神经网络（CNN），实现节能的AI处理。',
+    company: 'LeapMind',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2021-10-01T10:00:00Z',
+    link: 'https://www.design-reuse-embedded.com/news/202112001/leapmind-announces-efficiera-v2-ultra-low-power-ai-inference-accelerator-ip/',
+    icon: Cpu,
+  },
+  {
+    id: 76,
+    title: 'Flax Scanner AI-OCR平台',
+    description: '一款智能光学字符识别（OCR）平台，能够从非结构化文档中高精度提取和处理数据，显著提升企业数据处理效率。',
+    company: 'Cinnamon AI',
+    country: '日本',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-04-23T10:00:00Z',
+    link: 'https://cinnamon.ai/en/news/20240423-release-flax-scanner-hub/',
+    icon: PenTool,
+  },
+  {
+    id: 77,
+    title: 'Autify for Web',
+    description: '一款无代码、由AI驱动的软件测试自动化工具，能够自动生成和维护测试场景，帮助团队加速软件发布周期。',
+    company: 'Autify',
+    country: '日本',
+    category: 'Developer Tools',
+    pricing: '商业',
+    date: '2023-10-01T10:00:00Z',
+    link: 'https://nocode.autify.com/news/ai-labs',
+    icon: Code,
   }
 ];
