@@ -362,6 +362,20 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'alphafold logo',
   },
   {
+    id: 207,
+    title: 'Imagen 3 图像生成模型',
+    description: '谷歌最先进的文生图模型，能够生成逼真、细节丰富、且深刻理解自然语言提示的图像。',
+    company: 'Google AI',
+    country: '美国',
+    category: 'Image Generation',
+    pricing: '商业',
+    version: 'Imagen 3',
+    date: '2024-05-14T10:00:00Z',
+    link: 'https://deepmind.google/technologies/imagen/',
+    logo: `https://placehold.co/40x40.png`,
+    logo_hint: 'google imagen',
+  },
+  {
     id: 38,
     title: 'Microsoft 365 Copilot',
     description: '微软的AI助手，已集成到Word、Excel和Teams等Microsoft 365应用中，旨在提高工作场所的生产力和创造力。',
@@ -1503,4 +1517,5 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'elevenlabs logo',
   }
 ];
+
 
