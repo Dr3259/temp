@@ -1788,3 +1788,4 @@ export const newsUpdates: NewsUpdate[] = [
   }
 ];
 
+
