@@ -58,7 +58,7 @@ export default function Home() {
       return acc;
     }, {} as Record<string, NewsUpdate[]>);
 
-    const sortedCountries = Object.keys(groupedByCountry).sort((a, b) => a.localeCompare(b, 'zh-CN'));
+    const sortedCountries = Object.keys(groupedByCountry).sort((a, b) => groupedByCountry[b].length - groupedByCountry[a].length);
 
     return sortedCountries.map(country => {
       const countryUpdates = groupedByCountry[country];
@@ -79,7 +79,7 @@ export default function Home() {
         return { company, updates };
       });
 
-      return { country, companies };
+      return { country, companies, count: countryUpdates.length };
     });
   }, [filteredUpdates, sortBy]);
 
@@ -164,10 +164,10 @@ export default function Home() {
         
         {groupedAndSortedUpdates.length > 0 ? (
           <div className="space-y-16">
-            {groupedAndSortedUpdates.map(({ country, companies }) => (
+            {groupedAndSortedUpdates.map(({ country, companies, count }) => (
               <div key={country}>
                 <h2 className="text-4xl font-bold mb-8 pb-3 border-b-2 border-primary">
-                  {country}
+                  {country} ({count})
                 </h2>
                 <div className="space-y-12">
                   {companies.map(({ company, updates }) => (
