@@ -1295,7 +1295,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     pricing: '商业',
     date: '2021-10-01T10:00:00Z',
-    link: 'https://leapmind.io/en/',
+    link: 'https://leapmind.io/',
     logo: 'https://logo.clearbit.com/leapmind.io',
     logo_hint: 'leapmind logo',
   },
