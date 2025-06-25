@@ -198,13 +198,13 @@ export const newsUpdates: NewsUpdate[] = [
   {
     id: 65,
     title: 'FindFace Multi 视频分析平台',
-    description: '支持人脸、人体轮廓和车辆检测的多模态视频分析平台，广泛应用于公共安全和商业领域。',
+    description: '支持人脸、人体轮廓和车辆检测的多模态视频分析平台，具备路径越界、热图分析等高级功能，广泛应用于公共安全和商业领域。',
     company: 'NtechLab',
     country: '俄罗斯',
     category: 'Platform',
     pricing: '商业',
-    date: '2021-08-17T10:00:00Z',
-    link: 'https://www.ciobulletin.com/magazine/ntechlab-ai-video-analytics-based-on-face-silhouette-and-vehicle-recognition',
+    date: '2023-10-12T10:00:00Z',
+    link: 'https://ntechlab.ru/press/novyj-reliz-platformy-multiobektnoj-videoanalitiki-findface-multi-2-1/',
     icon: Video,
   },
   {
