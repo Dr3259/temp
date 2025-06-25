@@ -897,7 +897,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     pricing: '商业',
     date: '2023-09-01T10:00:00Z',
-    link: 'https://www.sap.com/products/artificial-intelligence/joule.html',
+    link: 'https://www.sap.com/products/ai/joule.html',
     logo: 'https://logo.clearbit.com/sap.com',
     logo_hint: 'sap joule',
   },
