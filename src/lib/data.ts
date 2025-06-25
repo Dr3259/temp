@@ -221,7 +221,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     version: '2.5',
     date: '2025-05-18T10:00:00Z',
-    link: 'https://blog.google/technology/ai/google-gemini-1-5-pro-may-2024-update/',
+    link: 'https://deepmind.google/technologies/gemini/flash/',
     logo: placeholderLogo,
     logo_hint: 'gemini logo',
   },
@@ -234,7 +234,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Developer Tools',
     pricing: '免费增值',
     date: '2025-05-18T12:00:00Z',
-    link: 'https://www.reuters.com/technology/artificial-intelligence/google-puts-ai-agents-center-gemini-update-2024-12-11/',
+    link: 'https://deepmind.google/discover/blog/new-models-and-developer-tools-to-build-with-gemini-and-google-ai/',
     logo: placeholderLogo,
     logo_hint: 'google jules',
   },
@@ -340,7 +340,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     version: '3',
     date: '2025-02-17T10:00:00Z',
-    link: 'https://en.wikipedia.org/wiki/Grok_(chatbot)',
+    link: 'https://x.ai/grok',
     logo: 'https://logo.clearbit.com/x.ai',
     logo_hint: 'xai logo',
   },
@@ -393,7 +393,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     version: 'Pro',
     date: '2024-10-01T10:00:00Z',
-    link: 'https://en.wikipedia.org/wiki/Krutrim',
+    link: 'https://olakrutrim.com/',
     logo: 'https://logo.clearbit.com/krutrim.com',
     logo_hint: 'krutrimai logo',
   },
@@ -616,7 +616,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     version: '5.5',
     date: '2025-05-20T10:00:00Z',
-    link: 'https://www.sensetime.com/cn/innovation-sense-nova',
+    link: 'https://www.sensenova.cn/',
     logo: 'https://logo.clearbit.com/sensetime.com',
     logo_hint: 'sensenova logo',
   },
@@ -1359,3 +1359,6 @@ export const newsUpdates: NewsUpdate[] = [
 
 
 
+
+
+    
