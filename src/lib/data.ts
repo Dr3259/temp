@@ -3,7 +3,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description:string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs' | 'Anysphere' | 'Hume AI' | 'Soundful' | 'Groq' | 'Cerebras Systems' | 'SambaNova Systems' | 'H2O.ai' | 'Instabase' | 'Tempus' | 'Frame AI' | 'Overjet' | 'Forethought' | 'Nextera Robotics' | 'Freenome' | 'Midjourney' | 'Uizard' | 'Vectra AI' | 'MOSTLY AI' | 'DeepNight' | 'Atla' | 'Insitro';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -17,7 +17,7 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
-const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAy5JREFUeJzt3bFrFFEUxvFvcYJgE0kQxELwZ2y0sVIQLMQisBAbwVYsLRRBEGxFFoJlYaGFIChYWNnpHyKksbGxLJyKCCKkSlDoPZyDOWfuu/vM3d1/oHnv3veeb+aeO3c2c5iRzJgeYARwE3ADeBfQr+8CFr2BfH6yDyYAK/g7gRPAy0BP/X4DbAOOAzfBfL4D/AIeA3YAVgL/AvcAU4EwTwL/AgcB8yC/LwO7gG+Bv/7AnwD/A1fBfL8DPADsBqYDXwL/Bf4I9Ps+cD9wTzS/Bf4P/B74b3DItwP/CvwY+C/wJtA/gX+FPwL/C/wN9Psm8D/gN+Bf4L9Ar9+CX4B/B/4F/hX6/Sj4XfB/4J/Av0CvX4D/Bf4J/Af0+zPwt+A/gX+C/gK9fgX8L/gX8C/Qqzdgv8D/gn8A/QK9eh38L/gv8C/Q6zfgN+D/wN+AvkBevwP+B/wN/AP06q3wX+D/wL+AfkGvXgr/Bf4P/AP0C/T6TfC/4D/Av0CvXof/Bf4P/AP0C/T6Tfgf8D/gn6BfYNb/DbYCX6eCz3bBF2wAegJ/gZl/A5aCL9gNfAY2AteAX4H5fA2cARbBN2wDzgJrgf/2Gvgr8BnYBP/ZJPAycBy4DxjA/zZ5HdgNnAm28SswAxgE/6zDb4CzwGfgE7AV+CJPgO/ADDAI/lkDfwcuAreA7/t56n49B9wHroLfv4KPAX8CX4D/p34K3AR+BPYDZ0B+vwd+B2aC//b12P+yNdgCfAcsBXaC+XwKnAfeAHuBXcDHQCmwBPi3DvwFrAMOA/vBfB4F7gCHgXvAcuD/GfAecCKYzxPAUeAIcAP4Z/j5LHgE+P8W8BhwAbgf+Ad4HvgSmA98D3gOeA9YDnwD/BHYBgwDjwKngYfA94DnwGvgV+Az4CHwf9eBt4CzwEOgD/wYeBA4DzwGngZ+BT4C/hP4HPAecCp4Cvga+D/wTeBzYDDwCvgY+BHYDPwX+CrwGTAZ+D/wI+A/wM+Bz4D/gv8D/wv+C/wX/F/gH8L/CfwP/g38GfwP+A/w/wT+B/wX+C/wv+D/gH8Ffwv+l8//AfhXn7Q62C78AAAAAElFTkSuQmCC`;
+const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAy5JREFUeJzt3bFrFFEUxvFvcYJgE0kQxELwZ2y0sVIQLMQisBAbwVYsLRRBEGxFFoJlYaGFIChYWNnpHyKksbGxLJyKCCKkSlDoPZyDOWfuu/M3d3/QvHfvfeeb+aeO3c2c5iRzJgeYARwE3ADeBfQr+8CFr2BfH6yDyYAK/g7gRPAy0BP/X4DbAOOAzfBfL4D/AIeA3YAVgL/AvcAU4EwTwL/AgcB8yC/LwO7gG+Bv/7AnwD/A1fBfL8DPADsBqYDXwL/Bf4I9Ps+cD9wTzS/Bf4P/B74b3DItwP/CvwY+C/wJtA/gX+FPwL/C/wN9Psm8D/gN+Bf4L9Ar9+CX4B/B/4F/hX6/Sj4XfB/4J/Av0CvX4D/Bf4J/Af0+zPwt+A/gX+C/gK9fgX8L/gX8C/Qqzdgv8D/gn8A/QK9eh38L/gv8C/Q6zfgN+D/wN+AvkBevwP+B/wN/AP06q3wX+D/wL+AfkGvXgr/Bf4P/AP0C/T6TfC/4D/Av0CvXof/Bf4P/AP0C/T6Tfgf8D/gn6BfYNb/DbYCX6eCz3bBF2wAegJ/gZl/A5aCL9gNfAY2AteAX4H5fA2cARbBN2wDzgJrgf/2Gvgr8BnYBP/ZJPAycBy4DxjA/zZ5HdgNnAm28SswAxgE/6zDb4CzwGfgE7AV+CJPgO/ADDAI/lkDfwcuAreA7/t56n49B9wHroLfv4KPAX8CX4D/p34K3AR+BPYDZ0B+vwd+B2aC//b12P+yNdgCfAcsBXaC+XwKnAfeAHuBXcDHQCmwBPi3DvwFrAMOA/vBfB4F7gCHgXvAcuD/GfAecCKYzxPAUeAIcAP4Z/j5LHgE+P8W8BhwAbgf+Ad4HvgSmA98D3gOeA9YDnwD/BHYBgwDjwKngYfA94DnwGvgV+Az4CHwf9eBt4CzwEOgD/wYeBA4DzwGngZ+BT4C/hP4HPAecCp4Cvga+D/wTeBzYDDwCvgY+BHYDPwX+CrwGTAZ+D/wI+A/wM+Bz4D/gv8D/wv+C/wX/F/gH8L/CfwP/g38GfwP+A/w/wT+B/wX+C/wv+D/gH8Ffwv+l8//AfhXn7Q62C78AAAAAElFTkSuQmCC`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -2065,6 +2065,300 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://yiyan.baidu.com/',
     logo: `https://placehold.co/40x40.png`,
     logo_hint: 'baidu yiyan'
+  },
+  {
+    id: 240,
+    title: 'Cursor AI代码编辑器',
+    description: '一款专为AI协作设计的代码编辑器，年收入超1亿美元，估值25亿美元，极大地提升了开发效率。',
+    company: 'Anysphere',
+    country: '美国',
+    category: 'Developer Tools',
+    itemType: 'Product',
+    pricing: '商业',
+    date: '2022-01-01T10:00:00Z',
+    link: 'https://cursor.sh/',
+    logo: 'https://logo.clearbit.com/cursor.sh',
+    logo_hint: 'anysphere cursor'
+  },
+  {
+    id: 241,
+    title: '情感智能AI',
+    description: '开发自然人机语音交互的AI，专注于情感智能，应用于客服和心理健康领域。',
+    company: 'Hume AI',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2021-01-01T10:00:00Z',
+    link: 'https://hume.ai/',
+    logo: 'https://logo.clearbit.com/hume.ai',
+    logo_hint: 'humeai logo'
+  },
+  {
+    id: 242,
+    title: 'Soundful AI音乐生成',
+    description: '一个AI驱动的平台，用于生成高质量的免版税音乐，注重伦理和艺术家权益。',
+    company: 'Soundful',
+    country: '美国',
+    category: 'Audio',
+    itemType: 'Product',
+    pricing: '免费增值',
+    date: '2021-01-01T10:00:00Z',
+    link: 'https://soundful.com/',
+    logo: 'https://logo.clearbit.com/soundful.com',
+    logo_hint: 'soundful logo'
+  },
+  {
+    id: 243,
+    title: 'Groq LPU 推理硬件',
+    description: '开发高性能AI推理硬件（LPU），提供极快的语言模型推理速度，其聊天机器人GroqChat展示了其技术实力。',
+    company: 'Groq',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2016-01-01T10:00:00Z',
+    link: 'https://groq.com/',
+    logo: 'https://logo.clearbit.com/groq.com',
+    logo_hint: 'groq logo'
+  },
+  {
+    id: 244,
+    title: 'Cerebras 晶圆级AI芯片',
+    description: '生产世界上最大的AI芯片（Wafer-Scale Engine），用于加速深度学习训练和推理，已被众多科研机构采用。',
+    company: 'Cerebras Systems',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2015-01-01T10:00:00Z',
+    link: 'https://www.cerebras.net/',
+    logo: 'https://logo.clearbit.com/cerebras.net',
+    logo_hint: 'cerebras systems'
+  },
+  {
+    id: 245,
+    title: 'SambaNova 企业AI平台',
+    description: '提供全栈的企业级AI硬件和软件解决方案，其SN40L芯片专为大型语言模型和生成式AI优化。',
+    company: 'SambaNova Systems',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2017-01-01T10:00:00Z',
+    link: 'https://sambanova.ai/',
+    logo: 'https://logo.clearbit.com/sambanova.ai',
+    logo_hint: 'sambanova logo'
+  },
+  {
+    id: 246,
+    title: 'H2O.ai 企业AI平台',
+    description: '提供开源的H2O平台和自动化的Driverless AI，与戴尔和NVIDIA合作，简化企业AI应用的开发和部署。',
+    company: 'H2O.ai',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '开源',
+    date: '2012-01-01T10:00:00Z',
+    link: 'https://h2o.ai/',
+    logo: 'https://logo.clearbit.com/h2o.ai',
+    logo_hint: 'h2o.ai logo'
+  },
+  {
+    id: 247,
+    title: 'Instabase AI数据处理',
+    description: '利用AI处理非结构化数据，自动化银行业和保险业的复杂工作流程，获得了Andreessen Horowitz等顶级风投的支持。',
+    company: 'Instabase',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2015-01-01T10:00:00Z',
+    link: 'https://instabase.com/',
+    logo: 'https://logo.clearbit.com/instabase.com',
+    logo_hint: 'instabase logo'
+  },
+  {
+    id: 248,
+    title: 'Tempus 医疗AI',
+    description: '一家专注于癌症治疗和个性化医疗的AI公司，利用海量临床和分子数据为医生提供决策支持。',
+    company: 'Tempus',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2015-01-01T10:00:00Z',
+    link: 'https://www.tempus.com/',
+    logo: 'https://logo.clearbit.com/tempus.com',
+    logo_hint: 'tempus logo'
+  },
+  {
+    id: 249,
+    title: 'Frame AI 客户成功平台',
+    description: '一个AI驱动的客户成功平台，能够分析客户反馈和互动数据，为企业提供客户保留和增长的洞察。',
+    company: 'Frame AI',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2016-01-01T10:00:00Z',
+    link: 'https://frame.ai/',
+    logo: 'https://logo.clearbit.com/frame.ai',
+    logo_hint: 'frameai logo'
+  },
+  {
+    id: 250,
+    title: 'Overjet 牙科AI',
+    description: '利用计算机视觉和自然语言处理技术，分析牙科X光片和记录，辅助牙医进行诊断和治疗规划。',
+    company: 'Overjet',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://www.overjet.ai/',
+    logo: 'https://logo.clearbit.com/overjet.ai',
+    logo_hint: 'overjet logo'
+  },
+  {
+    id: 251,
+    title: 'Forethought AI客服自动化',
+    description: '提供生成式AI驱动的客户支持自动化解决方案，帮助大企业解决客户问题，提升服务效率。',
+    company: 'Forethought',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2017-01-01T10:00:00Z',
+    link: 'https://forethought.ai/',
+    logo: 'https://logo.clearbit.com/forethought.ai',
+    logo_hint: 'forethought logo'
+  },
+  {
+    id: 252,
+    title: 'Nextera Robotics 工业自动化',
+    description: '由麻省理工学院的研究人员创立，专注于开发AI驱动的工业自动化解决方案，获得了Y Combinator的支持。',
+    company: 'Nextera Robotics',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2023-01-01T10:00:00Z',
+    link: 'https://www.nexterarobotics.com/',
+    logo: 'https://logo.clearbit.com/nexterarobotics.com',
+    logo_hint: 'nextera robotics'
+  },
+  {
+    id: 253,
+    title: 'Freenome AI癌症早期检测',
+    description: '一家致力于通过AI分析血液中的生物信号来进行早期癌症检测的公司，已获得高额融资。',
+    company: 'Freenome',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '研究',
+    date: '2014-01-01T10:00:00Z',
+    link: 'https://www.freenome.com/',
+    logo: 'https://logo.clearbit.com/freenome.com',
+    logo_hint: 'freenome logo'
+  },
+  {
+    id: 254,
+    title: 'Midjourney AI图像生成',
+    description: '一个著名的生成式AI平台，能够根据文本提示生成高质量、富有艺术感的图像，在艺术和媒体领域广受欢迎。',
+    company: 'Midjourney',
+    country: '美国',
+    category: 'Image Generation',
+    itemType: 'Product',
+    pricing: '免费增值',
+    date: '2021-01-01T10:00:00Z',
+    link: 'https://www.midjourney.com/',
+    logo: 'https://logo.clearbit.com/midjourney.com',
+    logo_hint: 'midjourney logo'
+  },
+  {
+    id: 255,
+    title: 'Uizard AI驱动设计平台',
+    description: '一个AI驱动的设计平台，帮助非专业人士和团队快速创建网站、移动应用和UI设计的原型，是无代码设计领域的领先者。',
+    company: 'Uizard',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Product',
+    pricing: '免费增值',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://uizard.io/',
+    logo: 'https://logo.clearbit.com/uizard.io',
+    logo_hint: 'uizard logo'
+  },
+  {
+    id: 256,
+    title: 'Vectra AI 网络威胁检测',
+    description: '利用AI实时检测混合云环境中的网络威胁和攻击，与AWS和Azure等云服务商紧密合作。',
+    company: 'Vectra AI',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2011-01-01T10:00:00Z',
+    link: 'https://www.vectra.ai/',
+    logo: 'https://logo.clearbit.com/vectra.ai',
+    logo_hint: 'vectraai logo'
+  },
+  {
+    id: 257,
+    title: 'MOSTLY AI 合成数据生成',
+    description: '一个生成式AI平台，能够创建符合隐私法规的合成数据，用于AI模型的训练和测试，解决了数据隐私的挑战。',
+    company: 'MOSTLY AI',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2017-01-01T10:00:00Z',
+    link: 'https://mostly.ai/',
+    logo: 'https://logo.clearbit.com/mostly.ai',
+    logo_hint: 'mostlyai logo'
+  },
+  {
+    id: 258,
+    title: 'DeepNight AI夜视技术',
+    description: '一家由Y Combinator支持的初创公司，开发AI驱动的夜视技术，应用于国防和安全领域。',
+    company: 'DeepNight',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '研究',
+    date: '2024-01-01T10:00:00Z',
+    link: 'https://www.deepnight.ai/',
+    logo: 'https://logo.clearbit.com/deepnight.ai',
+    logo_hint: 'deepnight logo'
+  },
+  {
+    id: 259,
+    title: 'Atla AI错误识别工具',
+    description: '一家Y Combinator支持的公司，帮助开发者识别和修复生成式AI模型中的错误，提升模型的可靠性。',
+    company: 'Atla',
+    country: '美国',
+    category: 'Developer Tools',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2024-01-01T10:00:00Z',
+    link: 'https://www.atla.ai/',
+    logo: 'https://logo.clearbit.com/atla.ai',
+    logo_hint: 'atla logo'
+  },
+  {
+    id: 260,
+    title: 'Insitro AI药物发现平台',
+    description: '由斯坦福教授Daphne Koller创立，利用AI和机器学习技术优化药物发现和开发流程，与Gilead Sciences等大型药企合作。',
+    company: 'Insitro',
+    country: '美国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '研究',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://insitro.com/',
+    logo: 'https://logo.clearbit.com/insitro.com',
+    logo_hint: 'insitro logo'
   }
 ];
 
