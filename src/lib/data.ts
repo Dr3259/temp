@@ -27,7 +27,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'GPT-4o',
     date: '2024-05-13T10:00:00Z',
     link: 'https://openai.com/index/hello-gpt-4o/',
-    logo: 'https://logo.clearbit.com/openai.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'openai logo',
   },
   {
@@ -41,7 +41,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Magistral',
     date: '2025-06-01T10:00:00Z',
     link: 'https://mistral.ai/news/magistral/',
-    logo: 'https://logo.clearbit.com/mistral.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'mistralai logo',
   },
   {
@@ -55,7 +55,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Embed v3',
     date: '2025-01-01T10:00:00Z',
     link: 'https://cohere.com/models/embed',
-    logo: 'https://logo.clearbit.com/cohere.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'cohere logo',
   },
   {
@@ -68,7 +68,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '开源',
     date: '2025-01-01T10:00:00Z',
     link: 'https://huggingface.co/',
-    logo: 'https://logo.clearbit.com/huggingface.co',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'huggingface logo',
   },
   {
@@ -81,7 +81,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     date: '2025-01-01T00:00:00Z',
     link: 'https://www.perplexity.ai/',
-    logo: 'https://logo.clearbit.com/perplexity.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'perplexity logo',
   },
   {
@@ -123,7 +123,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3.0',
     date: '2024-02-22T14:00:00Z',
     link: 'https://stability.ai/stablediffusion3',
-    logo: 'https://logo.clearbit.com/stability.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'stabilityai logo',
   },
   {
@@ -137,7 +137,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'MAX',
     date: '2024-11-01T10:00:00Z',
     link: 'https://developers.sber.ru/docs/ru/gigachat/overview',
-    logo: 'https://logo.clearbit.com/sberbank.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'sberbank logo',
   },
   {
@@ -151,7 +151,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'DBRX',
     date: '2024-03-27T10:00:00Z',
     link: 'https://www.databricks.com/blog/introducing-dbrx-new-state-art-open-llm',
-    logo: 'https://logo.clearbit.com/databricks.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'databricks logo',
   },
   {
@@ -206,7 +206,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3.7 Sonnet',
     date: '2025-06-20T10:00:00Z',
     link: 'https://www.anthropic.com/product',
-    logo: 'https://logo.clearbit.com/anthropic.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'anthropic logo',
   },
   {
@@ -259,7 +259,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-03-18T10:00:00Z',
     link: 'https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing',
-    logo: 'https://logo.clearbit.com/nvidia.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'nvidia logo',
   },
   {
@@ -272,7 +272,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-09-28T10:00:00Z',
     link: 'https://aws.amazon.com/bedrock/',
-    logo: 'https://logo.clearbit.com/aws.amazon.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'amazon logo',
   },
   {
@@ -285,7 +285,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     date: '2023-09-25T10:00:00Z',
     link: 'https://ai.meta.com/',
-    logo: 'https://logo.clearbit.com/meta.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'meta logo',
   },
   {
@@ -311,7 +311,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://scale.com/',
-    logo: 'https://logo.clearbit.com/scale.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'scaleai logo',
   },
   {
@@ -325,7 +325,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'AIP',
     date: '2023-04-27T10:00:00Z',
     link: 'https://www.palantir.com/platforms/aip/',
-    logo: 'https://logo.clearbit.com/palantir.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'palantir logo',
   },
   {
@@ -339,7 +339,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3',
     date: '2025-02-17T10:00:00Z',
     link: 'https://en.wikipedia.org/wiki/Grok_(chatbot)',
-    logo: 'https://logo.clearbit.com/x.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -352,7 +352,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-08-26T10:00:00Z',
     link: 'https://aleph-alpha.com/aleph-alpha-launches-phariaai-the-enterprise-grade-operating-system-for-generative-ai-combining-future-proof-sovereign-design-with-llm-explainability-and-compliance/',
-    logo: 'https://logo.clearbit.com/aleph-alpha.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'alephalpha logo',
   },
   {
@@ -365,7 +365,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-10-01T10:00:00Z',
     link: 'https://www.deepl.com/pro/write',
-    logo: 'https://logo.clearbit.com/deepl.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'deepl logo',
   },
   {
@@ -378,7 +378,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-12-23T10:00:00Z',
     link: 'https://www.mech-mind.com/news/news/002.html',
-    logo: 'https://logo.clearbit.com/mech-mind.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'mechmind robotics',
   },
   {
@@ -419,7 +419,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
     link: 'https://en.wikipedia.org/wiki/Haptik',
-    logo: 'https://logo.clearbit.com/haptik.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'haptik logo',
   },
   {
@@ -432,7 +432,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
     link: 'https://www.darktrace.com/en/cyber-ai-platform/',
-    logo: 'https://logo.clearbit.com/darktrace.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'darktrace logo',
   },
   {
@@ -445,7 +445,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-01-15T10:00:00Z',
     link: 'https://www.synthesia.io/',
-    logo: 'https://logo.clearbit.com/synthesia.io',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'synthesia logo',
   },
   {
@@ -471,7 +471,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.dataiku.com/',
-    logo: 'https://logo.clearbit.com/dataiku.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'dataiku logo',
   },
   {
@@ -497,7 +497,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
     link: 'https://owkin.com/',
-    logo: 'https://logo.clearbit.com/owkin.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'owkin logo',
   },
   {
@@ -523,7 +523,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.algolia.com/',
-    logo: 'https://logo.clearbit.com/algolia.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'algolia logo',
   },
   {
@@ -549,7 +549,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://en.wikipedia.org/wiki/Doosan_Robotics',
-    logo: 'https://logo.clearbit.com/doosanrobotics.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'doosan robotics',
   },
   {
@@ -562,7 +562,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
     link: 'https://www.lunit.io/products/lunit-insight-mmg',
-    logo: 'https://logo.clearbit.com/lunit.io',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'lunit logo',
   },
   {
@@ -575,7 +575,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '开源',
     date: '2024-01-01T10:00:00Z',
     link: 'https://upstage.ai/solar',
-    logo: 'https://logo.clearbit.com/upstage.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'upstage logo',
   },
   {
@@ -588,7 +588,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2018-01-01T10:00:00Z',
     link: 'https://www.mindbridge.ai/',
-    logo: 'https://logo.clearbit.com/mindbridge.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'mindbridgeai logo',
   },
   {
@@ -601,7 +601,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-01-01T10:00:00Z',
     link: 'https://www.coveo.com/',
-    logo: 'https://logo.clearbit.com/coveo.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'coveo logo',
   },
   {
@@ -643,7 +643,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Baichuan-530B',
     date: '2023-06-15T10:00:00Z',
     link: 'https://www.baichuan-ai.com/',
-    logo: 'https://logo.clearbit.com/baichuan-ai.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'baichuan logo',
   },
   {
@@ -656,7 +656,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '开源',
     date: '2024-04-01T10:00:00Z',
     link: 'https://www.deepseek.com/',
-    logo: 'https://logo.clearbit.com/deepseek.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'deepseek logo',
   },
   {
@@ -697,7 +697,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-03-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: 'https://logo.clearbit.com/x.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -710,7 +710,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.coreweave.com/',
-    logo: 'https://logo.clearbit.com/coreweave.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'coreweave logo',
   },
   {
@@ -723,7 +723,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-01-01T10:00:00Z',
     link: 'https://www.anduril.com/lattice/',
-    logo: 'https://logo.clearbit.com/anduril.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'anduril logo',
   },
   {
@@ -737,7 +737,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '02',
     date: '2025-01-01T10:00:00Z',
     link: 'https://www.figure.ai/',
-    logo: 'https://logo.clearbit.com/figure.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'figureai logo',
   },
   {
@@ -750,7 +750,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2021-01-01T10:00:00Z',
     link: 'https://crusoe.ai/',
-    logo: 'https://logo.clearbit.com/crusoe.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'crusoe logo',
   },
   {
@@ -763,7 +763,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-01-01T10:00:00Z',
     link: 'https://www.harvey.ai/',
-    logo: 'https://logo.clearbit.com/harvey.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'harvey logo',
   },
   {
@@ -776,7 +776,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2020-01-01T10:00:00Z',
     link: 'https://www.abridge.com/',
-    logo: 'https://logo.clearbit.com/abridge.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'abridge logo',
   },
   {
@@ -789,7 +789,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     date: '2022-01-01T10:00:00Z',
     link: 'https://runwayml.com/',
-    logo: 'https://logo.clearbit.com/runwayml.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'runway logo',
   },
   {
@@ -815,7 +815,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
     link: 'https://www.skild.ai/',
-    logo: 'https://logo.clearbit.com/skild.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'skildai logo',
   },
   {
@@ -828,7 +828,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-01-01T10:00:00Z',
     link: 'https://writer.com/',
-    logo: 'https://logo.clearbit.com/writer.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'writer logo',
   },
   {
@@ -841,7 +841,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '研究',
     date: '2025-02-01T10:00:00Z',
     link: 'https://openai.com/',
-    logo: 'https://logo.clearbit.com/openai.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'openai logo',
   },
   {
@@ -855,7 +855,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'HX-2',
     date: '2024-12-01T10:00:00Z',
     link: 'https://helsing.ai/',
-    logo: 'https://logo.clearbit.com/helsing.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'helsing logo',
   },
   {
@@ -868,7 +868,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
     link: 'https://www.kuka.com/',
-    logo: 'https://logo.clearbit.com/kuka.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'kuka logo',
   },
   {
@@ -908,7 +908,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.bosch.com/',
-    logo: 'https://logo.clearbit.com/bosch.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'bosch logo',
   },
   {
@@ -922,7 +922,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'v5.0',
     date: '2025-01-01T10:00:00Z',
     link: 'https://www.photoroom.com/',
-    logo: 'https://logo.clearbit.com/photoroom.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'photoroom logo',
   },
   {
@@ -991,7 +991,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'ATOM',
     date: '2023-01-01T10:00:00Z',
     link: 'https://rebellions.ai/en/',
-    logo: 'https://logo.clearbit.com/rebellions.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'rebellion logo',
   },
   {
@@ -1004,7 +1004,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.moloco.com/',
-    logo: 'https://logo.clearbit.com/moloco.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'moloco logo',
   },
   {
@@ -1030,7 +1030,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://supertone.ai/',
-    logo: 'https://logo.clearbit.com/supertone.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'supertone logo',
   },
   {
@@ -1043,7 +1043,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.selvasai.com/en/service/aivoice-recognition',
-    logo: 'https://logo.clearbit.com/selvasai.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'selvasai logo',
   },
   {
@@ -1057,7 +1057,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Agent+',
     date: '2025-01-01T10:00:00Z',
     link: 'https://www.ada.cx/',
-    logo: 'https://logo.clearbit.com/ada.cx',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'ada logo',
   },
   {
@@ -1070,7 +1070,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-01-01T10:00:00Z',
     link: 'https://www.deepgenomics.com/',
-    logo: 'https://logo.clearbit.com/deepgenomics.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'deepgenomics logo',
   },
   {
@@ -1084,7 +1084,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Phoenix',
     date: '2025-01-01T10:00:00Z',
     link: 'https://www.sanctuary.ai/',
-    logo: 'https://logo.clearbit.com/sanctuary.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'sanctuaryai logo',
   },
   {
@@ -1098,7 +1098,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Grayskull',
     date: '2025-01-01T10:00:00Z',
     link: 'https://tenstorrent.com/',
-    logo: 'https://logo.clearbit.com/tenstorrent.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'tenstorrent logo',
   },
   {
@@ -1111,7 +1111,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-12-01T10:00:00Z',
     link: 'https://www.corover.ai/bharatgpt',
-    logo: 'https://logo.clearbit.com/corover.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'corover.ai logo',
   },
   {
@@ -1124,7 +1124,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2020-01-01T10:00:00Z',
     link: 'https://sigtuple.com/',
-    logo: 'https://logo.clearbit.com/sigtuple.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'sigtuple logo',
   },
   {
@@ -1138,7 +1138,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'v4.0',
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.flutura.com/',
-    logo: 'https://logo.clearbit.com/flutura.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'flutura logo',
   },
   {
@@ -1151,7 +1151,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '研究',
     date: '2024-01-01T10:00:00Z',
     link: 'https://wayve.ai/',
-    logo: 'https://logo.clearbit.com/wayve.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'wayve logo',
   },
   {
@@ -1164,7 +1164,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://tractable.ai/',
-    logo: 'https://logo.clearbit.com/tractable.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'tractable logo',
   },
   {
@@ -1190,7 +1190,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '研究',
     date: '2024-01-01T10:00:00Z',
     link: 'https://sakana.ai/',
-    logo: 'https://logo.clearbit.com/sakana.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'sakanaai logo',
   },
   {
@@ -1203,7 +1203,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-02-01T10:00:00Z',
     link: 'https://www.mujin-corp.com/',
-    logo: 'https://logo.clearbit.com/mujin-corp.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'mujin logo',
   },
   {
@@ -1216,7 +1216,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://abejainc.com/',
-    logo: 'https://logo.clearbit.com/abejainc.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'abeja logo',
   },
   {
@@ -1268,7 +1268,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-04-23T10:00:00Z',
     link: 'https://cinnamon.ai/',
-    logo: 'https://logo.clearbit.com/cinnamon.ai',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'cinnamonai logo',
   },
   {
@@ -1281,7 +1281,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-10-01T10:00:00Z',
     link: 'https://autify.com/',
-    logo: 'https://logo.clearbit.com/autify.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'autify logo',
   },
   {
@@ -1294,7 +1294,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2021-10-01T10:00:00Z',
     link: 'https://leapmind.io/',
-    logo: 'https://logo.clearbit.com/leapmind.io',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'leapmind logo',
   },
   {
@@ -1307,7 +1307,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-05-01T10:00:00Z',
     link: 'https://www.nec.com/',
-    logo: 'https://logo.clearbit.com/nec.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'nec logo',
   },
   {
@@ -1320,7 +1320,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-05-01T10:00:00Z',
     link: 'https://www.mitsubishielectric.com/',
-    logo: 'https://logo.clearbit.com/mitsubishielectric.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'mitsubishi logo',
   },
   {
@@ -1333,7 +1333,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.hitachi.com/',
-    logo: 'https://logo.clearbit.com/hitachi.com',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'hitachi logo',
   },
   {
@@ -1346,7 +1346,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     date: '2025-06-01T10:00:00Z',
     link: 'https://elevenlabs.io/',
-    logo: 'https://logo.clearbit.com/elevenlabs.io',
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'elevenlabs logo',
   }
 ];
