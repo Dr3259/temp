@@ -17,7 +17,6 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
-const xaiLogo = `data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MHB4IiBoZWlnaHQ9IjQwcHgiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSI+PHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iMiIgZmlsbD0iYmxhY2siLz48cGF0aCBkPSJNCC44ODMgOC4zNThIMTEuMjNMMTMuOTggMTEuNkwxNi43MzMgOC4zNThIMTguOTdMMTUuMDEgMTMuNDY1TDE4Ljk3IDE4LjY3NUgxNi41OUwxMy45OCAxNS4xMTdMMTEuMjE3IDE4LjY3NUg4Ljg4M0wxMi44NDMgMTMuNTgyTDguODgzIDguMzU4WiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -861,7 +860,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '1.5',
     date: '2024-03-28T10:00:00Z',
     link: 'https://x.ai/blog/grok-1.5',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -876,7 +875,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '1.5V',
     date: '2024-04-26T10:00:00Z',
     link: 'https://x.ai/blog/grok-1.5v',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -891,7 +890,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '2',
     date: '2024-08-08T10:00:00Z',
     link: 'https://x.ai/blog/grok-2',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -905,7 +904,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '研究',
     date: '2023-11-08T10:00:00Z',
     link: 'https://x.ai/blog/prompt-ide',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -919,7 +918,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-11-04T10:00:00Z',
     link: 'https://grok.x.ai/',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -934,7 +933,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Grok-1',
     date: '2024-03-17T10:00:00Z',
     link: 'https://x.ai/blog/grok-os',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -949,7 +948,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3',
     date: '2025-02-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -964,7 +963,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3 Mini',
     date: '2025-04-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -979,7 +978,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Aurora',
     date: '2024-08-08T10:00:00Z',
     link: 'https://x.ai/blog/grok-2',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -993,7 +992,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-04-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
@@ -1007,7 +1006,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-10-01T10:00:00Z',
     link: 'https://x.ai/api',
-    logo: xaiLogo,
+    logo: 'https://placehold.co/40x40.png',
     logo_hint: 'xai logo',
   },
   {
