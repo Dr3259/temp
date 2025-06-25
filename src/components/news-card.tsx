@@ -61,10 +61,6 @@ export function NewsCard({ news }: NewsCardProps) {
         />
         <div className="flex-1">
           <CardTitle className="text-base font-semibold leading-tight">{news.title}</CardTitle>
-          <p className="text-sm text-muted-foreground">
-            {news.company}
-            {news.parentCompany && ` (${news.parentCompany})`}
-          </p>
         </div>
       </CardHeader>
       <CardContent className="flex-grow text-sm">
