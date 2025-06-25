@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -993,5 +993,54 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2023-04-24T10:00:00Z',
     link: 'https://www.cognigy.com/',
     icon: MessagesSquare,
+  },
+  {
+    id: 87,
+    title: 'Kruti 智能助手',
+    description: '印度的首个代理型AI助手，支持13种印度语言，具备任务执行、上下文感知和记忆功能。',
+    company: 'Krutrim AI',
+    country: '印度',
+    category: 'LLM',
+    pricing: '免费增值',
+    date: '2025-06-12T10:00:00Z',
+    link: 'https://en.wikipedia.org/wiki/Kruti',
+    icon: Bot,
+  },
+  {
+    id: 88,
+    title: 'Shuka 音频语言模型',
+    description: '印度首个开源音频语言模型，支持印度语言的语音输入和文本输出。',
+    company: 'Sarvam AI',
+    country: '印度',
+    category: 'Audio',
+    pricing: '开源',
+    version: '1.0',
+    date: '2024-08-01T10:00:00Z',
+    link: 'https://sarvam.ai/',
+    icon: Speaker,
+  },
+  {
+    id: 89,
+    title: 'Enterprise CX Platform',
+    description: '自助式企业客户体验平台，支持构建智能虚拟助手。',
+    company: 'Haptik',
+    country: '印度',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2021-10-01T10:00:00Z',
+    link: 'https://en.wikipedia.org/wiki/Haptik',
+    icon: MessagesSquare,
+  },
+  {
+    id: 90,
+    title: 'Dynamic Automation Platform',
+    description: '动态自动化平台，支持企业级自动化工作流。',
+    company: 'Yellow.ai',
+    country: '印度',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2023-01-01T10:00:00Z',
+    link: 'https://en.wikipedia.org/wiki/Yellow.ai',
+    icon: Bot,
   }
 ];
