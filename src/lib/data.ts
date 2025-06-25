@@ -3,7 +3,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description:string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs' | 'Anysphere' | 'Hume AI' | 'Soundful' | 'Groq' | 'Cerebras Systems' | 'SambaNova Systems' | 'H2O.ai' | 'Instabase' | 'Tempus' | 'Frame AI' | 'Overjet' | 'Forethought' | 'Nextera Robotics' | 'Freenome' | 'Midjourney' | 'Uizard' | 'Vectra AI' | 'MOSTLY AI' | 'DeepNight' | 'Atla' | 'Insitro' | 'Huawei' | 'Megvii' | 'Yitu Technology' | 'Parloa' | 'N8n' | 'Arago' | 'Acrolinx' | 'omni:us' | 'Volocopter' | 'CoachHub' | 'Quantum-Systems' | 'cartagon.ai' | 'tado°' | 'KONUX' | 'Langdock' | 'Nect' | 'Ada Health' | 'PIYA AI' | 'Capsula' | 'Stardawn AI' | 'Cognitive Pilot' | 'Abbyy' | 'Prisma Labs' | 'AIPort' | 'Data Monsters' | 'Neurodata Lab' | 'Botkin.AI' | 'Intento' | 'Neurotrend' | 'Smart Engines' | 'RoboCV' | 'Geosplit' | 'Eywa Kitchen' | 'KVINT' | 'OhMyBet!' | 'Vocord' | 'H Company' | 'Poolside' | 'Adaptive ML' | 'Kakao' | 'Samsung Electronics' | 'LG Electronics' | 'KT Corporation' | 'Hancom' | 'Saltlux';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs' | 'Anysphere' | 'Hume AI' | 'Soundful' | 'Groq' | 'Cerebras Systems' | 'SambaNova Systems' | 'H2O.ai' | 'Instabase' | 'Tempus' | 'Frame AI' | 'Overjet' | 'Forethought' | 'Nextera Robotics' | 'Freenome' | 'Midjourney' | 'Uizard' | 'Vectra AI' | 'MOSTLY AI' | 'DeepNight' | 'Atla' | 'Insitro' | 'Huawei' | 'Megvii' | 'Yitu Technology' | 'Parloa' | 'N8n' | 'Arago' | 'Acrolinx' | 'omni:us' | 'Volocopter' | 'CoachHub' | 'Quantum-Systems' | 'cartagon.ai' | 'tado°' | 'KONUX' | 'Langdock' | 'Nect' | 'Ada Health' | 'PIYA AI' | 'Capsula' | 'Stardawn AI' | 'Cognitive Pilot' | 'Abbyy' | 'Prisma Labs' | 'AIPort' | 'Data Monsters' | 'Neurodata Lab' | 'Botkin.AI' | 'Intento' | 'Neurotrend' | 'Smart Engines' | 'RoboCV' | 'Geosplit' | 'Eywa Kitchen' | 'KVINT' | 'OhMyBet!' | 'Vocord' | 'H Company' | 'Poolside' | 'Adaptive ML' | 'Kakao' | 'Samsung Electronics' | 'LG Electronics' | 'KT Corporation' | 'Hancom' | 'Saltlux' | 'Waabi' | 'Attabotics' | 'Solink' | 'BrainBox AI';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -17,7 +17,7 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
-const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAJTSURBVHic7dv/S1RRFMfxN5EErSgihKBYiJgWhSKIWtSCIBoNBERFo0aLBi1Ci4b+Aa2FVoJgoVFilCB422y0UAxSQUqg1pC7s+6k3Xm/e9+58zl/cOBwz/3dmed+5px7d44DAwODgUGci0+Albi8AWxgBvAasBJ4D/hG2/cLcAZ4CphM+XkTeBp4HXgY+B2YTPn5b2AP8BTYDhwEboD/TeA5cBL4Cngf+K8CnwP3gXuBH4GfgX+B/wL/Av+Nfs8F/g38N7jf/Ab4b/Df4D+g34fB/4P/C/4F+r0U/Bv8D/gH6Pd74P/Af4H/gH5/A/4X/A/4P+j3u+B/wX+D/4B+/wj+Bf4X/Af0+z3wP+A/wP8C/f4b/A/4P+D/oN9fgr8D/wn+Bfr9Gfgf8D/gn6Df/wP/A/4H/Bv0+xfgH+A/wH9Av/+B/wL/A/4N+v0H+A/w3+A/oN8/ge+Bvwd/Af3+KfgE/G/wr9DvT8CtwHbgRuAVcA/wP/ANcCbwW3wzXgKmA1cDPwE3As+A+XwH2AgsAQ4AtwDvgEHAN+AWsAR4L/D/5v4A3A7cABwADgNvAYeBv4Ffge3AH+AFcBS4APgB2AusAw4C34GzwEpgG/An8BtQ4CfwO7AVeACs/gT4DtgL/JkG7gM3gIvAx+BW4A7gX+BT4DHgK+BqYApwNnAPeAj8BLwEnAduBu4F7gIvAg8DjwEPgf+S9AMDA4OB4T/4BRK5M65aC1GDAAAAAElFTkSuQmCC`;
+const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAJTSURBVHic7dv/S1RRFMfxN5EErSgihKBYiJgWhSKIWtSCIBoNBERFo0aLBi1Ci4b+Aa2FVoJgoVFilCB422y0UAxSQUqg1pC7s+6k3Xm/e9+58zl/cOBwz/3dmed+5px7d44DAwODgUGci0+Albi8AWxgBvAasBJ4D/hG2/cLcAZ4CphM+XkTeBp4HXgY+B2YTPn5b2AP8BTYDhwEboD/TeA5cBL4Cngf+K8CnwP3gXuBH4GfgX+B/wL/Av+Nfs8F/g38N7jf/Ab4b/Df4D+g34fB/4P/C/4F+r0U/Bv8D/gH6Pd74P/Af4H/gH5/A/4X/A/4P+j3u+B/wX+D/4B+/wj+Bf4X/Af0+z3wP+A/wP8C/f4b/A/4P+D/oN9fgr8D/wn+Bfr9Gfgf8D/gn6Df/wP/A/4H/Bv0+xfgH+A/wH9Av/+B/wL/A/4D+v0H+A/w3+A/oN8/ge+Bvwd/Af3+KfgE/G/wr9DvT8CtwHbgRuAVcA/wP/ANcCbwW3wzXgKmA1cDPwE3As+A+XwH2AgsAQ4AtwDvgEHAN+AWsAR4L/D/5v4A3A7cABwADgNvAYeBv4Ffge3AH+AFcBS4APgB2AusAw4C34GzwEpgG/An8BtQ4CfwO7AVeACs/gT4DtgL/JkG7gM3gIvAx+BW4A7gX+BT4DHgK+BqYApwNnAPeAj8BLwEnAduBu4F7gIvAg8DjwEPgf+S9AMDA4OB4T/4BRK5M65aC1GDAAAAAElFTkSuQmCC`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -3375,5 +3375,61 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://www.saltlux.com/',
     logo: 'https://logo.clearbit.com/saltlux.com',
     logo_hint: 'saltlux logo',
+},
+{
+    id: 363,
+    title: '无人驾驶卡车AI技术',
+    description: 'Waabi专注于利用先进AI技术开发无人驾驶卡车，旨在通过更安全、高效的货运方式革新物流和运输行业。',
+    company: 'Waabi',
+    country: '加拿大',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2021-01-01T10:00:00Z',
+    link: 'https://waabi.ai/',
+    logo: 'https://logo.clearbit.com/waabi.ai',
+    logo_hint: 'waabi logo',
+},
+{
+    id: 364,
+    title: '机器人仓储服务',
+    description: 'Attabotics提供机器人仓储服务，利用AI优化仓库运营和履行流程，改变了仓储和物流行业。',
+    company: 'Attabotics',
+    country: '加拿大',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2019-01-01T10:00:00Z',
+    link: 'https://www.attabotics.com/',
+    logo: 'https://logo.clearbit.com/attabotics.com',
+    logo_hint: 'attabotics logo',
+},
+{
+    id: 365,
+    title: 'AI驱动的视频安全与商业分析平台',
+    description: 'Solink提供AI驱动的威胁识别系统，用于视频安全和商业分析，广泛应用于零售和酒店行业。',
+    company: 'Solink',
+    country: '加拿大',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2020-01-01T10:00:00Z',
+    link: 'https://solink.com/',
+    logo: 'https://logo.clearbit.com/solink.com',
+    logo_hint: 'solink logo',
+},
+{
+    id: 366,
+    title: '自主建筑节能技术',
+    description: 'BrainBox AI提供自主建筑技术，利用AI优化商业建筑的能耗并减少碳足迹，促进行业可持续发展。',
+    company: 'BrainBox AI',
+    country: '加拿大',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2019-01-01T10:00:00Z',
+    link: 'https://www.brainboxai.com/',
+    logo: 'https://logo.clearbit.com/brainboxai.com',
+    logo_hint: 'brainboxai logo',
 }
 ];
