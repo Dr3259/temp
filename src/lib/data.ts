@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -63,21 +63,21 @@ export const newsUpdates: NewsUpdate[] = [
     country: '加拿大',
     category: 'Image Generation',
     pricing: '商业',
-    date: '2025-02-27T10:00:00Z',
-    link: 'https://docs.cohere.com/v2/changelog',
+    date: '2023-07-01T10:00:00Z',
+    link: 'https://cohere.com/research/aya',
     icon: ImageIcon,
   },
   {
     id: 10,
-    title: 'Command A',
-    description: 'Cohere 的高性能模型，拥有 111B 参数和 256K 上下文窗口，专为企业级应用设计，在多语言和 RAG 能力上表现卓越。',
+    title: 'Command R+',
+    description: 'Cohere的旗舰企业级模型，为实际工作流程优化，在多语言支持、RAG和工具使用方面表现卓越。',
     company: 'Cohere',
     country: '加拿大',
     category: 'LLM',
     pricing: '商业',
-    version: '111B',
-    date: '2025-03-04T10:00:00Z',
-    link: 'https://docs.cohere.com/v2/changelog',
+    version: 'Command R+',
+    date: '2024-04-04T10:00:00Z',
+    link: 'https://cohere.com/blog/command-r-plus-for-business',
     icon: MessageCircle,
   },
   {
@@ -1197,6 +1197,30 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     date: '2017-10-01T10:00:00Z',
     link: 'https://en.wikipedia.org/wiki/QANDA',
+    icon: Search,
+  },
+  {
+    id: 104,
+    title: 'MindBridge Ai Auditor',
+    description: '一个AI财务审计平台，通过分析交易数据来识别异常和风险，提升审计效率和准确性。',
+    company: 'MindBridge AI',
+    country: '加拿大',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://www.mindbridge.ai/',
+    icon: Shield,
+  },
+  {
+    id: 105,
+    title: 'Coveo Relevance AI Platform',
+    description: '一个企业级AI搜索和推荐平台，通过个性化体验和生成式AI能力，提升客户服务和电商转化。',
+    company: 'Coveo',
+    country: '加拿大',
+    category: 'Search',
+    pricing: '商业',
+    date: '2023-01-01T10:00:00Z',
+    link: 'https://www.coveo.com/',
     icon: Search,
   }
 ];
