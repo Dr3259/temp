@@ -17,6 +17,7 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
+const xaiLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHJ4PSI0IiBmaWxsPSJibGFjayIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDgsIDgpIHNjYWxlKDAuMjQpIj48cGF0aCBkPSJNNDkuOTk5IDEuNDg4YTkuNzA3IDkuNzA3IDAgMCAwLTUuMTkgMS42NTdMNC45OTIgMjIuMDlhOS43MDcgOS43MDcgMCAwIDAtNS4xOSA4LjU0djM3Ljg2OGE5LjcwNyA5LjcwNyAwIDAgMCA1LjU0IDguNzk3bDI5LjgxIDE4LjM5OGE5LjcxNSA5LjcxNSAwIDAgMCA5LjI1MyAwbDI5LjgwOC0xOC4zOThhOS43MDcgOS43MDcgMCAwIDAgNS41NC04Ljc5N1YzMC42M2E5LjcwNyA5LjcwNyAwIDAgMC01LjE5LTguNTRMNTUuMTg5IDMuMTQ1YTkuNzA3IDkuNzA3IDAgMCAwLTUuMTktMS42NTd6TTQ3LjAzIDI5LjloNS45MjdsMTEuODQ4IDE3LjQ3My0xMS44NzMgMTcuMjM0aC01LjkyN2w4Ljc0OC0xMi42NjQtOC43NDgtMTIuNjY0di0wLjAwMXptLTEzLjA0IDBoNS45MjdsMTEuODQ1IDE3LjQ3My0xMS44NzMgMTcuMjM0aC01LjkyN2w4Ljc0OC0xMi42NjQtOC43NDgtMTIuNjY0di0wLjAwMXptMjYuMDggMGg1LjkyN2wxMS44NDUgMTcuNDczLTExLjg3MyAxNy4yMzRoLTUuOTI3bDguNzQ4LTEyLj ৬৬NC04Ljc0OC0xMi42NjR2LTAuMDAxeiIgZmlsbD0id2hpdGUiLz48L2c+PC9zdmc+`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -860,7 +861,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '1.5',
     date: '2024-03-28T10:00:00Z',
     link: 'https://x.ai/blog/grok-1.5',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -875,7 +876,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '1.5V',
     date: '2024-04-26T10:00:00Z',
     link: 'https://x.ai/blog/grok-1.5v',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -890,7 +891,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '2',
     date: '2024-08-08T10:00:00Z',
     link: 'https://x.ai/blog/grok-2',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -904,7 +905,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '研究',
     date: '2023-11-08T10:00:00Z',
     link: 'https://x.ai/blog/prompt-ide',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -918,7 +919,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-11-04T10:00:00Z',
     link: 'https://grok.x.ai/',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -933,7 +934,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Grok-1',
     date: '2024-03-17T10:00:00Z',
     link: 'https://x.ai/blog/grok-os',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -948,7 +949,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3',
     date: '2025-02-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -963,7 +964,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3 Mini',
     date: '2025-04-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -978,7 +979,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Aurora',
     date: '2024-08-08T10:00:00Z',
     link: 'https://x.ai/blog/grok-2',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -992,7 +993,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-04-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -1006,7 +1007,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-10-01T10:00:00Z',
     link: 'https://x.ai/api',
-    logo: 'https://logo.clearbit.com/grok.x.ai',
+    logo: xaiLogo,
     logo_hint: 'xai logo',
   },
   {
@@ -2066,5 +2067,6 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'baidu yiyan'
   }
 ];
+
 
 
