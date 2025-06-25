@@ -2,7 +2,7 @@
 "use client";
 
 import { useState, useMemo } from 'react';
-import { Search, Rss } from 'lucide-react';
+import { Search, Globe } from 'lucide-react';
 import { Input } from '@/components/ui/input';
 import { NewsCard } from '@/components/news-card';
 import { newsUpdates, type NewsUpdate } from '@/lib/data';
@@ -88,11 +88,11 @@ export default function Home() {
       <header className="py-12 text-center bg-card border-b">
         <div className="container mx-auto px-4">
           <div className="flex justify-center items-center gap-4 mb-2">
-            <Rss className="w-10 h-10 text-primary" />
-            <h1 className="text-4xl md:text-5xl font-bold text-foreground tracking-tight">AI产业观察</h1>
+            <Globe className="w-10 h-10 text-primary" />
+            <h1 className="text-4xl md:text-5xl font-bold text-foreground tracking-tight">AI图谱</h1>
           </div>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            追踪全球顶尖AI产品与技术动态。
+            探索全球AI模型、产品与公司图谱。
           </p>
         </div>
       </header>
@@ -195,7 +195,7 @@ export default function Home() {
       </main>
       
       <footer className="text-center py-6 text-sm text-muted-foreground border-t bg-card">
-          <p>&copy; {new Date().getFullYear()} AI产业观察. 版权所有.</p>
+          <p>&copy; {new Date().getFullYear()} AI图谱. 版权所有.</p>
       </footer>
     </div>
   );

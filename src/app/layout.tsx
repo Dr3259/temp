@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'AI产业观察',
-  description: '追踪全球顶尖AI产品与技术动态。',
+  title: 'AI图谱',
+  description: '探索全球AI模型、产品与公司图谱。',
 };
 
 export default function RootLayout({
