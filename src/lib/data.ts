@@ -5,7 +5,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'DeepBio' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'Tata Consultancy Services' | 'Mad Street Den' | 'SigTuple' | 'Fractal Analytics' | 'Flutura' | 'AIndra Systems' | 'CureMetrix' | 'Gnani.ai' | 'Ziroh Labs' | 'Rezo.ai' | 'Tagbin' | 'Arya.ai' | 'Niramai' | 'Locus.sh' | 'Wysa';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'World Labs' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'DeepBio' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'Tata Consultancy Services' | 'Mad Street Den' | 'SigTuple' | 'Fractal Analytics' | 'Flutura' | 'AIndra Systems' | 'CureMetrix' | 'Gnani.ai' | 'Ziroh Labs' | 'Rezo.ai' | 'Tagbin' | 'Arya.ai' | 'Niramai' | 'Locus.sh' | 'Wysa' | 'Wayve' | 'Tractable';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -121,8 +121,8 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 16,
-    title: 'Stable Diffusion 3',
-    description: 'Stability AI发布了Stable Diffusion 3，这是一种先进的文本到图像模型，具有更高的图像质量和提示跟随能力。',
+    title: 'Stable Diffusion 3 图像生成模型',
+    description: 'Stability AI的旗舰图像生成模型，最新版本支持4K分辨率，在开源社区的调用量已超过10亿次。',
     company: 'Stability AI',
     country: '英国',
     category: 'Image Generation',
@@ -796,8 +796,8 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 91,
-    title: 'Darktrace ActiveAI Security Platform',
-    description: '一个基于自学习AI（Enterprise Immune System）的网络安全平台，能够实时检测和自主响应整个数字环境中的网络威胁。',
+    title: 'Prevent 安全防护系统',
+    description: '通过AI预判未知网络攻击并进行自主响应，最新版本将响应速度提升了50%。',
     company: 'Darktrace',
     country: '英国',
     category: 'Platform',
@@ -808,8 +808,8 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 92,
-    title: 'Synthesia Video Platform',
-    description: '一个领先的AI视频生成平台，允许用户通过文本输入快速创建带有逼真AI虚拟形象的专业视频，支持多种语言。',
+    title: 'EXPRESS-1 视频生成模型',
+    description: '一个领先的AI视频生成平台，最新模型能生成120种语言的3D虚拟人像，表情动作拟真度达98%。',
     company: 'Synthesia',
     country: '英国',
     category: 'Platform',
@@ -820,13 +820,13 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 93,
-    title: 'BenevolentAI Platform',
-    description: '一个用于加速药物发现和开发的端到端AI平台，整合了从早期研究到临床开发的多个环节，旨在发现新的治疗方法。',
+    title: 'AI 药物靶点发现平台',
+    description: '一个用于加速药物发现和开发的端到端AI平台，通过与阿斯利康等药企合作，将罕见病药物的研发周期缩短了50%。',
     company: 'BenevolentAI',
     country: '英国',
     category: 'Platform',
     pricing: '商业',
-    date: '2021-01-01T10:00:00Z',
+    date: '2023-01-01T10:00:00Z',
     link: 'https://www.benevolent.com/benevolent-platform',
     icon: BrainCircuit,
   },
@@ -1177,19 +1177,6 @@ export const newsUpdates: NewsUpdate[] = [
     icon: Video,
   },
   {
-    id: 122,
-    title: '语音克隆与生成模型',
-    description: '一个先进的文本到语音和语音克隆平台，能够生成富有情感和表现力的多语言音频内容。',
-    company: 'ElevenLabs',
-    country: '美国',
-    category: 'Audio',
-    pricing: '免费增值',
-    version: 'v3 Alpha',
-    date: '2025-06-01T10:00:00Z',
-    link: 'https://elevenlabs.io/',
-    icon: Speaker,
-  },
-  {
     id: 123,
     title: '3D空间智能模型 (LWM)',
     description: '由李飞飞创立，专注于3D空间智能，其LWM模型能够将2D图像和视频转化为可交互的3D世界模型。',
@@ -1215,7 +1202,7 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 125,
-    title: 'Palmyra 企业AI写作平台',
+    title: '企业AI写作工具Palmyra',
     description: '一个专为企业打造的全栈式生成AI平台，帮助团队创建符合品牌规范和事实准确性的高质量内容。',
     company: 'Writer',
     country: '美国',
@@ -1514,5 +1501,42 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2024-01-01T10:00:00Z',
     link: 'https://www.flutura.com/',
     icon: Cpu,
+  },
+  {
+    id: 149,
+    title: '多语言语音克隆工具',
+    description: '一个先进的文本到语音和语音克隆平台，只需30秒即可克隆人声，并支持对情绪和语调进行精细模拟。',
+    company: 'ElevenLabs',
+    country: '英国',
+    category: 'Audio',
+    pricing: '免费增值',
+    version: 'v3',
+    date: '2024-01-01T10:00:00Z',
+    link: 'https://elevenlabs.io/',
+    icon: Speaker,
+  },
+  {
+    id: 150,
+    title: 'LINGO-1 自动驾驶模型',
+    description: '一款创新的自动驾驶模型，能够结合自然语言指令来理解复杂的驾驶场景，显著降低事故率。',
+    company: 'Wayve',
+    country: '英国',
+    category: 'Platform',
+    pricing: '研究',
+    date: '2024-01-01T10:00:00Z',
+    link: 'https://wayve.ai/',
+    icon: Bot,
+  },
+  {
+    id: 151,
+    title: 'AI 保险定损工具',
+    description: '一个专为保险行业设计的AI工具，能够通过分析车辆照片快速评估损伤，将定损速度提升80%。',
+    company: 'Tractable',
+    country: '英国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-01-01T10:00:00Z',
+    link: 'https://tractable.ai/',
+    icon: Shield,
   }
 ];
