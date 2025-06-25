@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -740,6 +740,18 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3',
     date: '2025-02-17T10:00:00Z',
     link: 'https://en.wikipedia.org/wiki/Grok_(chatbot)',
+    icon: Bot,
+  },
+  {
+    id: 66,
+    title: 'Cognitive Agro Pilot',
+    description: '一款专为农业机械设计的AI自动驾驶系统，可实现全天候自主作业，提高收获效率和安全性。',
+    company: 'Cognitive Technologies',
+    country: '俄罗斯',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2020-06-20T10:00:00Z',
+    link: 'https://russoft.org/en/news/english-russia-s-first-ai-powered-harvesting-successes-open-the-way-to-a-wave-of-agritech-innovation/',
     icon: Bot,
   }
 ];
