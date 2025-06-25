@@ -102,6 +102,20 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'mistralai logo',
   },
   {
+    id: 209,
+    title: 'Mistral Large 模型',
+    description: 'Mistral AI的旗舰大语言模型，具备顶级的推理能力，支持英语、法语、西班牙语、德语和意大利语，并通过La Plateforme平台提供服务。',
+    company: 'Mistral AI',
+    country: '法国',
+    category: 'LLM',
+    pricing: '商业',
+    version: 'Mistral Large',
+    date: '2024-02-26T10:00:00Z',
+    link: 'https://mistral.ai/news/mistral-large/',
+    logo: 'https://logo.clearbit.com/mistral.ai',
+    logo_hint: 'mistralai logo',
+  },
+  {
     id: 10,
     title: 'Embed v3 语义引擎',
     description: 'Cohere的最新语义引擎，支持千亿级数据实时检索，显著提升了金融文档等领域的解析效率。',
@@ -1530,6 +1544,7 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'elevenlabs logo',
   }
 ];
+
 
 
 
