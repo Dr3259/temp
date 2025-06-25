@@ -1,10 +1,10 @@
-import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare, Moon, Network, Shield, Video } from 'lucide-react';
+import { type LucideIcon, Bot, BrainCircuit, PenTool, Database, Speaker, Brain, Image as ImageIcon, Code, Wind, MessageCircle, Star, Puzzle, Palette, Cpu, MessagesSquare, Moon, Network, Shield, Video, Search } from 'lucide-react';
 
 export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -1078,5 +1078,65 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2023-01-01T10:00:00Z',
     link: 'https://en.wikipedia.org/wiki/Yellow.ai',
     icon: Bot,
+  },
+  {
+    id: 94,
+    title: 'Dataiku DSS (Data Science Studio)',
+    description: '一个端到端的企业级AI和机器学习平台，支持从数据准备到模型部署的全流程，赋能企业实现日常AI应用。',
+    company: 'Dataiku',
+    country: '法国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2014-01-01T10:00:00Z',
+    link: 'https://www.dataiku.com/',
+    icon: Database,
+  },
+  {
+    id: 95,
+    title: 'Insurance Decisioning Platform',
+    description: '一个专为保险行业打造的AI决策平台，通过自动化理赔和反欺诈检测，提升保险公司的运营效率和决策准确性。',
+    company: 'Shift Technology',
+    country: '法国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2022-01-01T10:00:00Z',
+    link: 'https://www.shift-technology.com/',
+    icon: Shield,
+  },
+  {
+    id: 96,
+    title: 'Socrates Drug Discovery Platform',
+    description: '一个利用AI进行药物发现和精准医疗的研究平台，通过分析海量生物医学数据，加速新疗法的开发。',
+    company: 'OWKIN',
+    country: '法国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2020-01-01T10:00:00Z',
+    link: 'https://owkin.com/',
+    icon: BrainCircuit,
+  },
+  {
+    id: 97,
+    title: 'BioClinical ModernBERT',
+    description: '一个专为生物医学领域设计的语言模型，能够理解和处理复杂的临床文本和研究数据，支持药物研发和临床分析。',
+    company: 'LightOn',
+    country: '法国',
+    category: 'LLM',
+    pricing: '商业',
+    date: '2024-11-01T10:00:00Z',
+    link: 'https://www.lighton.ai/',
+    icon: Brain,
+  },
+  {
+    id: 98,
+    title: 'AI Search & Discovery Platform',
+    description: '一个提供“搜索即服务”的AI平台，通过强大的API为网站和应用提供快速、相关和个性化的搜索体验。',
+    company: 'Algolia',
+    country: '法国',
+    category: 'Search',
+    pricing: '商业',
+    date: '2015-01-01T10:00:00Z',
+    link: 'https://www.algolia.com/',
+    icon: Star,
   }
 ];
