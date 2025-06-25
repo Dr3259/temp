@@ -3,7 +3,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description:string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs' | 'Anysphere' | 'Hume AI' | 'Soundful' | 'Groq' | 'Cerebras Systems' | 'SambaNova Systems' | 'H2O.ai' | 'Instabase' | 'Tempus' | 'Frame AI' | 'Overjet' | 'Forethought' | 'Nextera Robotics' | 'Freenome' | 'Midjourney' | 'Uizard' | 'Vectra AI' | 'MOSTLY AI' | 'DeepNight' | 'Atla' | 'Insitro' | 'Huawei' | 'Megvii' | 'Yitu Technology' | 'Parloa' | 'N8n' | 'Arago' | 'Acrolinx' | 'omni:us' | 'Volocopter' | 'CoachHub' | 'Quantum-Systems' | 'cartagon.ai' | 'tado°' | 'KONUX' | 'Langdock' | 'Nect' | 'Ada Health' | 'PIYA AI' | 'Capsula' | 'Stardawn AI' | 'Cognitive Pilot' | 'Abbyy' | 'Prisma Labs' | 'AIPort' | 'Data Monsters' | 'Neurodata Lab' | 'Botkin.AI' | 'Intento' | 'Neurotrend' | 'Smart Engines' | 'RoboCV' | 'Geosplit' | 'Eywa Kitchen' | 'KVINT' | 'OhMyBet!' | 'Vocord';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Mech-Mind Robotics' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)' | 'MindBridge AI' | 'Coveo' | 'SenseTime' | 'iFlytek' | 'Baichuan Intelligent Technology' | 'DeepSeek' | 'ByteDance' | 'CoreWeave' | 'Anduril' | 'Figure AI' | 'Crusoe' | 'Harvey' | 'Abridge' | 'Runway' | 'ElevenLabs' | 'Stanford University' | 'Skild AI' | 'Writer' | 'Helsing' | 'KUKA' | 'Franka Robotics' | 'SAP' | 'Bosch' | 'Photoroom' | 'Naver' | 'Kakao Brain' | 'LG AI Research' | 'SK Telecom' | 'Rebellion' | 'Moloco' | 'Riiid' | 'Supertone' | 'SELVAS AI' | 'Ada' | 'Deep Genomics' | 'Sanctuary AI' | 'Tenstorrent' | 'CoRover.ai' | 'SigTuple' | 'Flutura' | 'Wayve' | 'Tractable' | 'Rinna' | 'Toyota' | 'SoftBank Robotics' | 'NEC' | 'Mitsubishi Electric' | 'Hitachi' | 'Yandex' | 'VK' | 'NtechLab' | 'VisionLabs' | 'Anysphere' | 'Hume AI' | 'Soundful' | 'Groq' | 'Cerebras Systems' | 'SambaNova Systems' | 'H2O.ai' | 'Instabase' | 'Tempus' | 'Frame AI' | 'Overjet' | 'Forethought' | 'Nextera Robotics' | 'Freenome' | 'Midjourney' | 'Uizard' | 'Vectra AI' | 'MOSTLY AI' | 'DeepNight' | 'Atla' | 'Insitro' | 'Huawei' | 'Megvii' | 'Yitu Technology' | 'Parloa' | 'N8n' | 'Arago' | 'Acrolinx' | 'omni:us' | 'Volocopter' | 'CoachHub' | 'Quantum-Systems' | 'cartagon.ai' | 'tado°' | 'KONUX' | 'Langdock' | 'Nect' | 'Ada Health' | 'PIYA AI' | 'Capsula' | 'Stardawn AI' | 'Cognitive Pilot' | 'Abbyy' | 'Prisma Labs' | 'AIPort' | 'Data Monsters' | 'Neurodata Lab' | 'Botkin.AI' | 'Intento' | 'Neurotrend' | 'Smart Engines' | 'RoboCV' | 'Geosplit' | 'Eywa Kitchen' | 'KVINT' | 'OhMyBet!' | 'Vocord' | 'H Company' | 'Poolside' | 'Adaptive ML';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -17,7 +17,7 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
-const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAA9RJREFUeJzt2b1rFFEUxvFvcYJgE0kQxELwZ2y0sVIQLMQisBAbwVYsLRRBEGxFFoJlYaGFIChYWNnpHyKksbGxLJyKCCKkSlDoPZyDOWfuu/M3d3/QvHfvfeeb+aeO3c2c5iRzJgeYARwE3ADeBfQr+8CFr2BfH6yDyYAK/g7gRPAy0BP/X4DbAOOAzfBfL4D/AIeA3YAVgL/AvcAU4EwTwL/AgcB8yC/LwO7gG+Bv/AnwD/A1cAn+swM4AHwPzAW+B/4D/BH4P/A/4H/Av0+C/wD/Bv4b3DItwP/CvwY+C/wJtA/gX+FPwL/C/wN9Psm8D/gN+Bf4L9Ar9+CX4B/B/4F/hX6/Sj4XfB/4J/Av0CvX4D/Bf4J/Af0+zPwt+A/gX+C/gK9fgX8L/gX8C/Qqzdgv8D/gn8A/QK9eh38L/gv8C/Q6zfgN+D/wN+AvkBevwP+B/wN/AP06q3wX+D/wL+AfkGvXgr/Bf4P/AP0C/T6TfC/4D/Av0CvXof/Bf4P/AP0C/T6Tfgf8D/gn6BfYNb/DbYCX6eCz3bBF2wAegJ/gZl/A5aCL9gNfAY2AteAX4H5fA2cARbBN2wDzgJrgf/2Gvgr8BnYBP/ZJPAycBy4DxjA/zZ5HdgNnAm28SswAxgE/6zDb4CzwGfgE7AV+CJPgO/ADDAI/lkDfwcuAreA7/t56n49B9wHroLfv4KPAX8CX4D/p34K3AR+BfYDZ0B+vwd+B2aC//b12P+yNdgCfAcsBXaC+XwKnAfeAHuBXcDHQCmwBPi3DvwFrAMOA/vBfB4F7gCHgXvAcuD/GfAecCKYzxPAUeAIcAP4Z/j5LHgE+P8W8BhwAbgf+Ad4HvgSmA98D3gOeA9YDnwD/BHYBgwDjwKngYfA94DnwGvgV+Az4CHwf9eBt4CzwEOgD/wYeBA4DzwGngZ+BT4C/hP4HPAecCp4Cvga+D/wTeBzYDDwCvgY+BHYDPwX+CrwGTAZ+D/wI+A/wM+Bz4D/gv8D/wv+C/wX/F/gH8L/CfwP/g38GfwP+A/w/wT+B/wX+C/wv+D/wH8Ffwv+l8//AfhXn7Q62C78AAAAAElFTkSuQmCC`;
+const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAJTSURBVHic7dv/S1RRFMfxN5EErSgihKBYiJgWhSKIWtSCIBoNBERFo0aLBi1Ci4b+Aa2FVoJgoVFilCB422y0UAxSQUqg1pC7s+6k3Xm/e9+58zl/cOBwz/3dmed+5px7d44DAwODgUGci0+Albi8AWxgBvAasBJ4D/hG2/cLcAZ4CphM+XkTeBp4HXgY+B2YTPn5b2AP8BTYDhwEboD/TeA5cBL4Cngf+K8CnwP3gXuBH4GfgX+B/wL/Av+Nfs8F/g38N7jf/Ab4b/Df4D+g34fB/4P/C/4F+r0U/Bv8D/gH6Pd74P/Af4H/gH5/A/4X/A/4P+j3u+B/wX+D/4B+/wj+Bf4X/Af0+z3wP+A/wP8C/f4b/A/4P+D/oN9fgr8D/wn+Bfr9Gfgf8D/gn6Df/wP/A/4H/Bv0+xfgH+A/wH9Av/+B/wL/A/4N+v0H+A/w3+A/oN8/ge+Bvwd/Af3+KfgE/G/wr9DvT8CtwHbgRuAVcA/wP/ANcCbwW3wzXgKmA1cDPwE3As+A+XwH2AgsAQ4AtwDvgEHAN+AWsAR4L/D/5v4A3A7cABwADgNvAYeBv4Ffge3AH+AFcBS4APgB2AusAw4C34GzwEpgG/An8BtQ4CfwO7AVeACs/gT4DtgL/JkG7gM3gIvAx+BW4A7gX+BT4DHgK+BqYApwNnAPeAj8BLwEnAduBu4F7gIvAg8DjwEPgf+S9AMDA4OB4T/4BRK5M65aC1GDAAAAAElFTkSuQmCC`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -1019,7 +1019,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     itemType: 'Service',
     pricing: '商业',
-    date: '2024-08-26T10:00:00Z',
+    date: '2023-01-01T10:00:00Z',
     link: 'https://aleph-alpha.com/aleph-alpha-launches-phariaai-the-enterprise-grade-operating-system-for-generative-ai-combining-future-proof-sovereign-design-with-llm-explainability-and-compliance/',
     logo: 'https://logo.clearbit.com/aleph-alpha.com',
     logo_hint: 'alephalpha logo',
@@ -1033,7 +1033,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Developer Tools',
     itemType: 'Service',
     pricing: '商业',
-    date: '2023-10-25T10:00:00Z',
+    date: '2023-01-01T10:00:00Z',
     link: 'https://www.deepl.com/pro/write',
     logo: 'https://logo.clearbit.com/deepl.com',
     logo_hint: 'deepl logo',
@@ -1168,14 +1168,14 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 96,
-    title: '联邦学习医疗平台',
-    description: '一个基于联邦学习的医疗AI平台，用于癌症预测和药物发现，与多家制药公司和法国国家健康中心合作。',
+    title: 'AI医学研究平台',
+    description: '一个AI驱动的医学研究平台，通过分析患者数据支持药物研发和个性化医疗，与多家大型制药公司合作。',
     company: 'OWKIN',
     country: '法国',
     category: 'Platform',
     itemType: 'Service',
     pricing: '商业',
-    date: '2020-01-01T10:00:00Z',
+    date: '2016-01-01T10:00:00Z',
     link: 'https://owkin.com/',
     logo: 'https://logo.clearbit.com/owkin.com',
     logo_hint: 'owkin logo',
@@ -1517,7 +1517,7 @@ export const newsUpdates: NewsUpdate[] = [
     itemType: 'Service',
     pricing: '商业',
     version: 'HX-2',
-    date: '2024-12-01T10:00:00Z',
+    date: '2021-01-01T10:00:00Z',
     link: 'https://helsing.ai/',
     logo: 'https://logo.clearbit.com/helsing.ai',
     logo_hint: 'helsing logo',
@@ -2542,7 +2542,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Developer Tools',
     itemType: 'Service',
     pricing: '开源',
-    date: '2023-01-01T10:00:00Z',
+    date: '2019-01-01T10:00:00Z',
     link: 'https://n8n.io/',
     logo: 'https://logo.clearbit.com/n8n.io',
     logo_hint: 'n8n logo'
@@ -2570,7 +2570,7 @@ export const newsUpdates: NewsUpdate[] = [
     category: 'Platform',
     itemType: 'Service',
     pricing: '商业',
-    date: '2018-01-01T10:00:00Z',
+    date: '2010-01-01T10:00:00Z',
     link: 'https://www.acrolinx.com/',
     logo: 'https://logo.clearbit.com/acrolinx.com',
     logo_hint: 'acrolinx logo'
@@ -2885,7 +2885,7 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 328,
-    title: 'FineReader PDF',
+    title: 'FineReader',
     description: '一款行业领先的光学字符识别（OCR）软件，能够将扫描的文档、PDF和图像转换为可编辑、可搜索的格式。',
     company: 'Abbyy',
     country: '俄罗斯',
@@ -2899,7 +2899,7 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 329,
-    title: 'Vantage 智能文档处理平台',
+    title: 'Comprehend',
     description: '一个智能文档处理（IDP）平台，利用自然语言处理（NLP）技术理解和提取非结构化文档中的数据。',
     company: 'Abbyy',
     country: '俄罗斯',
@@ -3106,5 +3106,106 @@ export const newsUpdates: NewsUpdate[] = [
     link: 'https://vocord.com/',
     logo: 'https://logo.clearbit.com/vocord.com',
     logo_hint: 'vocord logo',
-  }
+  },
+  {
+    id: 344,
+    title: 'Le Chat 对话AI助手',
+    description: 'Mistral AI推出的对话式AI助手，支持多语言对话，功能类似ChatGPT，并有移动应用版本。',
+    company: 'Mistral AI',
+    country: '法国',
+    category: 'LLM',
+    itemType: 'Product',
+    pricing: '免费增值',
+    date: '2024-02-01T10:00:00Z',
+    link: 'https://chat.mistral.ai/',
+    logo: 'https://logo.clearbit.com/mistral.ai',
+    logo_hint: 'mistralai logo',
+},
+{
+    id: 345,
+    title: 'Magistral AI模型',
+    description: '具备高级推理能力的AI模型系列，其中Magistral Small版本为开源，旨在推动更复杂的AI应用开发。',
+    company: 'Mistral AI',
+    country: '法国',
+    category: 'LLM',
+    itemType: 'Product',
+    pricing: '开源',
+    version: 'Magistral Small',
+    date: '2025-06-10T10:00:00Z',
+    link: 'https://mistral.ai/',
+    logo: 'https://logo.clearbit.com/mistral.ai',
+    logo_hint: 'mistralai logo',
+},
+{
+    id: 346,
+    title: '代理型AI模型 (Agentic AI)',
+    description: 'H Company专注于开发代理型AI模型，旨在将用户指令转化为具体行动，提升工作效率和决策能力，旗下产品包括Runner H, Tester H和Surfer H。',
+    company: 'H Company',
+    country: '法国',
+    category: 'Platform',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2025-06-03T10:00:00Z',
+    link: 'https://www.h.ai/',
+    logo: placeholderLogo,
+    logo_hint: 'H company logo',
+},
+{
+    id: 347,
+    title: 'AI开发助手',
+    description: 'Poolside致力于简化软件开发流程，其AI开发助手利用生成式AI帮助开发者更高效地编写和调试代码。',
+    company: 'Poolside',
+    country: '法国',
+    category: 'Developer Tools',
+    itemType: 'Product',
+    pricing: '商业',
+    date: '2025-01-01T10:00:00Z',
+    link: 'https://poolside.ai/',
+    logo: 'https://logo.clearbit.com/poolside.ai',
+    logo_hint: 'poolside logo',
+},
+{
+    id: 348,
+    title: 'GenAI模型部署工具',
+    description: 'Adaptive ML为企业提供高效部署和微调生成式AI模型的工具，旨在降低企业应用AI的技术门槛。',
+    company: 'Adaptive ML',
+    country: '法国',
+    category: 'Developer Tools',
+    itemType: 'Service',
+    pricing: '商业',
+    date: '2025-01-01T10:00:00Z',
+    link: 'https://adaptive-ml.com/',
+    logo: placeholderLogo,
+    logo_hint: 'adaptive ml logo',
+},
+{
+    id: 349,
+    title: 'Mistral Small',
+    description: 'Mistral AI推出的高效、轻量级的大语言模型，适用于多种需要快速响应和低成本部署的场景。',
+    company: 'Mistral AI',
+    country: '法国',
+    category: 'LLM',
+    itemType: 'Product',
+    pricing: '商业',
+    version: '3.1',
+    date: '2025-03-17T10:00:00Z',
+    link: 'https://mistral.ai/',
+    logo: 'https://logo.clearbit.com/mistral.ai',
+    logo_hint: 'mistralai logo',
+},
+{
+    id: 350,
+    title: 'Mistral Medium',
+    description: 'Mistral AI推出的中等规模的大语言模型，在性能和效率之间取得了良好平衡，适用于更复杂的企业级应用。',
+    company: 'Mistral AI',
+    country: '法国',
+    category: 'LLM',
+    itemType: 'Product',
+    pricing: '商业',
+    version: '3.0',
+    date: '2025-05-07T10:00:00Z',
+    link: 'https://mistral.ai/',
+    logo: 'https://logo.clearbit.com/mistral.ai',
+    logo_hint: 'mistralai logo',
+}
 ];
