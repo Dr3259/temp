@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -777,5 +777,17 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2025-03-05T10:00:00Z',
     link: 'https://zh.wikipedia.org/wiki/Nanosemantics',
     icon: Bot,
+  },
+  {
+    id: 69,
+    title: 'VideoIntellect 视频分析系统',
+    description: '一款获得俄罗斯联邦安全局（FSB）认证的智能视频监控系统，提供人脸识别、行为分析和遗留物检测功能，并与Mobotix、Bosch等硬件供应商深度集成。',
+    company: 'VideoIntellect',
+    country: '俄罗斯',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2020-06-16T10:00:00Z',
+    link: 'https://www.milestonesys.com/resources/content/articles/partner-video-analytics/',
+    icon: Video,
   }
 ];
