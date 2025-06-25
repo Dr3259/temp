@@ -17,6 +17,7 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
+const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAAAXNSR0IArs4c6QAAAy5JREFUeJzt3bFrFFEUxvFvcYJgE0kQxELwZ2y0sVIQLMQisBAbwVYsLRRBEGxFFoJlYaGFIChYWNnpHyKksbGxLJyKCCKkSlDoPZyDOWfuu/vM3d1/oHnv3veeb+aeO3c2c5iRzJgeYARwE3ADeBfQr+8CFr2BfH6yDyYAK/g7gRPAy0BP/X4DbAOOAzfBfL4D/AIeA3YAVgL/AvcAU4EwTwL/AgcB8yC/LwO7gG+Bv/7AnwD/A1fBfL8DPADsBqYDXwL/Bf4I9Ps+cD9wTzS/Bf4P/B74b3DItwP/CvwY+C/wJtA/gX+FPwL/C/wN9Psm8D/gN+Bf4L9Ar9+CX4B/B/4F/hX6/Sj4XfB/4J/Av0CvX4D/Bf4J/Af0+zPwt+A/gX+C/gK9fgX8L/gX8C/Qqzdgv8D/gn8A/QK9eh38L/gv8C/Q6zfgN+D/wN+AvkBevwP+B/wN/AP06q3wX+D/wL+AfkGvXgr/Bf4P/AP0C/T6TfC/4D/Av0CvXof/Bf4P/AP0C/T6Tfgf8D/gn6BfYNb/DbYCX6eCz3bBF2wAegJ/gZl/A5aCL9gNfAY2AteAX4H5fA2cARbBN2wDzgJrgf/2Gvgr8BnYBP/ZJPAycBy4DxjA/zZ5HdgNnAm28SswAxgE/6zDb4CzwGfgE7AV+CJPgO/ADDAI/lkDfwcuAreA7/t56n49B9wHroLfv4KPAX8CX4D/p34K3AR+BPYDZ0B+vwd+B2aC//b12P+yNdgCfAcsBXaC+XwKnAfeAHuBXcDHQCmwBPi3DvwFrAMOA/vBfB4F7gCHgXvAcuD/GfAecCKYzxPAUeAIcAP4Z/j5LHgE+P8W8BhwAbgf+Ad4HvgSmA98D3gOeA9YDnwD/BHYBgwDjwKngYfA94DnwGvgV+Az4CHwf9eBt4CzwEOgD/wYeBA4DzwGngZ+BT4C/hP4HPAecCp4Cvga+D/wTeBzYDDwCvgY+BHYDPwX+CrwGTAZ+D/wI+A/wM+Bz4D/gv8D/wv+C/wX/F/gH8L/CfwP/g38GfwP+A/w/wT+B/wX+C/wv+D/gH8Ffwv+l8//AfhXn7Q62C78AAAAAElFTkSuQmCC`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -860,7 +861,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '1.5',
     date: '2024-03-28T10:00:00Z',
     link: 'https://x.ai/blog/grok-1.5',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -875,7 +876,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '1.5V',
     date: '2024-04-26T10:00:00Z',
     link: 'https://x.ai/blog/grok-1.5v',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -890,7 +891,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '2',
     date: '2024-08-08T10:00:00Z',
     link: 'https://x.ai/blog/grok-2',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -904,7 +905,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '研究',
     date: '2023-11-08T10:00:00Z',
     link: 'https://x.ai/blog/prompt-ide',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -918,7 +919,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2023-11-04T10:00:00Z',
     link: 'https://grok.x.ai/',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -933,7 +934,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Grok-1',
     date: '2024-03-17T10:00:00Z',
     link: 'https://x.ai/blog/grok-os',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -948,7 +949,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3',
     date: '2025-02-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -963,7 +964,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: '3 Mini',
     date: '2025-04-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -978,7 +979,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'Aurora',
     date: '2024-08-08T10:00:00Z',
     link: 'https://x.ai/blog/grok-2',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -992,7 +993,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2025-04-01T10:00:00Z',
     link: 'https://x.ai/',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
@@ -1006,7 +1007,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2024-10-01T10:00:00Z',
     link: 'https://x.ai/api',
-    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/X_AI_logo.svg/80px-X_AI_logo.svg.png',
+    logo: xAILogo,
     logo_hint: 'xai logo',
   },
   {
