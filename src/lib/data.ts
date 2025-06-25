@@ -1651,7 +1651,7 @@ export const newsUpdates: NewsUpdate[] = [
     version: 'X330',
     date: '2023-11-01T10:00:00Z',
     link: 'https://www.sapeon.com/en',
-    logo: 'https://logo.clearbit.com/skt.co.kr',
+    logo: 'https://logo.clearbit.com/sktelecom.com',
     logo_hint: 'sapeon logo',
   },
   {
@@ -3317,7 +3317,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     date: '2016-01-01T10:00:00Z',
     link: 'https://www.nugu.co.kr/',
-    logo: 'https://logo.clearbit.com/skt.co.kr',
+    logo: 'https://logo.clearbit.com/sktelecom.com',
     logo_hint: 'sk telecom nugu',
 },
 {
@@ -3331,7 +3331,7 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '免费增值',
     date: '2017-01-01T10:00:00Z',
     link: 'https://www.tmap.co.kr/',
-    logo: 'https://logo.clearbit.com/skt.co.kr',
+    logo: 'https://logo.clearbit.com/sktelecom.com',
     logo_hint: 't-map logo',
 },
 {
@@ -3995,5 +3995,6 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'manas ai logo',
   }
 ];
+
 
 
