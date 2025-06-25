@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai' | 'Preferred Networks' | 'ABEJA' | 'Sakana AI' | 'Mujin' | 'LeapMind' | 'Cinnamon AI' | 'Autify' | 'Aleph Alpha' | 'DeepL' | 'Neuroflash' | 'Ada Health' | 'Kaia Health' | 'Mech-Mind Robotics' | 'Furhat Robotics' | 'deepset' | 'Cognigy' | 'Krutrim AI' | 'Sarvam AI' | 'Haptik' | 'Yellow.ai' | 'Darktrace' | 'Synthesia' | 'BenevolentAI' | 'Dataiku' | 'Shift Technology' | 'OWKIN' | 'LightOn' | 'Algolia' | 'Samsung SDS' | 'Doosan Robotics' | 'Lunit' | 'Upstage' | 'QANDA (Mathpresso)';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -1138,5 +1138,65 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2015-01-01T10:00:00Z',
     link: 'https://www.algolia.com/',
     icon: Star,
+  },
+  {
+    id: 99,
+    title: 'Brightics AI',
+    description: '三星SDS推出的企业级数据分析与AI平台，支持数据处理、可视化、机器学习和自然语言理解。',
+    company: 'Samsung SDS',
+    country: '韩国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2017-01-01T10:00:00Z',
+    link: 'https://en.wikipedia.org/wiki/Samsung_SDS',
+    icon: Database,
+  },
+  {
+    id: 100,
+    title: 'Doosan Cobot 系列',
+    description: '斗山机器人推出的协作机器人（Cobot）系列，广泛应用于制造业、食品饮料等领域，提供高效、安全的自动化解决方案。',
+    company: 'Doosan Robotics',
+    country: '韩国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2018-01-01T10:00:00Z',
+    link: 'https://en.wikipedia.org/wiki/Doosan_Robotics',
+    icon: Bot,
+  },
+  {
+    id: 101,
+    title: 'Lunit INSIGHT CXR',
+    description: '一款用于胸部X光片分析的AI工具，能够高效检测肺结核、肺炎等多种胸部疾病，辅助临床诊断。',
+    company: 'Lunit',
+    country: '韩国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2021-01-01T10:00:00Z',
+    link: 'https://bisresearch.com/insights/Top-15-visionary-deep-tech-startups-in-south-korea',
+    icon: BrainCircuit,
+  },
+  {
+    id: 102,
+    title: 'Solar SLM',
+    description: 'Upstage推出的一款小型语言模型（SLM），支持聊天、翻译、摘要和代码生成等多种任务。',
+    company: 'Upstage',
+    country: '韩国',
+    category: 'LLM',
+    pricing: '商业',
+    date: '2023-09-30T10:00:00Z',
+    link: 'https://bisresearch.com/insights/Top-15-visionary-deep-tech-startups-in-south-korea',
+    icon: Bot,
+  },
+  {
+    id: 103,
+    title: 'QANDA 教育问答平台',
+    description: '一款面向学生的AI教育平台，通过拍照搜题提供即时解题步骤，并支持在线问答和个性化学习。',
+    company: 'QANDA (Mathpresso)',
+    country: '韩国',
+    category: 'Platform',
+    pricing: '免费增值',
+    date: '2017-10-01T10:00:00Z',
+    link: 'https://en.wikipedia.org/wiki/QANDA',
+    icon: Search,
   }
 ];
