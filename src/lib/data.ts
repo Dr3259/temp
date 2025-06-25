@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -765,5 +765,17 @@ export const newsUpdates: NewsUpdate[] = [
     date: '2025-03-04T10:00:00Z',
     link: 'https://neiry.com/',
     icon: BrainCircuit,
+  },
+  {
+    id: 68,
+    title: '3D 手语翻译机器人 "Dasha"',
+    description: '与 Sensor-Tech 合作，基于 DialogOS 构建的3D手语机器人，为听障人士提供在线交流支持。',
+    company: 'Nanosemantics',
+    country: '俄罗斯',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2025-03-05T10:00:00Z',
+    link: 'https://zh.wikipedia.org/wiki/Nanosemantics',
+    icon: Bot,
   }
 ];
