@@ -116,11 +116,11 @@ export default function Home() {
             alt="Abstract AI background"
             fill
             style={{ objectFit: 'cover' }}
-            className="opacity-5 dark:opacity-10"
+            className="opacity-10 dark:opacity-15"
             data-ai-hint="abstract network"
             priority
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-card via-card/80 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-card via-card/60 to-transparent" />
         </div>
 
         <div className="container mx-auto px-4 relative z-10">
