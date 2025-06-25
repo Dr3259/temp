@@ -455,6 +455,19 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'amazon logo',
   },
   {
+    id: 208,
+    title: 'Amazon Q 商业版助手',
+    description: '一款为企业打造的生成式AI助手，能够回答问题、生成内容，并根据企业数据和系统采取行动，旨在提高员工生产力。',
+    company: 'Amazon Web Services',
+    country: '美国',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2024-04-30T10:00:00Z',
+    link: 'https://aws.amazon.com/q/',
+    logo: 'https://logo.clearbit.com/aws.amazon.com',
+    logo_hint: 'amazon q',
+  },
+  {
     id: 48,
     title: 'Meta AI 助手',
     description: '深度集成于Facebook、Instagram、WhatsApp和Messenger等应用的AI助手，提供对话、内容创作和实时信息服务。',
@@ -1517,5 +1530,6 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'elevenlabs logo',
   }
 ];
+
 
 
