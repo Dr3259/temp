@@ -4,7 +4,7 @@ export type NewsUpdate = {
   id: number;
   title: string;
   description: string;
-  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect';
+  company: 'OpenAI' | 'Google AI' | 'Microsoft AI' | 'Meta AI' | 'Anthropic' | 'Mistral AI' | 'Cohere' | 'Hugging Face' | 'Perplexity' | 'Zhipu AI' | 'Baidu' | 'Stability AI' | 'Yandex' | 'Sberbank' | 'Databricks' | 'NVIDIA' | 'Alibaba Cloud' | 'Tencent' | 'Moonshot AI' | 'Amazon Web Services' | 'IBM' | 'Scale AI' | 'Palantir' | 'xAI' | 'NtechLab' | 'Cognitive Technologies' | 'Neiry' | 'Nanosemantics' | 'VideoIntellect' | 'Connectome.ai';
   parentCompany?: string;
   country: string;
   category: 'LLM' | 'Image Generation' | 'Platform' | 'Audio' | 'Research' | 'Developer Tools' | 'Search';
@@ -197,7 +197,7 @@ export const newsUpdates: NewsUpdate[] = [
   },
   {
     id: 65,
-    title: 'FindFace Multi 视频分析平台',
+    title: 'FindFace Multi 2.1',
     description: '支持人脸、人体轮廓和车辆检测的多模态视频分析平台，具备路径越界、热图分析等高级功能，广泛应用于公共安全和商业领域。',
     company: 'NtechLab',
     country: '俄罗斯',
@@ -788,6 +788,18 @@ export const newsUpdates: NewsUpdate[] = [
     pricing: '商业',
     date: '2020-06-16T10:00:00Z',
     link: 'https://www.milestonesys.com/resources/content/articles/partner-video-analytics/',
+    icon: Video,
+  },
+  {
+    id: 70,
+    title: 'Direktiva: Санитария (智能洗手系统)',
+    description: '一个结合人工智能和视频分析的系统，通过面部和动作识别，确保员工按照WHO标准正确洗手，已在食品加工和医疗机构部署。',
+    company: 'Connectome.ai',
+    country: '俄罗斯',
+    category: 'Platform',
+    pricing: '商业',
+    date: '2020-03-31T10:00:00Z',
+    link: 'https://connectome.ai/',
     icon: Video,
   }
 ];
