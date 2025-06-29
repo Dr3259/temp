@@ -17,7 +17,7 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
-const xAILogo = `data:image/svg+xml,%3csvg viewBox='0 0 16 16' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M2.28583 0.385742L8.00011 7.27146L13.7144 0.385742H15.6144L8.75725 8.00002L15.6144 15.6143H13.7144L8.00011 8.72859L2.28583 15.6143H0.385828L7.24297 8.00002L0.385828 0.385742H2.28583Z' fill='currentColor'/%3e%3c/svg%3e`;
+const xAILogo = "data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='currentColor'%3e%3cpath d='M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z'/%3e%3c/svg%3e";
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -3995,6 +3995,7 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'manas ai logo',
   }
 ];
+
 
 
 
