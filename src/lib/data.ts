@@ -17,7 +17,7 @@ export type NewsUpdate = {
 };
 
 const placeholderLogo = `data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iNCIgZmlsbD0iI0U2RTZFNiIvPgo8L3N2Zz4K`;
-const xAILogo = `data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAJTSURBVHic7dv/S1RRFMfxN5EErSgihKBYiJgWhSKIWtSCIBoNBERFo0aLBi1Ci4b+Aa2FVoJgoVFilCB422y0UAxSQUqg1pC7s+6k3Xm/e9+58zl/cOBwz/3dmed+5px7d44DAwODgUGci0+Albi8AWxgBvAasBJ4D/hG2/cLcAZ4CphM+XkTeBp4HXgY+B2YTPn5b2AP8BTYDhwEboD/TeA5cBL4Cngf+K8CnwP3gXuBH4GfgX+B/wL/Av+Nfs8F/g38N7jf/Ab4b/Df4D+g34fB/4P/C/4F+r0U/Bv8D/gH6Pd74P/Af4H/gH5/A/wX/A/4P+j3u+B/wX+D/4B+/wj+Bf4X/Af0+z3wP+A/wP8C/f4b/A/4P+D/oN9fgr8D/wn+Bfr9Gfgf8D/gn6Df/wP/A/4H/Bv0+xfgH+A/wH9Av/+B/wL/A/4D+v0H+A/w3+A/oN8/ge+Bvwd/Af3+KfgE/G/wr9DvT8CtwHbgRuAVcA/wP/ANcCbwW3wzXgKmA1cDPwE3As+A+XwH2AgsAQ4AtwDvgEHAN+AWsAR4L/D/5v4A3A7cABwADgNvAYeBv4Ffge3AH+AFcBS4APgB2AusAw4C34GzwEpgG/An8BtQ4CfwO7AVeACs/gT4DtgL/JkG7gM3gIvAx+BW4A7gX+BT4DHgK+BqYApwNnAPeAj8BLwEnAduBu4F7gIvAg8DjwEPgf+S9AMDA4OB4T/4BRK5M65aC1GDAAAAAElFTkSuQmCC`;
+const xAILogo = `data:image/svg+xml,%3csvg viewBox='0 0 16 16' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M2.28583 0.385742L8.00011 7.27146L13.7144 0.385742H15.6144L8.75725 8.00002L15.6144 15.6143H13.7144L8.00011 8.72859L2.28583 15.6143H0.385828L7.24297 8.00002L0.385828 0.385742H2.28583Z' fill='currentColor'/%3e%3c/svg%3e`;
 
 export const newsUpdates: NewsUpdate[] = [
   {
@@ -3995,6 +3995,7 @@ export const newsUpdates: NewsUpdate[] = [
     logo_hint: 'manas ai logo',
   }
 ];
+
 
 
 
